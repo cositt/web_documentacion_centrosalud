@@ -1,0 +1,1539 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Sistema de gestión para Centro Residencial Equilibrium — Odoo 19.0">
+      
+      
+        <meta name="author" content="Equilibrium">
+      
+      
+        <link rel="canonical" href="https://cositt.github.io/web_documentacion_centrosalud/05_cs_cima/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Guía de Usuario — cs_cima - Equilibrium · Documentación</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#guia-de-usuario-cs_cima" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Equilibrium · Documentación" class="md-header__button md-logo" aria-label="Equilibrium · Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Equilibrium · Documentación
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Guía de Usuario — cs_cima
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Cambiar a modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Cambiar a modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Compartir" aria-label="Compartir" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../01_cs_resident/guia/" class="md-tabs__link">
+          
+  
+  
+  Módulos
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Equilibrium · Documentación" class="md-nav__button md-logo" aria-label="Equilibrium · Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Equilibrium · Documentación
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Módulos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Módulos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01_cs_resident/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 · Residentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_cs_purse_pocket/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 · Monedero
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03_cs_admission/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 · Admisión
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04_cs_medical_care/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 · Atención Médica
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 · CIMA Medicamentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06_cs_psychology/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 · Psicología
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07_cs_monitoring/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 · Monitoreo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08_cs_patient_followup_forms/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 · Formularios
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09_cs_piai/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 · PIAI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10_cs_documents/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 · Documentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_cs_dni_ocr/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 · DNI OCR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_cs_residential_stock/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 · Inventario
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#catalogo-de-medicamentos-cima-aemps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Catálogo de Medicamentos CIMA (AEMPS)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#para-que-sirve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceso-al-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceso al módulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#configuracion-una-sola-vez" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configuración (una sola vez)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Configuración (una sola vez)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#activar-la-conexion-con-la-api-cima" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Activar la conexión con la API CIMA
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-1-importar-medicamentos-desde-cima" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 1 — Importar medicamentos desde CIMA
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 1 — Importar medicamentos desde CIMA">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-abrir-el-wizard-de-importacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Abrir el wizard de importación
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-buscar-un-medicamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Buscar un medicamento
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-seleccionar-e-importar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Seleccionar e importar
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-2-catalogo-de-medicamentos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 2 — Catálogo de Medicamentos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 2 — Catálogo de Medicamentos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-el-catalogo-local" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es el catálogo local?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#21-informacion-de-cada-medicamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Información de cada medicamento
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-indicadores-clinicos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Indicadores clínicos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-enlace-directo-a-la-ficha-oficial-cima" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Enlace directo a la ficha oficial CIMA
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-marcar-como-favorito-del-centro" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 Marcar como favorito del centro
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#25-observaciones-internas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5 Observaciones internas
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#26-ver-el-historial-de-usos-de-un-medicamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.6 Ver el historial de usos de un medicamento
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-3-integracion-con-modulos-clinicos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 3 — Integración con módulos clínicos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 3 — Integración con módulos clínicos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-lineas-de-prescripcion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Líneas de prescripción
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-registros-de-analgesia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Registros de analgesia
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-rescates-prn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Rescates PRN
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-lineas-de-tratamiento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 Líneas de tratamiento
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-4-registro-de-uso-solo-administradores" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 4 — Registro de uso (solo administradores)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flujo-tipico-completo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flujo típico completo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Flujo típico completo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#escenario-anadir-lorazepam-al-catalogo-y-prescribirlo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Escenario: Añadir lorazepam al catálogo y prescribirlo
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#casos-de-uso-frecuentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Casos de uso frecuentes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Casos de uso frecuentes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#busco-un-medicamento-y-no-aparece-en-el-catalogo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Busco un medicamento y no aparece en el catálogo"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#el-medicamento-aparece-como-retiradosuspendido" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "El medicamento aparece como 'Retirado/Suspendido'"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quiero-saber-cuantas-veces-se-ha-usado-el-diazepam-este-mes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Quiero saber cuántas veces se ha usado el Diazepam este mes"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#la-busqueda-cima-no-devuelve-resultados" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "La búsqueda CIMA no devuelve resultados"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quiero-importar-todos-los-medicamentos-habituales-del-centro-de-una-vez" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Quiero importar todos los medicamentos habituales del centro de una vez"
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#errores-y-avisos-comunes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errores y avisos comunes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="guia-de-usuario-cs_cima">Guía de Usuario — cs_cima<a class="headerlink" href="#guia-de-usuario-cs_cima" title="Permanent link">&para;</a></h1>
+<h2 id="catalogo-de-medicamentos-cima-aemps">Catálogo de Medicamentos CIMA (AEMPS)<a class="headerlink" href="#catalogo-de-medicamentos-cima-aemps" title="Permanent link">&para;</a></h2>
+<p><strong>Módulo:</strong> <code>cs_cima</code> v19.0.2.1.0<br />
+<strong>Perfil:</strong> Médicos, enfermería, farmacia<br />
+<strong>Menú principal:</strong> <code>CIMA</code></p>
+<hr />
+<h2 id="para-que-sirve">¿Para qué sirve?<a class="headerlink" href="#para-que-sirve" title="Permanent link">&para;</a></h2>
+<p>Conecta el sistema con la base de datos oficial de medicamentos de la <strong>AEMPS</strong> (Agencia Española de Medicamentos y Productos Sanitarios) a través de su API pública CIMA.</p>
+<p>Permite:
+- Buscar cualquier medicamento autorizado en España por nombre
+- Importar la ficha oficial al catálogo local (principios activos, forma, vía, código ATC, laboratorio)
+- Vincularlo en prescripciones, analgesia y rescates PRN para autocompletar datos y tener trazabilidad
+- Ver indicadores clínicos oficiales: si requiere receta, si afecta a la conducción, triángulo negro, problemas de suministro
+- Consultar directamente la ficha CIMA de cada medicamento</p>
+<blockquote>
+<p><strong>Gratuito y sin API key.</strong> Usa la API REST pública de la AEMPS — no requiere registro ni credenciales.</p>
+</blockquote>
+<hr />
+<h2 id="acceso-al-modulo">Acceso al módulo<a class="headerlink" href="#acceso-al-modulo" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>Menú superior → CIMA
+</code></pre></div>
+<p>Submenús:
+| Submenú | Descripción | Acceso |
+|---------|-------------|--------|
+| <code>Catálogo de Medicamentos</code> | Medicamentos ya importados al sistema | Todos |
+| <code>Importar desde CIMA</code> | Wizard de búsqueda e importación | Todos |
+| <code>Registro de Uso</code> | Log de usos por medicamento | Solo administradores |</p>
+<hr />
+<h2 id="configuracion-una-sola-vez">Configuración (una sola vez)<a class="headerlink" href="#configuracion-una-sola-vez" title="Permanent link">&para;</a></h2>
+<h3 id="activar-la-conexion-con-la-api-cima">Activar la conexión con la API CIMA<a class="headerlink" href="#activar-la-conexion-con-la-api-cima" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Ajustes &gt; (buscar "CIMA")</code></p>
+<p>En la sección <strong>CIMA (AEMPS)</strong> encontrarás el toggle:</p>
+<ul>
+<li><strong>Activar búsqueda CIMA (AEMPS):</strong> actívalo para que el wizard de importación y los campos de búsqueda de catálogo funcionen con datos en tiempo real desde la AEMPS</li>
+</ul>
+<blockquote>
+<p>Si la opción está desactivada, los campos de catálogo siguen funcionando con los medicamentos ya importados — solo se deshabilita la búsqueda en tiempo real.</p>
+</blockquote>
+<hr />
+<h2 id="parte-1-importar-medicamentos-desde-cima">Parte 1 — Importar medicamentos desde CIMA<a class="headerlink" href="#parte-1-importar-medicamentos-desde-cima" title="Permanent link">&para;</a></h2>
+<p>Este es el flujo principal para añadir medicamentos al catálogo local.</p>
+<h3 id="11-abrir-el-wizard-de-importacion">1.1 Abrir el wizard de importación<a class="headerlink" href="#11-abrir-el-wizard-de-importacion" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>CIMA &gt; Importar desde CIMA</code></p>
+<p>Se abre una ventana con un campo de búsqueda.</p>
+<h3 id="12-buscar-un-medicamento">1.2 Buscar un medicamento<a class="headerlink" href="#12-buscar-un-medicamento" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Escribe al menos <strong>2 caracteres</strong> del nombre del medicamento en el campo <strong>"Buscar en CIMA"</strong></li>
+<li>Ejemplos: <code>lorazepam</code>, <code>diazepam</code>, <code>omeprazol</code>, <code>paracetamol</code>, <code>enalapril</code></li>
+<li>Haz clic en <strong>"Buscar"</strong></li>
+<li>Aparecen hasta 30 resultados de la AEMPS con:</li>
+<li>Nombre completo del medicamento</li>
+<li>Laboratorio titular</li>
+<li>Estado de comercialización</li>
+<li>Indicador <strong>"Ya en catálogo"</strong> (si ya fue importado antes)</li>
+</ol>
+<p>[SCREENSHOT: Wizard de importación con resultados de búsqueda "lorazepam"]</p>
+<h3 id="13-seleccionar-e-importar">1.3 Seleccionar e importar<a class="headerlink" href="#13-seleccionar-e-importar" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Marca la casilla <strong>"Importar"</strong> en cada medicamento que quieras añadir</li>
+<li>Puedes seleccionar varios a la vez</li>
+<li>Los que ya están en el catálogo muestran el indicador — puedes reimportarlos para actualizar datos</li>
+<li>Haz clic en <strong>"Importar seleccionados"</strong></li>
+<li>El sistema llama a la API para obtener los detalles completos de cada medicamento seleccionado</li>
+<li>Se abren los registros importados en el catálogo local</li>
+</ol>
+<blockquote>
+<p>Si un medicamento da error durante la importación (API caída, timeout), el sistema informa qué medicamentos fallaron pero completa los que sí pudieron importarse.</p>
+</blockquote>
+<hr />
+<h2 id="parte-2-catalogo-de-medicamentos">Parte 2 — Catálogo de Medicamentos<a class="headerlink" href="#parte-2-catalogo-de-medicamentos" title="Permanent link">&para;</a></h2>
+<h3 id="que-es-el-catalogo-local">¿Qué es el catálogo local?<a class="headerlink" href="#que-es-el-catalogo-local" title="Permanent link">&para;</a></h3>
+<p>Copia local de los medicamentos importados desde CIMA. El catálogo local es más rápido que llamar a la API en cada uso y permite añadir anotaciones internas del centro.</p>
+<p><strong>Ruta:</strong> <code>CIMA &gt; Catálogo de Medicamentos</code></p>
+<h3 id="21-informacion-de-cada-medicamento">2.1 Información de cada medicamento<a class="headerlink" href="#21-informacion-de-cada-medicamento" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Origen</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nombre del Medicamento</td>
+<td>CIMA</td>
+<td>Nombre oficial</td>
+</tr>
+<tr>
+<td>Principios Activos</td>
+<td>CIMA</td>
+<td>Sustancias activas</td>
+</tr>
+<tr>
+<td>Forma Farmacéutica</td>
+<td>CIMA</td>
+<td>Comprimido, ampolla, jarabe...</td>
+</tr>
+<tr>
+<td>Vía de Administración</td>
+<td>CIMA</td>
+<td>Oral, IV, IM, SC, tópica...</td>
+</tr>
+<tr>
+<td>Código ATC</td>
+<td>CIMA</td>
+<td>Clasificación anatómica-terapéutica</td>
+</tr>
+<tr>
+<td>Descripción ATC</td>
+<td>CIMA</td>
+<td>Texto del código ATC</td>
+</tr>
+<tr>
+<td>Laboratorio</td>
+<td>CIMA</td>
+<td>Titular de la autorización</td>
+</tr>
+<tr>
+<td>Estado</td>
+<td>CIMA</td>
+<td>Comercializado / Retirado-Suspendido</td>
+</tr>
+<tr>
+<td>Nº Registro CIMA</td>
+<td>CIMA</td>
+<td>Identificador único AEMPS</td>
+</tr>
+<tr>
+<td>Última Sincronización</td>
+<td>Sistema</td>
+<td>Fecha de última importación</td>
+</tr>
+</tbody>
+</table>
+<h3 id="22-indicadores-clinicos">2.2 Indicadores clínicos<a class="headerlink" href="#22-indicadores-clinicos" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Indicador</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Requiere Receta</strong></td>
+<td>Solo se puede dispensar con prescripción médica</td>
+</tr>
+<tr>
+<td><strong>Afecta a la Conducción</strong></td>
+<td>Aviso obligatorio para pacientes que conduzcan</td>
+</tr>
+<tr>
+<td><strong>Triángulo Negro</strong> (▼)</td>
+<td>Medicamento bajo monitorización adicional (autorizado recientemente o con datos limitados)</td>
+</tr>
+<tr>
+<td><strong>Problema de Suministro</strong></td>
+<td>La AEMPS ha reportado problemas de abastecimiento</td>
+</tr>
+</tbody>
+</table>
+<h3 id="23-enlace-directo-a-la-ficha-oficial-cima">2.3 Enlace directo a la ficha oficial CIMA<a class="headerlink" href="#23-enlace-directo-a-la-ficha-oficial-cima" title="Permanent link">&para;</a></h3>
+<p>Cada medicamento importado tiene un campo <strong>"URL Ficha CIMA"</strong> con enlace directo a <code>cima.aemps.es</code>. Desde ahí puedes consultar:
+- Ficha técnica completa
+- Prospecto para el paciente
+- Condiciones de prescripción detalladas
+- Alertas y comunicaciones de seguridad</p>
+<h3 id="24-marcar-como-favorito-del-centro">2.4 Marcar como favorito del centro<a class="headerlink" href="#24-marcar-como-favorito-del-centro" title="Permanent link">&para;</a></h3>
+<p>Campo <strong>"Favorito del Centro"</strong> — márcalo en los medicamentos de uso más habitual para encontrarlos más rápido en los formularios de prescripción, analgesia y PRN.</p>
+<h3 id="25-observaciones-internas">2.5 Observaciones internas<a class="headerlink" href="#25-observaciones-internas" title="Permanent link">&para;</a></h3>
+<p>Campo <strong>"Observaciones Internas"</strong> — texto libre para notas del centro sobre ese medicamento (protocolos internos, precauciones específicas, sustituciones, etc.). No se sincroniza con CIMA.</p>
+<h3 id="26-ver-el-historial-de-usos-de-un-medicamento">2.6 Ver el historial de usos de un medicamento<a class="headerlink" href="#26-ver-el-historial-de-usos-de-un-medicamento" title="Permanent link">&para;</a></h3>
+<p>Desde la ficha del medicamento:
+1. Mira el campo <strong>"Usos en el Centro"</strong> (contador calculado)
+2. Haz clic en el botón <strong>"Ver usos"</strong> para abrir el log detallado</p>
+<p>El log muestra cada vez que ese medicamento fue usado, en qué contexto (prescripción, analgesia, PRN) y para qué residente.</p>
+<hr />
+<h2 id="parte-3-integracion-con-modulos-clinicos">Parte 3 — Integración con módulos clínicos<a class="headerlink" href="#parte-3-integracion-con-modulos-clinicos" title="Permanent link">&para;</a></h2>
+<p>Cuando <code>cs_cima</code> está instalado, aparece el campo <strong>"Medicamento (Catálogo)"</strong> en los formularios de:</p>
+<h3 id="31-lineas-de-prescripcion">3.1 Líneas de prescripción<a class="headerlink" href="#31-lineas-de-prescripcion" title="Permanent link">&para;</a></h3>
+<p>En <code>Atención Médica &gt; Prescripciones</code>, al añadir una línea de medicamento:</p>
+<ol>
+<li>Campo <strong>"Buscar en Catálogo CIMA"</strong> — escribe el nombre y busca en el catálogo local</li>
+<li>Al seleccionarlo:</li>
+<li>El campo "Nombre del Medicamento" se <strong>autocompleta</strong> con el nombre oficial</li>
+<li>El campo "Vía" se <strong>autocompleta</strong> con la vía de la ficha CIMA (si el campo estaba vacío)</li>
+<li>Aparece el enlace <strong>"Ficha CIMA"</strong> para consultar la información completa</li>
+<li>Se registra automáticamente un <strong>uso en el log</strong> de ese medicamento</li>
+</ol>
+<blockquote>
+<p>Si el medicamento no está en el catálogo local, primero impórtalo desde <code>CIMA &gt; Importar desde CIMA</code>, luego vuelve a la prescripción.</p>
+</blockquote>
+<h3 id="32-registros-de-analgesia">3.2 Registros de analgesia<a class="headerlink" href="#32-registros-de-analgesia" title="Permanent link">&para;</a></h3>
+<p>En <code>Atención Médica &gt; Analgesia</code>:
+- Campo <strong>"Medicamento (Catálogo)"</strong> — igual que en prescripciones
+- Al seleccionar: autocompleta "Medicación / medida" y "Vía"</p>
+<h3 id="33-rescates-prn">3.3 Rescates PRN<a class="headerlink" href="#33-rescates-prn" title="Permanent link">&para;</a></h3>
+<p>En <code>Atención Médica &gt; Rescates PRN (monitoras)</code>:
+- Campo <strong>"Medicamento (Catálogo)"</strong> — vincula el PRN al catálogo oficial
+- Al seleccionar: autocompleta "Medicamento" (nombre texto libre) y "Vía"</p>
+<h3 id="34-lineas-de-tratamiento">3.4 Líneas de tratamiento<a class="headerlink" href="#34-lineas-de-tratamiento" title="Permanent link">&para;</a></h3>
+<p>En <code>Atención Médica &gt; Tratamientos &gt; Ítems del tratamiento</code>:
+- Campo <strong>"Medicamento (Catálogo)"</strong> — para tratamientos farmacológicos
+- Al seleccionar: autocompleta la descripción y la vía</p>
+<hr />
+<h2 id="parte-4-registro-de-uso-solo-administradores">Parte 4 — Registro de uso (solo administradores)<a class="headerlink" href="#parte-4-registro-de-uso-solo-administradores" title="Permanent link">&para;</a></h2>
+<p><strong>Ruta:</strong> <code>CIMA &gt; Registro de Uso</code></p>
+<p>Log automático de cada vez que un medicamento del catálogo se ha utilizado en el sistema. Se crea automáticamente — no requiere acción manual.</p>
+<p>Cada entrada registra:
+| Campo | Descripción |
+|-------|-------------|
+| Medicamento | Qué fármaco se usó |
+| Fecha | Cuándo |
+| Tipo de Uso | Prescripción / Analgesia / Rescate PRN / Ingreso |
+| Residente | Para quién |</p>
+<p>Útil para:
+- Auditorías de uso de fármacos
+- Detectar polimedicación
+- Informes de consumo por medicamento</p>
+<hr />
+<h2 id="flujo-tipico-completo">Flujo típico completo<a class="headerlink" href="#flujo-tipico-completo" title="Permanent link">&para;</a></h2>
+<h3 id="escenario-anadir-lorazepam-al-catalogo-y-prescribirlo">Escenario: Añadir lorazepam al catálogo y prescribirlo<a class="headerlink" href="#escenario-anadir-lorazepam-al-catalogo-y-prescribirlo" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Importar el medicamento:</strong></li>
+<li><code>CIMA &gt; Importar desde CIMA</code></li>
+<li>Busca: <code>lorazepam 1mg</code></li>
+<li>Selecciona el resultado correcto (verifica laboratorio y forma farmacéutica)</li>
+<li>Haz clic en <strong>"Importar seleccionados"</strong></li>
+<li>
+<p>El medicamento aparece en el catálogo con todos sus datos CIMA</p>
+</li>
+<li>
+<p><strong>Verificar la ficha:</strong></p>
+</li>
+<li><code>CIMA &gt; Catálogo de Medicamentos</code> → abre el lorazepam importado</li>
+<li>Comprueba: Requiere Receta ✓, Afecta a la Conducción (si aplica)</li>
+<li>
+<p>Marca <strong>"Favorito del Centro"</strong> si es de uso habitual</p>
+</li>
+<li>
+<p><strong>Prescribir:</strong></p>
+</li>
+<li><code>Atención Médica &gt; Prescripciones &gt; Nuevo</code></li>
+<li>Residente + Médico + Fecha</li>
+<li>Añadir línea → campo "Buscar en Catálogo CIMA" → escribe <code>lorazepam</code> → selecciona</li>
+<li>Se autocompleta nombre y vía → ajusta dosis y frecuencia</li>
+<li>
+<p>Activa la prescripción</p>
+</li>
+<li>
+<p><strong>Resultado:</strong></p>
+</li>
+<li>La prescripción queda vinculada al catálogo oficial</li>
+<li>Se crea un registro de uso en el log</li>
+<li>La hoja de emergencias muestra el medicamento con nombre oficial</li>
+</ol>
+<hr />
+<h2 id="casos-de-uso-frecuentes">Casos de uso frecuentes<a class="headerlink" href="#casos-de-uso-frecuentes" title="Permanent link">&para;</a></h2>
+<h3 id="busco-un-medicamento-y-no-aparece-en-el-catalogo">"Busco un medicamento y no aparece en el catálogo"<a class="headerlink" href="#busco-un-medicamento-y-no-aparece-en-el-catalogo" title="Permanent link">&para;</a></h3>
+<p>No está importado todavía.
+1. Ve a <code>CIMA &gt; Importar desde CIMA</code>
+2. Búscalo por nombre
+3. Impórtalo
+4. Vuelve al formulario donde lo necesitabas</p>
+<h3 id="el-medicamento-aparece-como-retiradosuspendido">"El medicamento aparece como 'Retirado/Suspendido'"<a class="headerlink" href="#el-medicamento-aparece-como-retiradosuspendido" title="Permanent link">&para;</a></h3>
+<p>La AEMPS ha revocado o suspendido su autorización. Informa al médico — es posible que deba prescribirse una alternativa.</p>
+<h3 id="quiero-saber-cuantas-veces-se-ha-usado-el-diazepam-este-mes">"Quiero saber cuántas veces se ha usado el Diazepam este mes"<a class="headerlink" href="#quiero-saber-cuantas-veces-se-ha-usado-el-diazepam-este-mes" title="Permanent link">&para;</a></h3>
+<ol>
+<li><code>CIMA &gt; Catálogo de Medicamentos</code> → abre la ficha del Diazepam</li>
+<li>Haz clic en <strong>"Ver usos"</strong> (o el contador de usos)</li>
+<li>En la lista de usos, filtra por fecha desde el inicio del mes</li>
+</ol>
+<h3 id="la-busqueda-cima-no-devuelve-resultados">"La búsqueda CIMA no devuelve resultados"<a class="headerlink" href="#la-busqueda-cima-no-devuelve-resultados" title="Permanent link">&para;</a></h3>
+<p>Posibles causas:
+- La API CIMA está temporalmente caída (servicio público, puede tener mantenimientos)
+- La opción "Activar búsqueda CIMA" está desactivada en ajustes
+- El término de búsqueda tiene menos de 2 caracteres
+- El nombre escrito no coincide con la denominación oficial (prueba con el principio activo)</p>
+<h3 id="quiero-importar-todos-los-medicamentos-habituales-del-centro-de-una-vez">"Quiero importar todos los medicamentos habituales del centro de una vez"<a class="headerlink" href="#quiero-importar-todos-los-medicamentos-habituales-del-centro-de-una-vez" title="Permanent link">&para;</a></h3>
+<p>El wizard permite importar hasta 30 resultados por búsqueda. Estrategia:
+1. Busca por principio activo (ej: <code>diazepam</code>, <code>omeprazol</code>, <code>metformina</code>)
+2. Selecciona todas las presentaciones relevantes
+3. Importa
+4. Repite con cada principio activo habitual</p>
+<hr />
+<h2 id="errores-y-avisos-comunes">Errores y avisos comunes<a class="headerlink" href="#errores-y-avisos-comunes" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Situación</th>
+<th>Causa</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"Escribe al menos 2 caracteres para buscar"</td>
+<td>Consulta demasiado corta</td>
+<td>Escribe más caracteres</td>
+</tr>
+<tr>
+<td>"Selecciona al menos un medicamento para importar"</td>
+<td>No se marcó ningún checkbox</td>
+<td>Marca la casilla "Importar" en al menos un resultado</td>
+</tr>
+<tr>
+<td>"No se encontró el medicamento en CIMA"</td>
+<td>El nº de registro no existe o la API falló</td>
+<td>Reintenta o busca con otro término</td>
+</tr>
+<tr>
+<td>El campo "Buscar en Catálogo CIMA" no aparece</td>
+<td><code>cs_cima</code> no está instalado</td>
+<td>Instala el módulo desde Ajustes &gt; Aplicaciones</td>
+</tr>
+<tr>
+<td>La URL Ficha CIMA no abre</td>
+<td>El nº de registro CIMA es incorrecto o el medicamento fue retirado</td>
+<td>Verifica el nregistro en la ficha del catálogo</td>
+</tr>
+<tr>
+<td>No se autocompleta la vía al seleccionar</td>
+<td>El medicamento fue importado antes de que se añadiera el mapeo de vías</td>
+<td>Reimporta el medicamento desde el wizard</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.highlight", "search.share", "search.suggest", "content.code.copy", "content.tabs.link", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

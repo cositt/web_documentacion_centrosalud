@@ -1,0 +1,1602 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Sistema de gestión para Centro Residencial Equilibrium — Odoo 19.0">
+      
+      
+        <meta name="author" content="Equilibrium">
+      
+      
+        <link rel="canonical" href="https://cositt.github.io/web_documentacion_centrosalud/06_cs_psychology/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Guía de Usuario — cs_psychology - Equilibrium · Documentación</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#guia-de-usuario-cs_psychology" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Equilibrium · Documentación" class="md-header__button md-logo" aria-label="Equilibrium · Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Equilibrium · Documentación
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Guía de Usuario — cs_psychology
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Cambiar a modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Cambiar a modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Compartir" aria-label="Compartir" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../01_cs_resident/guia/" class="md-tabs__link">
+          
+  
+  
+  Módulos
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Equilibrium · Documentación" class="md-nav__button md-logo" aria-label="Equilibrium · Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Equilibrium · Documentación
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Módulos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Módulos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01_cs_resident/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 · Residentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_cs_purse_pocket/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 · Monedero
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03_cs_admission/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 · Admisión
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04_cs_medical_care/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 · Atención Médica
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05_cs_cima/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 · CIMA Medicamentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 · Psicología
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07_cs_monitoring/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 · Monitoreo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08_cs_patient_followup_forms/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 · Formularios
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09_cs_piai/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 · PIAI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10_cs_documents/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 · Documentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_cs_dni_ocr/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 · DNI OCR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_cs_residential_stock/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 · Inventario
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#psicologia-y-llamadas-familiares" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Psicología y Llamadas Familiares
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#para-que-sirve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceso-al-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceso al módulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-1-evaluacion-psicologica-inicial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 1 — Evaluación psicológica inicial
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 1 — Evaluación psicológica inicial">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11-crear-una-evaluacion-inicial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Crear una evaluación inicial
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-estados" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Estados
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-2-sesiones-de-psicologia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 2 — Sesiones de psicología
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 2 — Sesiones de psicología">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-una-sesion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es una sesión?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#21-crear-una-sesion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Crear una sesión
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-sincronizacion-automatica-con-el-calendario" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Sincronización automática con el calendario
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-estados-de-la-sesion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Estados de la sesión
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-ver-sesiones-desde-la-ficha-del-residente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 Ver sesiones desde la ficha del residente
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-3-citas-en-el-calendario" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 3 — Citas en el calendario
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 3 — Citas en el calendario">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#vistas-disponibles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vistas disponibles:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#crear-una-sesion-desde-el-calendario" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Crear una sesión desde el calendario:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#campos-adicionales-en-la-cita-visibles-en-el-formulario-del-evento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Campos adicionales en la cita (visibles en el formulario del evento):
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-4-llamadas-y-contactos-familiares" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 4 — Llamadas y contactos familiares
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 4 — Llamadas y contactos familiares">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-un-contacto-familiar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es un contacto familiar?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#41-registrar-una-llamada-familiar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Registrar una llamada familiar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-ver-todas-las-llamadas-de-un-residente-desde-su-ficha" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Ver todas las llamadas de un residente desde su ficha
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flujo-tipico-completo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flujo típico completo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Flujo típico completo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#escenario-seguimiento-semanal-de-un-residente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Escenario: Seguimiento semanal de un residente
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#casos-de-uso-frecuentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Casos de uso frecuentes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Casos de uso frecuentes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#el-psicologo-nuevo-no-aparece-en-el-campo-psicologoa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "El psicólogo nuevo no aparece en el campo Psicólogo/a"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quiero-ver-todas-las-sesiones-del-mes-de-un-residente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Quiero ver todas las sesiones del mes de un residente"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#una-sesion-fue-cancelada-pero-sigue-en-el-calendario" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Una sesión fue cancelada pero sigue en el calendario"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quiero-registrar-una-visita-familiar-presencial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Quiero registrar una visita familiar presencial"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#la-sesion-se-creo-en-el-calendario-sin-el-residente-como-participante" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "La sesión se creó en el calendario sin el residente como participante"
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#errores-y-avisos-comunes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errores y avisos comunes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="guia-de-usuario-cs_psychology">Guía de Usuario — cs_psychology<a class="headerlink" href="#guia-de-usuario-cs_psychology" title="Permanent link">&para;</a></h1>
+<h2 id="psicologia-y-llamadas-familiares">Psicología y Llamadas Familiares<a class="headerlink" href="#psicologia-y-llamadas-familiares" title="Permanent link">&para;</a></h2>
+<p><strong>Módulo:</strong> <code>cs_psychology</code> v1.1.0<br />
+<strong>Perfil:</strong> Psicólogos, coordinadores<br />
+<strong>Menú principal:</strong> <code>Psicología</code></p>
+<hr />
+<h2 id="para-que-sirve">¿Para qué sirve?<a class="headerlink" href="#para-que-sirve" title="Permanent link">&para;</a></h2>
+<p>Gestiona toda la actividad psicológica del residente:
+- <strong>Evaluación psicológica inicial</strong> al ingreso (hipótesis, antecedentes, riesgos, plan)
+- <strong>Sesiones de psicología</strong> individuales, familiares, grupales o de coordinación — sincronizadas automáticamente con el calendario de Odoo
+- <strong>Llamadas y contactos familiares</strong> visibles desde la ficha del residente
+- <strong>Calendario</strong> con todas las citas psicológicas del centro en vista mensual/semanal/diaria</p>
+<hr />
+<h2 id="acceso-al-modulo">Acceso al módulo<a class="headerlink" href="#acceso-al-modulo" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>Menú superior → Psicología
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Submenú</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Citas (calendario)</code></td>
+<td>Vista calendario de todas las sesiones</td>
+</tr>
+<tr>
+<td><code>Sesiones</code></td>
+<td>Lista de sesiones psicológicas</td>
+</tr>
+<tr>
+<td><code>Evaluación inicial</code></td>
+<td>Evaluaciones iniciales al ingreso</td>
+</tr>
+<tr>
+<td><code>Contactos familia</code></td>
+<td>Registro de llamadas y contactos familiares</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="parte-1-evaluacion-psicologica-inicial">Parte 1 — Evaluación psicológica inicial<a class="headerlink" href="#parte-1-evaluacion-psicologica-inicial" title="Permanent link">&para;</a></h2>
+<h3 id="que-es">¿Qué es?<a class="headerlink" href="#que-es" title="Permanent link">&para;</a></h3>
+<p>Documento de primer contacto clínico psicológico. Se crea durante la admisión (Paso 4) o de forma independiente. Recoge hipótesis diagnóstica, antecedentes, riesgo y plan inicial.</p>
+<h3 id="11-crear-una-evaluacion-inicial">1.1 Crear una evaluación inicial<a class="headerlink" href="#11-crear-una-evaluacion-inicial" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Psicología &gt; Evaluación inicial &gt; Nuevo</code></p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th style="text-align: center;">Obligatorio</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Residente</td>
+<td style="text-align: center;">✓</td>
+<td>Paciente evaluado</td>
+</tr>
+<tr>
+<td>Fecha</td>
+<td style="text-align: center;">✓</td>
+<td>Fecha de la evaluación</td>
+</tr>
+<tr>
+<td>Psicólogo/a</td>
+<td style="text-align: center;">—</td>
+<td>Solo acepta trabajadores con puesto "Psicólogo"</td>
+</tr>
+<tr>
+<td>Motivo de derivación / demanda</td>
+<td style="text-align: center;">—</td>
+<td>Por qué llega al centro y qué pide</td>
+</tr>
+<tr>
+<td>Antecedentes relevantes</td>
+<td style="text-align: center;">—</td>
+<td>Historia psicopatológica, consumos, traumas...</td>
+</tr>
+<tr>
+<td>Hipótesis / impresión inicial</td>
+<td style="text-align: center;">—</td>
+<td>Formulación clínica provisional</td>
+</tr>
+<tr>
+<td>Riesgo / alertas</td>
+<td style="text-align: center;">—</td>
+<td>Riesgo suicida, heteroagresividad, autolesiones...</td>
+</tr>
+<tr>
+<td>Recomendaciones / plan inicial</td>
+<td style="text-align: center;">—</td>
+<td>Objetivos, frecuencia de sesiones, derivaciones</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Vincular un formulario de evaluación estandarizado:</strong>
+1. Selecciona una <strong>Plantilla</strong> (solo plantillas publicadas del módulo <code>cs_patient_followup_forms</code>)
+2. Se crea automáticamente una evaluación vinculada
+3. Rellena las escalas o ítems del formulario desde ese vínculo
+4. El formulario puede generarse en PDF</p>
+<p><strong>Adjuntos:</strong> sube informes psicológicos previos, test proyectivos escaneados, documentación clínica.</p>
+<h3 id="12-estados">1.2 Estados<a class="headerlink" href="#12-estados" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Estado</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Borrador</code></td>
+<td>En elaboración</td>
+</tr>
+<tr>
+<td><code>Cerrada</code></td>
+<td>Evaluación finalizada y firmada</td>
+</tr>
+</tbody>
+</table>
+<p>Haz clic en <strong>"Cerrar evaluación"</strong> para pasar a estado Cerrada.<br />
+Haz clic en <strong>"Reabrir"</strong> si necesitas editarla de nuevo.</p>
+<p>[SCREENSHOT: Evaluación inicial con hipótesis y riesgo rellenos]</p>
+<hr />
+<h2 id="parte-2-sesiones-de-psicologia">Parte 2 — Sesiones de psicología<a class="headerlink" href="#parte-2-sesiones-de-psicologia" title="Permanent link">&para;</a></h2>
+<h3 id="que-es-una-sesion">¿Qué es una sesión?<a class="headerlink" href="#que-es-una-sesion" title="Permanent link">&para;</a></h3>
+<p>Registro de cada encuentro terapéutico. Al crear o modificar una sesión, el sistema <strong>sincroniza automáticamente</strong> una cita en el calendario de Odoo.</p>
+<h3 id="21-crear-una-sesion">2.1 Crear una sesión<a class="headerlink" href="#21-crear-una-sesion" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Psicología &gt; Sesiones &gt; Nuevo</code></p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th style="text-align: center;">Obligatorio</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Residente</td>
+<td style="text-align: center;">✓</td>
+<td>Paciente</td>
+</tr>
+<tr>
+<td>Fecha y hora</td>
+<td style="text-align: center;">✓</td>
+<td>Inicio de la sesión</td>
+</tr>
+<tr>
+<td>Duración (min)</td>
+<td style="text-align: center;">—</td>
+<td>Por defecto 50 minutos</td>
+</tr>
+<tr>
+<td>Psicólogo/a</td>
+<td style="text-align: center;">—</td>
+<td>Trabajador con puesto "Psicólogo"</td>
+</tr>
+<tr>
+<td>Tipo de sesión</td>
+<td style="text-align: center;">—</td>
+<td>Individual / Familiar / Grupal / Coordinación</td>
+</tr>
+<tr>
+<td>Resumen / objetivos</td>
+<td style="text-align: center;">—</td>
+<td>Qué se trabajó o qué se pretende</td>
+</tr>
+<tr>
+<td>Notas clínicas</td>
+<td style="text-align: center;">—</td>
+<td>Registro clínico de la sesión (confidencial)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Vincular formulario de evaluación:</strong> igual que en la evaluación inicial — selecciona plantilla y se crea la evaluación vinculada.</p>
+<p><strong>Adjuntos:</strong> materiales terapéuticos, informes, test aplicados.</p>
+<h3 id="22-sincronizacion-automatica-con-el-calendario">2.2 Sincronización automática con el calendario<a class="headerlink" href="#22-sincronizacion-automatica-con-el-calendario" title="Permanent link">&para;</a></h3>
+<p>Al guardar la sesión, el sistema crea o actualiza automáticamente una <strong>cita en el calendario de Odoo</strong> con:
+- Título: <code>Psicología — [Nombre residente] ([Tipo])</code>
+- Inicio y fin calculado con la duración
+- Participantes: residente + psicólogo
+- Ubicación: residencia y habitación del residente
+- Privacidad: confidencial
+- Estado: ocupado</p>
+<blockquote>
+<p>Si modificas la fecha/hora en el <strong>calendario</strong>, la sesión se actualiza automáticamente también. La sincronización es bidireccional.</p>
+</blockquote>
+<p>Para abrir la cita en el calendario desde la ficha de la sesión: botón <strong>"Ver cita en calendario"</strong>.</p>
+<h3 id="23-estados-de-la-sesion">2.3 Estados de la sesión<a class="headerlink" href="#23-estados-de-la-sesion" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code>[Planificada] → [Realizada]
+             ↘ [Cancelada] → [Planificada]
+</code></pre></div>
+<ul>
+<li><strong>"Marcar como realizada"</strong> — registra que la sesión se celebró</li>
+<li><strong>"Cancelar"</strong> — la sesión no tuvo lugar (el evento de calendario se archiva)</li>
+<li><strong>"Reabrir"</strong> — vuelve a estado planificada</li>
+</ul>
+<h3 id="24-ver-sesiones-desde-la-ficha-del-residente">2.4 Ver sesiones desde la ficha del residente<a class="headerlink" href="#24-ver-sesiones-desde-la-ficha-del-residente" title="Permanent link">&para;</a></h3>
+<p>En la ficha del residente (<code>Centro Sanitario &gt; Residentes</code>), el contador <strong>"Sesiones Psicología (N)"</strong> en la cabecera abre directamente la lista de todas las sesiones de ese residente.</p>
+<p>[SCREENSHOT: Lista de sesiones con tipos y estados]</p>
+<hr />
+<h2 id="parte-3-citas-en-el-calendario">Parte 3 — Citas en el calendario<a class="headerlink" href="#parte-3-citas-en-el-calendario" title="Permanent link">&para;</a></h2>
+<p><strong>Ruta:</strong> <code>Psicología &gt; Citas (calendario)</code></p>
+<p>Vista filtrada del calendario de Odoo que muestra <strong>solo las citas de psicología</strong> del centro.</p>
+<h3 id="vistas-disponibles">Vistas disponibles:<a class="headerlink" href="#vistas-disponibles" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Mes</strong> — visión general del mes</li>
+<li><strong>Semana</strong> — planificación semanal</li>
+<li><strong>Día</strong> — agenda del día</li>
+<li><strong>Lista</strong> — listado cronológico</li>
+</ul>
+<h3 id="crear-una-sesion-desde-el-calendario">Crear una sesión desde el calendario:<a class="headerlink" href="#crear-una-sesion-desde-el-calendario" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Haz clic en un hueco del calendario</li>
+<li>Se crea un evento marcado como visita psicológica</li>
+<li>Rellena residente y psicólogo</li>
+<li>Al guardar, se crea automáticamente la sesión (<code>cs.psychology.session</code>) vinculada</li>
+</ol>
+<h3 id="campos-adicionales-en-la-cita-visibles-en-el-formulario-del-evento">Campos adicionales en la cita (visibles en el formulario del evento):<a class="headerlink" href="#campos-adicionales-en-la-cita-visibles-en-el-formulario-del-evento" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Residente</td>
+<td>Paciente — al seleccionarlo autocompleta residencia y habitación</td>
+</tr>
+<tr>
+<td>Residencia</td>
+<td>Centro</td>
+</tr>
+<tr>
+<td>Habitación</td>
+<td>Habitación del residente</td>
+</tr>
+<tr>
+<td>Psicólogo/a</td>
+<td>Profesional asignado</td>
+</tr>
+<tr>
+<td>Tipo de visita</td>
+<td>Individual / Familiar / Grupal / Coordinación / Otro</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Cambiar fecha/hora arrastrando la cita en el calendario actualiza automáticamente la fecha de la sesión vinculada.</p>
+</blockquote>
+<hr />
+<h2 id="parte-4-llamadas-y-contactos-familiares">Parte 4 — Llamadas y contactos familiares<a class="headerlink" href="#parte-4-llamadas-y-contactos-familiares" title="Permanent link">&para;</a></h2>
+<h3 id="que-es-un-contacto-familiar">¿Qué es un contacto familiar?<a class="headerlink" href="#que-es-un-contacto-familiar" title="Permanent link">&para;</a></h3>
+<p>Registro de cada comunicación con la familia del residente — llamadas, videollamadas, visitas presenciales. Visible tanto desde el menú de psicología como desde el bloque <strong>"Psicología — Llamadas y contactos familiares"</strong> en la ficha del residente.</p>
+<h3 id="41-registrar-una-llamada-familiar">4.1 Registrar una llamada familiar<a class="headerlink" href="#41-registrar-una-llamada-familiar" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Psicología &gt; Contactos familia &gt; Nuevo</code><br />
+O desde la ficha del residente → bloque "Llamadas y contactos familiares" → <strong>"Añadir una línea"</strong></p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th style="text-align: center;">Obligatorio</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Residente</td>
+<td style="text-align: center;">✓</td>
+<td>Paciente sobre quien se comunica</td>
+</tr>
+<tr>
+<td>Fecha y hora</td>
+<td style="text-align: center;">✓</td>
+<td>Momento del contacto</td>
+</tr>
+<tr>
+<td>Persona contactada</td>
+<td style="text-align: center;">✓</td>
+<td>Nombre (texto libre o desde familiar vinculado)</td>
+</tr>
+<tr>
+<td>Familiar vinculado</td>
+<td style="text-align: center;">—</td>
+<td>Sub-contacto del residente en Odoo (autocompleta el nombre)</td>
+</tr>
+<tr>
+<td>Relación con el residente</td>
+<td style="text-align: center;">—</td>
+<td>Madre, padre, hermano, tutor...</td>
+</tr>
+<tr>
+<td>Canal</td>
+<td style="text-align: center;">—</td>
+<td>Teléfono / Videollamada / Presencial / Otro</td>
+</tr>
+<tr>
+<td>Duración (min)</td>
+<td style="text-align: center;">—</td>
+<td>Minutos de la comunicación</td>
+</tr>
+<tr>
+<td>Resultado</td>
+<td style="text-align: center;">—</td>
+<td>Información / Coordinación / Incidencia / Apoyo emocional / Otro</td>
+</tr>
+<tr>
+<td>Notas</td>
+<td style="text-align: center;">—</td>
+<td>Contenido del contacto</td>
+</tr>
+<tr>
+<td>Profesional</td>
+<td style="text-align: center;">—</td>
+<td>Persona del centro que realizó el contacto</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Familiar vinculado vs. nombre libre:</strong>
+- Si el familiar ya es sub-contacto del residente en Odoo: selecciónalo en "Familiar vinculado" — el nombre se autocompleta
+- Si no está en el sistema: deja vacío "Familiar vinculado" y escribe el nombre directamente en "Persona contactada"</p>
+<h3 id="42-ver-todas-las-llamadas-de-un-residente-desde-su-ficha">4.2 Ver todas las llamadas de un residente desde su ficha<a class="headerlink" href="#42-ver-todas-las-llamadas-de-un-residente-desde-su-ficha" title="Permanent link">&para;</a></h3>
+<p>En la ficha del residente (<code>Centro Sanitario &gt; Residentes</code>), al final del formulario aparece el bloque:</p>
+<p><strong>"Psicología — Llamadas y contactos familiares"</strong></p>
+<p>Muestra la lista de todos los contactos familiares registrados para ese residente con fecha, persona, canal y resultado. Puedes añadir nuevos directamente desde ahí.</p>
+<p>[SCREENSHOT: Bloque llamadas familiares en ficha residente]</p>
+<hr />
+<h2 id="flujo-tipico-completo">Flujo típico completo<a class="headerlink" href="#flujo-tipico-completo" title="Permanent link">&para;</a></h2>
+<h3 id="escenario-seguimiento-semanal-de-un-residente">Escenario: Seguimiento semanal de un residente<a class="headerlink" href="#escenario-seguimiento-semanal-de-un-residente" title="Permanent link">&para;</a></h3>
+<p><strong>Lunes — Planificar sesiones de la semana:</strong>
+1. <code>Psicología &gt; Citas (calendario)</code> → vista semanal
+2. Haz clic en el miércoles a las 10:00 → crea cita para el residente
+3. La sesión queda planificada con evento en el calendario</p>
+<p><strong>Miércoles — Realizar la sesión:</strong>
+1. <code>Psicología &gt; Sesiones</code> → abre la sesión planificada
+2. Rellena "Notas clínicas" con lo trabajado
+3. Si se aplicó algún test: selecciona plantilla, rellena la evaluación
+4. Haz clic en <strong>"Marcar como realizada"</strong></p>
+<p><strong>Jueves — Llamada a la familia:</strong>
+1. <code>Psicología &gt; Contactos familia &gt; Nuevo</code>
+2. Residente + fecha/hora + Familiar vinculado (o nombre libre)
+3. Canal: Teléfono — Resultado: Coordinación
+4. Notas: resumen de lo comunicado</p>
+<p><strong>Viernes — Revisar evaluación inicial si es residente nuevo:</strong>
+1. <code>Psicología &gt; Evaluación inicial</code> → abre la evaluación del residente
+2. Actualiza hipótesis o plan si ha cambiado
+3. Cierra la evaluación</p>
+<hr />
+<h2 id="casos-de-uso-frecuentes">Casos de uso frecuentes<a class="headerlink" href="#casos-de-uso-frecuentes" title="Permanent link">&para;</a></h2>
+<h3 id="el-psicologo-nuevo-no-aparece-en-el-campo-psicologoa">"El psicólogo nuevo no aparece en el campo Psicólogo/a"<a class="headerlink" href="#el-psicologo-nuevo-no-aparece-en-el-campo-psicologoa" title="Permanent link">&para;</a></h3>
+<p>El puesto del trabajador debe ser exactamente <code>psicólogo</code> (en minúsculas). Revisa en <code>Centro Sanitario &gt; Trabajadores &gt; [trabajador] &gt; Puesto de Trabajo</code>.</p>
+<h3 id="quiero-ver-todas-las-sesiones-del-mes-de-un-residente">"Quiero ver todas las sesiones del mes de un residente"<a class="headerlink" href="#quiero-ver-todas-las-sesiones-del-mes-de-un-residente" title="Permanent link">&para;</a></h3>
+<ol>
+<li><code>Psicología &gt; Sesiones</code></li>
+<li>Busca por nombre del residente</li>
+<li>Agrupa por fecha o filtra por mes desde la barra de búsqueda</li>
+</ol>
+<h3 id="una-sesion-fue-cancelada-pero-sigue-en-el-calendario">"Una sesión fue cancelada pero sigue en el calendario"<a class="headerlink" href="#una-sesion-fue-cancelada-pero-sigue-en-el-calendario" title="Permanent link">&para;</a></h3>
+<p>Al cancelar la sesión, el evento de calendario se archiva (no se borra, queda inactivo). Para verlo: en el calendario de Odoo, activa los filtros de eventos archivados.</p>
+<h3 id="quiero-registrar-una-visita-familiar-presencial">"Quiero registrar una visita familiar presencial"<a class="headerlink" href="#quiero-registrar-una-visita-familiar-presencial" title="Permanent link">&para;</a></h3>
+<ol>
+<li><code>Psicología &gt; Contactos familia &gt; Nuevo</code></li>
+<li>Canal: <code>Presencial</code></li>
+<li>Resultado: según el contenido de la visita</li>
+<li>Anota en "Notas" lo relevante clínicamente</li>
+</ol>
+<h3 id="la-sesion-se-creo-en-el-calendario-sin-el-residente-como-participante">"La sesión se creó en el calendario sin el residente como participante"<a class="headerlink" href="#la-sesion-se-creo-en-el-calendario-sin-el-residente-como-participante" title="Permanent link">&para;</a></h3>
+<p>Ocurre si el residente no tiene contacto (<code>partner_id</code>) vinculado. Verifica en la ficha del residente que el campo "Contacto (Paciente)" no está vacío.</p>
+<hr />
+<h2 id="errores-y-avisos-comunes">Errores y avisos comunes<a class="headerlink" href="#errores-y-avisos-comunes" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Situación</th>
+<th>Causa</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>El psicólogo no aparece en el campo</td>
+<td>Puesto no es "psicólogo" exacto</td>
+<td>Revisa el puesto en <code>Centro Sanitario &gt; Trabajadores</code></td>
+</tr>
+<tr>
+<td>La sesión no crea evento en calendario</td>
+<td>El módulo <code>calendar</code> no está activo</td>
+<td>Verifica en Ajustes &gt; Aplicaciones que el módulo Calendario está instalado</td>
+</tr>
+<tr>
+<td>"Persona contactada" es obligatorio</td>
+<td>Falta nombre al registrar llamada</td>
+<td>Selecciona familiar vinculado (autocompleta) o escribe el nombre manualmente</td>
+</tr>
+<tr>
+<td>El bloque de llamadas no aparece en la ficha del residente</td>
+<td>Módulo <code>cs_psychology</code> no instalado</td>
+<td>Instala el módulo</td>
+</tr>
+<tr>
+<td>Cambio de hora en calendario no actualiza la sesión</td>
+<td>Solo se sincronizan cambios en <code>start</code>/<code>stop</code>/<code>duration</code></td>
+<td>Otros campos (notas, tipo) se editan desde <code>Psicología &gt; Sesiones</code></td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.highlight", "search.share", "search.suggest", "content.code.copy", "content.tabs.link", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

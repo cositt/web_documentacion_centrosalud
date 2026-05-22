@@ -1,0 +1,2078 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Sistema de gestión para Centro Residencial Equilibrium — Odoo 19.0">
+      
+      
+        <meta name="author" content="Equilibrium">
+      
+      
+        <link rel="canonical" href="https://cositt.github.io/web_documentacion_centrosalud/07_cs_monitoring/guia/">
+      
+      
+        <link rel="prev" href="../../06_cs_psychology/guia/">
+      
+      
+        <link rel="next" href="../../08_cs_patient_followup_forms/guia/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>07 · Monitoreo - Equilibrium · Documentación</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#guia-de-usuario-cs_monitoring-monitorizacion-diaria" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../.." title="Equilibrium · Documentación" class="md-header__button md-logo" aria-label="Equilibrium · Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Equilibrium · Documentación
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              07 · Monitoreo
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Cambiar a modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Cambiar a modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Compartir" aria-label="Compartir" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../01_cs_resident/guia/" class="md-tabs__link">
+          
+  
+  
+  Módulos
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Equilibrium · Documentación" class="md-nav__button md-logo" aria-label="Equilibrium · Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Equilibrium · Documentación
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Módulos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Módulos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01_cs_resident/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 · Residentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02_cs_purse_pocket/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 · Monedero
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03_cs_admission/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 · Admisión
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04_cs_medical_care/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 · Atención Médica
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05_cs_cima/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 · CIMA Medicamentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06_cs_psychology/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 · Psicología
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 · Monitoreo
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 · Monitoreo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#para-que-sirve-este-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve este módulo?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceso-al-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceso al módulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-1-checklists-diarios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 1 — Checklists diarios
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 1 — Checklists diarios">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#para-que-sirve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#crear-un-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Crear un checklist
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#estados" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Estados
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-2-plantillas-de-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 2 — Plantillas de checklist
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 2 — Plantillas de checklist">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#crear-una-plantilla" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Crear una plantilla
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-3-temperaturas-corporales" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 3 — Temperaturas corporales
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 3 — Temperaturas corporales">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#para-que-sirve_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#crear-un-registro" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Crear un registro
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#consultar-el-historico-de-un-residente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Consultar el histórico de un residente
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-4-temperaturas-de-alimentos-haccp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 4 — Temperaturas de alimentos (HACCP)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 4 — Temperaturas de alimentos (HACCP)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#para-que-sirve_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#crear-un-registro-de-temperatura-de-alimentos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Crear un registro de temperatura de alimentos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rangos-habituales-por-tipo-de-alimento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rangos habituales por tipo de alimento
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-5-guardias-de-monitoras" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 5 — Guardias de monitoras
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 5 — Guardias de monitoras">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#para-que-sirve_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#crear-una-guardia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Crear una guardia
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flujo-completo-con-ejemplo-real" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flujo completo con ejemplo real
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#casos-de-uso-frecuentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Casos de uso frecuentes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Casos de uso frecuentes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#registro-haccp-de-bandeja-caliente-fuera-de-rango" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Registro HACCP de bandeja caliente fuera de rango
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#residente-con-fiebre-recurrente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Residente con fiebre recurrente
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#checklist-global-de-residencia-no-por-residente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Checklist global de residencia (no por residente)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#guardia-de-fin-de-semana-con-varias-monitoras" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Guardia de fin de semana con varias monitoras
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#errores-y-avisos-comunes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errores y avisos comunes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../08_cs_patient_followup_forms/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 · Formularios
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../09_cs_piai/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 · PIAI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../10_cs_documents/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 · Documentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../11_cs_dni_ocr/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 · DNI OCR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../12_cs_residential_stock/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 · Inventario
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#para-que-sirve-este-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve este módulo?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceso-al-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceso al módulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-1-checklists-diarios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 1 — Checklists diarios
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 1 — Checklists diarios">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#para-que-sirve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#crear-un-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Crear un checklist
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#estados" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Estados
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-2-plantillas-de-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 2 — Plantillas de checklist
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 2 — Plantillas de checklist">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#crear-una-plantilla" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Crear una plantilla
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-3-temperaturas-corporales" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 3 — Temperaturas corporales
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 3 — Temperaturas corporales">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#para-que-sirve_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#crear-un-registro" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Crear un registro
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#consultar-el-historico-de-un-residente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Consultar el histórico de un residente
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-4-temperaturas-de-alimentos-haccp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 4 — Temperaturas de alimentos (HACCP)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 4 — Temperaturas de alimentos (HACCP)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#para-que-sirve_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#crear-un-registro-de-temperatura-de-alimentos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Crear un registro de temperatura de alimentos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rangos-habituales-por-tipo-de-alimento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rangos habituales por tipo de alimento
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-5-guardias-de-monitoras" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 5 — Guardias de monitoras
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 5 — Guardias de monitoras">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#para-que-sirve_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#crear-una-guardia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Crear una guardia
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flujo-completo-con-ejemplo-real" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flujo completo con ejemplo real
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#casos-de-uso-frecuentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Casos de uso frecuentes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Casos de uso frecuentes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#registro-haccp-de-bandeja-caliente-fuera-de-rango" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Registro HACCP de bandeja caliente fuera de rango
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#residente-con-fiebre-recurrente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Residente con fiebre recurrente
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#checklist-global-de-residencia-no-por-residente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Checklist global de residencia (no por residente)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#guardia-de-fin-de-semana-con-varias-monitoras" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Guardia de fin de semana con varias monitoras
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#errores-y-avisos-comunes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errores y avisos comunes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navegación" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Inicio
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../../01_cs_resident/guia/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Módulos
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="guia-de-usuario-cs_monitoring-monitorizacion-diaria">Guía de usuario — cs_monitoring: Monitorización diaria<a class="headerlink" href="#guia-de-usuario-cs_monitoring-monitorizacion-diaria" title="Permanent link">&para;</a></h1>
+<h2 id="para-que-sirve-este-modulo">¿Para qué sirve este módulo?<a class="headerlink" href="#para-que-sirve-este-modulo" title="Permanent link">&para;</a></h2>
+<p><code>cs_monitoring</code> agrupa cuatro registros operativos que las monitoras cumplimentan cada día:</p>
+<ol>
+<li><strong>Checklists diarios</strong> — verificaciones de bienestar del residente (estado general, higiene, ingestas, medicación, etc.)</li>
+<li><strong>Temperaturas corporales</strong> — toma y registro de temperatura de los residentes</li>
+<li><strong>Temperaturas de alimentos (HACCP)</strong> — control de temperatura en recepción y reconstitución de bandejas, exigido por normativa sanitaria</li>
+<li><strong>Guardias de monitoras</strong> — registro de inicio/fin de turno, incidencias y relevo</li>
+</ol>
+<hr />
+<h2 id="acceso-al-modulo">Acceso al módulo<a class="headerlink" href="#acceso-al-modulo" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>Menú principal → <strong>Monitoreo</strong></p>
+</blockquote>
+<p>Submenús disponibles:</p>
+<table>
+<thead>
+<tr>
+<th>Submenú</th>
+<th>Contenido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Temperaturas</td>
+<td>Registros de temperatura corporal de residentes</td>
+</tr>
+<tr>
+<td>Checklists diarios</td>
+<td>Formularios de seguimiento diario</td>
+</tr>
+<tr>
+<td>Plantillas de checklist</td>
+<td>Configuración de ítems reutilizables</td>
+</tr>
+<tr>
+<td>Temperaturas de alimentos</td>
+<td>Control HACCP de comidas</td>
+</tr>
+<tr>
+<td>Guardias de monitoras</td>
+<td>Registro de turnos y relevos</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="parte-1-checklists-diarios">Parte 1 — Checklists diarios<a class="headerlink" href="#parte-1-checklists-diarios" title="Permanent link">&para;</a></h2>
+<h3 id="para-que-sirve">¿Para qué sirve?<a class="headerlink" href="#para-que-sirve" title="Permanent link">&para;</a></h3>
+<p>Cada jornada, la monitora crea un checklist por residente (o por residencia, si es global) para verificar que se han atendido todos los aspectos de cuidado: constantes, higiene, comida, medicación, movilización y comportamiento.</p>
+<h3 id="crear-un-checklist">Crear un checklist<a class="headerlink" href="#crear-un-checklist" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Monitoreo</strong> → <strong>Checklists diarios</strong> → <strong>Nuevo</strong>.</li>
+<li>Rellenar campos principales:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Obligatorio</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Fecha</strong></td>
+<td>Sí</td>
+<td>Por defecto hoy</td>
+</tr>
+<tr>
+<td><strong>Residencia</strong></td>
+<td>Sí</td>
+<td>Se rellena automáticamente al seleccionar el residente</td>
+</tr>
+<tr>
+<td><strong>Residente (opcional)</strong></td>
+<td>No</td>
+<td>Si es específico de un residente; si es global de la residencia, dejar vacío</td>
+</tr>
+<tr>
+<td><strong>Monitora / responsable</strong></td>
+<td>No</td>
+<td>Quién ejecuta el checklist</td>
+</tr>
+<tr>
+<td><strong>Plantilla</strong></td>
+<td>No</td>
+<td>Carga ítems predefinidos automáticamente</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Cargar ítems:</li>
+<li><strong>Opción A — Plantilla:</strong> Seleccionar plantilla en el campo correspondiente; los ítems se cargan solos. Pulsar <strong>Aplicar plantilla</strong> si no se cargaron automáticamente.</li>
+<li><strong>Opción B — Estándar:</strong> Pulsar <strong>Cargar ítems estándar</strong> para añadir los 6 ítems por defecto del sistema.</li>
+<li>
+<p><strong>Opción C — Manual:</strong> Añadir ítems directamente en la tabla.</p>
+</li>
+<li>
+<p>Ítems por defecto (botón <strong>Cargar ítems estándar</strong>):</p>
+</li>
+<li>Constantes y estado general</li>
+<li>Higiene y confort</li>
+<li>Ingestas (dieta / hidratación)</li>
+<li>Medicación según pauta</li>
+<li>Movilización y cambios posturales</li>
+<li>
+<p>Participación / comportamiento</p>
+</li>
+<li>
+<p>Para cada ítem: marcar la casilla <strong>OK</strong> si se ha completado correctamente. Añadir <strong>Observaciones</strong> si hay algo a destacar.</p>
+</li>
+<li>Añadir <strong>Notas generales</strong> al final si hay incidencias globales.</li>
+<li>Pulsar <strong>Marcar como hecho</strong> para cerrar el checklist. (Se puede reabrir con <strong>Volver a borrador</strong>.)</li>
+</ol>
+<h3 id="estados">Estados<a class="headerlink" href="#estados" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Estado</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Borrador</strong></td>
+<td>En proceso, editable</td>
+</tr>
+<tr>
+<td><strong>Hecho</strong></td>
+<td>Completado y cerrado</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>[SCREENSHOT: formulario de checklist con ítems marcados]</p>
+</blockquote>
+<hr />
+<h2 id="parte-2-plantillas-de-checklist">Parte 2 — Plantillas de checklist<a class="headerlink" href="#parte-2-plantillas-de-checklist" title="Permanent link">&para;</a></h2>
+<p>Las plantillas permiten tener conjuntos de ítems predefinidos para reutilizar en cada turno sin tener que escribirlos de nuevo.</p>
+<h3 id="crear-una-plantilla">Crear una plantilla<a class="headerlink" href="#crear-una-plantilla" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Monitoreo</strong> → <strong>Plantillas de checklist</strong> → <strong>Nuevo</strong>.</li>
+<li>Dar nombre a la plantilla (p. ej. "Turno mañana - planta 1").</li>
+<li>Añadir ítems en la tabla con su texto y orden.</li>
+<li>Guardar.</li>
+</ol>
+<p>La plantilla ya está disponible en el campo <strong>Plantilla</strong> de cualquier checklist nuevo.</p>
+<blockquote>
+<p><strong>Nota:</strong> Al seleccionar una plantilla en un checklist, los ítems se añaden sin duplicar los que ya existían.</p>
+</blockquote>
+<hr />
+<h2 id="parte-3-temperaturas-corporales">Parte 3 — Temperaturas corporales<a class="headerlink" href="#parte-3-temperaturas-corporales" title="Permanent link">&para;</a></h2>
+<h3 id="para-que-sirve_1">¿Para qué sirve?<a class="headerlink" href="#para-que-sirve_1" title="Permanent link">&para;</a></h3>
+<p>Registro de cada toma de temperatura de un residente: valor, vía de medición, fecha/hora y quién la tomó. Permite hacer seguimiento de fiebres y detectar tendencias.</p>
+<h3 id="crear-un-registro">Crear un registro<a class="headerlink" href="#crear-un-registro" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Monitoreo</strong> → <strong>Temperaturas</strong> → <strong>Nuevo</strong>.</li>
+<li>Campos:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Obligatorio</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Residente</strong></td>
+<td>Sí</td>
+<td>Al seleccionarlo, residencia y habitación se rellenan automáticamente</td>
+</tr>
+<tr>
+<td><strong>Fecha y hora</strong></td>
+<td>Sí</td>
+<td>Por defecto ahora</td>
+</tr>
+<tr>
+<td><strong>Temperatura (°C)</strong></td>
+<td>Sí</td>
+<td>Rango válido: 30,0 °C – 45,0 °C. Fuera de rango: error de validación</td>
+</tr>
+<tr>
+<td><strong>Vía de medición</strong></td>
+<td>No</td>
+<td>Oral, Axilar, Timpánica, Rectal, Otro (por defecto: Axilar)</td>
+</tr>
+<tr>
+<td><strong>Registrado por</strong></td>
+<td>No</td>
+<td>Monitora o profesional que tomó el dato</td>
+</tr>
+<tr>
+<td><strong>Observaciones</strong></td>
+<td>No</td>
+<td>Notas adicionales (síntomas, contexto)</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Guardar. La referencia se genera automáticamente.</li>
+</ol>
+<blockquote>
+<p><strong>Validación importante:</strong> El sistema rechaza temperaturas inferiores a 30,0 °C o superiores a 45,0 °C — probablemente error de escritura.</p>
+</blockquote>
+<h3 id="consultar-el-historico-de-un-residente">Consultar el histórico de un residente<a class="headerlink" href="#consultar-el-historico-de-un-residente" title="Permanent link">&para;</a></h3>
+<ul>
+<li>En la lista: filtrar por <strong>Residente</strong> o buscar por nombre.</li>
+<li>Ordenación: más reciente primero.</li>
+</ul>
+<blockquote>
+<p>[SCREENSHOT: lista de temperaturas con varios residentes ordenadas por fecha]</p>
+</blockquote>
+<hr />
+<h2 id="parte-4-temperaturas-de-alimentos-haccp">Parte 4 — Temperaturas de alimentos (HACCP)<a class="headerlink" href="#parte-4-temperaturas-de-alimentos-haccp" title="Permanent link">&para;</a></h2>
+<h3 id="para-que-sirve_2">¿Para qué sirve?<a class="headerlink" href="#para-que-sirve_2" title="Permanent link">&para;</a></h3>
+<p>Control de temperatura obligatorio en dos momentos del ciclo de alimentación:
+- <strong>Recepción de comida:</strong> al llegar el catering o suministro
+- <strong>Reconstitución de bandeja:</strong> al servir/calentar antes de dar al residente</p>
+<p>Cada registro verifica automáticamente si la temperatura medida está dentro del rango definido. Los registros fuera de rango quedan marcados como incidencia.</p>
+<h3 id="crear-un-registro-de-temperatura-de-alimentos">Crear un registro de temperatura de alimentos<a class="headerlink" href="#crear-un-registro-de-temperatura-de-alimentos" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Monitoreo</strong> → <strong>Temperaturas de alimentos</strong> → <strong>Nuevo</strong>.</li>
+<li>Campos:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Obligatorio</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Residencia</strong></td>
+<td>Sí</td>
+<td>Residencia donde se realiza el control</td>
+</tr>
+<tr>
+<td><strong>Tipo de registro</strong></td>
+<td>Sí</td>
+<td><code>Recepción de comida</code> o <code>Reconstitución de bandeja</code></td>
+</tr>
+<tr>
+<td><strong>Alimento</strong></td>
+<td>Sí</td>
+<td>Nombre del alimento o preparación (p. ej. "Ensalada mixta", "Pollo guisado")</td>
+</tr>
+<tr>
+<td><strong>Temperatura medida (°C)</strong></td>
+<td>Sí</td>
+<td>Temperatura real medida con el termómetro</td>
+</tr>
+<tr>
+<td><strong>Temperatura mínima (°C)</strong></td>
+<td>Sí</td>
+<td>Límite inferior del rango aceptable (por defecto: 0,0 °C)</td>
+</tr>
+<tr>
+<td><strong>Temperatura máxima (°C)</strong></td>
+<td>Sí</td>
+<td>Límite superior del rango aceptable (por defecto: 8,0 °C)</td>
+</tr>
+<tr>
+<td><strong>Fecha y hora</strong></td>
+<td>Sí</td>
+<td>Por defecto ahora</td>
+</tr>
+<tr>
+<td><strong>Monitora / Responsable</strong></td>
+<td>No</td>
+<td>Quién realiza el control</td>
+</tr>
+<tr>
+<td><strong>Observaciones</strong></td>
+<td>No</td>
+<td>Incidencias, proveedor, lote, acciones correctoras</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>El campo <strong>Dentro del rango</strong> se calcula automáticamente: <code>Sí</code> si <code>temp_min ≤ temp_medida ≤ temp_max</code>.</li>
+<li>Guardar.</li>
+</ol>
+<h3 id="rangos-habituales-por-tipo-de-alimento">Rangos habituales por tipo de alimento<a class="headerlink" href="#rangos-habituales-por-tipo-de-alimento" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Tipo de alimento</th>
+<th>Rango recomendado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fríos (ensaladas, lácteos)</td>
+<td>0 °C – 8 °C</td>
+</tr>
+<tr>
+<td>Calientes (guisos, sopas)</td>
+<td>65 °C – 100 °C</td>
+</tr>
+<tr>
+<td>Congelados</td>
+<td>-18 °C – -10 °C</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Ajustar los rangos</strong> según el protocolo APPCC del centro — los valores por defecto (0–8 °C) son solo un ejemplo para alimentos fríos.</p>
+</blockquote>
+<hr />
+<h2 id="parte-5-guardias-de-monitoras">Parte 5 — Guardias de monitoras<a class="headerlink" href="#parte-5-guardias-de-monitoras" title="Permanent link">&para;</a></h2>
+<h3 id="para-que-sirve_3">¿Para qué sirve?<a class="headerlink" href="#para-que-sirve_3" title="Permanent link">&para;</a></h3>
+<p>Registro formal de cada turno de guardia: quién está de guardia, en qué residencia, cuándo empieza y termina, qué turno es y si hubo incidencias. También permite registrar el relevo (de qué guardia anterior recibe el turno).</p>
+<h3 id="crear-una-guardia">Crear una guardia<a class="headerlink" href="#crear-una-guardia" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Monitoreo</strong> → <strong>Guardias de monitoras</strong> → <strong>Nuevo</strong>.</li>
+<li>Campos:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Obligatorio</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Monitora</strong></td>
+<td>Sí</td>
+<td>Trabajadora que realiza la guardia</td>
+</tr>
+<tr>
+<td><strong>Residencia</strong></td>
+<td>Sí</td>
+<td>Residencia asignada</td>
+</tr>
+<tr>
+<td><strong>Inicio de guardia</strong></td>
+<td>Sí</td>
+<td>Fecha y hora de inicio (por defecto: ahora)</td>
+</tr>
+<tr>
+<td><strong>Fin de guardia</strong></td>
+<td>No</td>
+<td>Se rellena al terminar el turno</td>
+</tr>
+<tr>
+<td><strong>Turno</strong></td>
+<td>Sí</td>
+<td>Mañana / Tarde / Noche / Fin de semana</td>
+</tr>
+<tr>
+<td><strong>Relevo recibido de</strong></td>
+<td>No</td>
+<td>Enlace a la guardia del turno anterior (quién entregó)</td>
+</tr>
+<tr>
+<td><strong>Incidencias</strong></td>
+<td>No</td>
+<td>Texto libre con cualquier incidencia durante el turno</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Al terminar el turno: abrir la guardia y rellenar <strong>Fin de guardia</strong> + <strong>Incidencias</strong> si las hubo.</li>
+</ol>
+<blockquote>
+<p><strong>Validación:</strong> El sistema no permite que la fecha de fin sea anterior al inicio.</p>
+<p>[SCREENSHOT: formulario de guardia con turno de noche e incidencias registradas]</p>
+</blockquote>
+<hr />
+<h2 id="flujo-completo-con-ejemplo-real">Flujo completo con ejemplo real<a class="headerlink" href="#flujo-completo-con-ejemplo-real" title="Permanent link">&para;</a></h2>
+<p><strong>Turno de mañana — monitora Ana Pérez — Residencia Equilibrium 1</strong></p>
+<ol>
+<li><strong>Al llegar (8:00):</strong></li>
+<li>Crear guardia: Monitora <code>Ana Pérez</code>, Residencia <code>Equilibrium 1</code>, Turno <code>Mañana</code>, Inicio <code>08:00</code>.</li>
+<li>
+<p>Relevo recibido de: seleccionar la guardia de noche anterior.</p>
+</li>
+<li>
+<p><strong>Al recibir el catering (9:30):</strong></p>
+</li>
+<li><strong>Temperaturas de alimentos</strong> → <strong>Nuevo</strong>. Tipo: <code>Recepción de comida</code>.</li>
+<li>Alimento: <code>Ensalada César</code>. Temp. medida: <code>6,2 °C</code>. Rango: <code>0–8 °C</code>. Dentro del rango: ✓.</li>
+<li>
+<p>Alimento: <code>Pollo al horno</code>. Temp. medida: <code>72 °C</code>. Rango: <code>65–100 °C</code>. Dentro del rango: ✓.</p>
+</li>
+<li>
+<p><strong>Ronda de 10:00 — toma de temperatura a un residente:</strong></p>
+</li>
+<li>
+<p><strong>Temperaturas</strong> → <strong>Nuevo</strong>. Residente: <code>María García</code>. Temperatura: <code>37,8 °C</code>. Vía: <code>Axilar</code>. Observaciones: <code>Ligera febrícula, se comunica a enfermería</code>.</p>
+</li>
+<li>
+<p><strong>Checklist de 11:00:</strong></p>
+</li>
+<li><strong>Checklists diarios</strong> → <strong>Nuevo</strong>. Residente: <code>María García</code>. Fecha: hoy.</li>
+<li>Cargar plantilla <code>Turno mañana</code>. Marcar ítems completados. Observación en <code>Ingestas</code>: <code>Desayuno reducido por malestar</code>.</li>
+<li>
+<p><strong>Marcar como hecho</strong>.</p>
+</li>
+<li>
+<p><strong>Al terminar el turno (14:00):</strong></p>
+</li>
+<li>Abrir la guardia creada al llegar. Rellenar <strong>Fin de guardia</strong>: <code>14:00</code>.</li>
+<li>Incidencias: <code>María García con febrícula 37,8°C — informado a enfermería. Sin otros incidentes</code>.</li>
+</ol>
+<hr />
+<h2 id="casos-de-uso-frecuentes">Casos de uso frecuentes<a class="headerlink" href="#casos-de-uso-frecuentes" title="Permanent link">&para;</a></h2>
+<h3 id="registro-haccp-de-bandeja-caliente-fuera-de-rango">Registro HACCP de bandeja caliente fuera de rango<a class="headerlink" href="#registro-haccp-de-bandeja-caliente-fuera-de-rango" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Si temp. medida &lt; 65 °C en reconstitución: campo <strong>Dentro del rango</strong> → <code>No</code>.</li>
+<li>Añadir en <strong>Observaciones</strong> la acción correctora (recalentar, desechar, notificar a cocina).</li>
+<li>Este registro queda como evidencia documental para inspecciones sanitarias.</li>
+</ul>
+<h3 id="residente-con-fiebre-recurrente">Residente con fiebre recurrente<a class="headerlink" href="#residente-con-fiebre-recurrente" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Buscar en <strong>Temperaturas</strong> filtrando por residente → ver todas las tomas ordenadas cronológicamente.</li>
+<li>Si la tendencia supera 38 °C varios días: añadir observación en cada registro y comunicar al médico.</li>
+</ul>
+<h3 id="checklist-global-de-residencia-no-por-residente">Checklist global de residencia (no por residente)<a class="headerlink" href="#checklist-global-de-residencia-no-por-residente" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Crear checklist sin seleccionar <strong>Residente</strong> — solo con <strong>Residencia</strong>.</li>
+<li>Útil para verificaciones de instalaciones, material, limpieza de zonas comunes.</li>
+</ul>
+<h3 id="guardia-de-fin-de-semana-con-varias-monitoras">Guardia de fin de semana con varias monitoras<a class="headerlink" href="#guardia-de-fin-de-semana-con-varias-monitoras" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Crear una guardia por cada monitora con turno <code>Fin de semana</code> y sus horarios propios.</li>
+<li>No es necesario un registro conjunto; la vista de lista permite ver todas las guardias del fin de semana filtradas por residencia.</li>
+</ul>
+<hr />
+<h2 id="errores-y-avisos-comunes">Errores y avisos comunes<a class="headerlink" href="#errores-y-avisos-comunes" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Situación</th>
+<th>Causa</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>La temperatura debe estar entre 30,0 °C y 45,0 °C</code></td>
+<td>Temperatura corporal fuera del rango biológico posible</td>
+<td>Verificar la lectura del termómetro antes de guardar; probablemente es error de escritura</td>
+</tr>
+<tr>
+<td><code>La temperatura mínima debe ser menor que la máxima</code></td>
+<td>En temperatura de alimentos se puso mín &gt; máx</td>
+<td>Invertir los valores del rango</td>
+</tr>
+<tr>
+<td><code>El fin de guardia no puede ser anterior al inicio</code></td>
+<td>Error de fecha en la guardia</td>
+<td>Corregir la hora de fin</td>
+</tr>
+<tr>
+<td><code>La residencia del checklist debe coincidir con la del residente</code></td>
+<td>El residente pertenece a una residencia diferente</td>
+<td>Verificar la residencia asignada al residente en su ficha</td>
+</tr>
+<tr>
+<td>Plantilla no carga ítems automáticamente</td>
+<td>El campo plantilla se puso después de guardar</td>
+<td>Usar el botón <strong>Aplicar plantilla</strong> para forzar la carga</td>
+</tr>
+<tr>
+<td>No aparece el submenú <strong>Monitoreo</strong></td>
+<td>El módulo no está instalado</td>
+<td>Pedir al administrador que instale <code>cs_monitoring</code></td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pie" >
+        
+          
+          <a href="../../06_cs_psychology/guia/" class="md-footer__link md-footer__link--prev" aria-label="Anterior: 06 · Psicología">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                06 · Psicología
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../08_cs_patient_followup_forms/guia/" class="md-footer__link md-footer__link--next" aria-label="Siguiente: 08 · Formularios">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Siguiente
+              </span>
+              <div class="md-ellipsis">
+                08 · Formularios
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.highlight", "search.share", "search.suggest", "content.code.copy", "content.tabs.link", "toc.follow"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

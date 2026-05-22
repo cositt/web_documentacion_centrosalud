@@ -1,0 +1,2850 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Sistema de gestión para Centro Residencial Equilibrium — Odoo 19.0">
+      
+      
+        <meta name="author" content="Equilibrium">
+      
+      
+        <link rel="canonical" href="https://cositt.github.io/web_documentacion_centrosalud/04_cs_medical_care/guia/">
+      
+      
+        <link rel="prev" href="../../03_cs_admission/guia/">
+      
+      
+        <link rel="next" href="../../05_cs_cima/guia/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>04 · Atención Médica - Equilibrium · Documentación</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#guia-de-usuario-cs_medical_care" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../.." title="Equilibrium · Documentación" class="md-header__button md-logo" aria-label="Equilibrium · Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Equilibrium · Documentación
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              04 · Atención Médica
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Cambiar a modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Cambiar a modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Compartir" aria-label="Compartir" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../01_cs_resident/guia/" class="md-tabs__link">
+          
+  
+  
+  Módulos
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Equilibrium · Documentación" class="md-nav__button md-logo" aria-label="Equilibrium · Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Equilibrium · Documentación
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Módulos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Módulos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01_cs_resident/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 · Residentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02_cs_purse_pocket/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 · Monedero
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03_cs_admission/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 · Admisión
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 · Atención Médica
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 · Atención Médica
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#atencion-medica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Atención Médica
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#para-que-sirve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceso-al-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceso al módulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceso-desde-la-ficha-del-residente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceso desde la ficha del residente
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-1-consultas-medicas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 1 — Consultas Médicas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 1 — Consultas Médicas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-una-consulta-medica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es una consulta médica?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11-crear-una-consulta-medica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Crear una consulta médica
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-flujo-de-estados-de-una-consulta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Flujo de estados de una consulta
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-2-prescripciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 2 — Prescripciones
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 2 — Prescripciones">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-una-prescripcion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es una prescripción?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#21-crear-una-prescripcion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Crear una prescripción
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-anadir-medicamentos-lineas-de-prescripcion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Añadir medicamentos (líneas de prescripción)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-estados-de-la-prescripcion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Estados de la prescripción
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-3-tratamientos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 3 — Tratamientos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 3 — Tratamientos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-un-tratamiento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es un tratamiento?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#31-crear-un-tratamiento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Crear un tratamiento
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-4-analgesia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 4 — Analgesia
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 4 — Analgesia">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-un-registro-de-analgesia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es un registro de analgesia?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#41-registrar-analgesia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Registrar analgesia
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-5-rescates-asistenciales" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 5 — Rescates asistenciales
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 5 — Rescates asistenciales">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-un-rescate-asistencial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es un rescate asistencial?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#51-registrar-un-rescate-asistencial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 Registrar un rescate asistencial
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-6-tests-y-pruebas-clinicas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 6 — Tests y pruebas clínicas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 6 — Tests y pruebas clínicas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-un-test-clinico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es un test clínico?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#61-registrar-un-test-clinico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 Registrar un test clínico
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-7-rescates-prn-monitoras" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 7 — Rescates PRN (monitoras)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 7 — Rescates PRN (monitoras)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-un-rescate-prn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es un rescate PRN?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#71-registrar-un-rescate-prn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1 Registrar un rescate PRN
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72-confirmar-el-registro-prn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2 Confirmar el registro PRN
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-8-seguimiento-medico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 8 — Seguimiento médico
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 8 — Seguimiento médico">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-un-seguimiento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es un seguimiento?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#81-crear-un-seguimiento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1 Crear un seguimiento
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-9-historia-clinica-basica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 9 — Historia clínica (básica)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 9 — Historia clínica (básica)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-la-historia-clinica-basica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es la historia clínica básica?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#91-anadir-una-entrada-al-historial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.1 Añadir una entrada al historial
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-10-hoja-de-emergencias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 10 — Hoja de Emergencias
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 10 — Hoja de Emergencias">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-la-hoja-de-emergencias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es la hoja de emergencias?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#contenido-de-la-hoja" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contenido de la hoja:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#imprimir-la-hoja-de-emergencias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Imprimir la hoja de emergencias:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flujo-tipico-completo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flujo típico completo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Flujo típico completo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#escenario-consulta-de-seguimiento-semanal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Escenario: Consulta de seguimiento semanal
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#casos-de-uso-frecuentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Casos de uso frecuentes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Casos de uso frecuentes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#el-residente-se-ha-caido-en-el-bano" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "El residente se ha caído en el baño"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#una-monitora-administra-un-ansiolitico-de-rescate-a-las-2am" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Una monitora administra un ansiolítico de rescate a las 2am"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quiero-ver-todas-las-prescripciones-activas-de-un-residente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Quiero ver todas las prescripciones activas de un residente"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#el-medico-quiere-saber-cuantos-rescates-ha-tenido-un-residente-este-mes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "El médico quiere saber cuántos rescates ha tenido un residente este mes"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hay-que-entregar-un-resumen-medico-al-hospital" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Hay que entregar un resumen médico al hospital"
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#errores-y-avisos-comunes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errores y avisos comunes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05_cs_cima/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 · CIMA Medicamentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06_cs_psychology/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 · Psicología
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07_cs_monitoring/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 · Monitoreo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../08_cs_patient_followup_forms/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 · Formularios
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../09_cs_piai/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 · PIAI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../10_cs_documents/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 · Documentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../11_cs_dni_ocr/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 · DNI OCR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../12_cs_residential_stock/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 · Inventario
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#atencion-medica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Atención Médica
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#para-que-sirve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceso-al-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceso al módulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceso-desde-la-ficha-del-residente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceso desde la ficha del residente
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-1-consultas-medicas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 1 — Consultas Médicas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 1 — Consultas Médicas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-una-consulta-medica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es una consulta médica?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11-crear-una-consulta-medica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Crear una consulta médica
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-flujo-de-estados-de-una-consulta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Flujo de estados de una consulta
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-2-prescripciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 2 — Prescripciones
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 2 — Prescripciones">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-una-prescripcion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es una prescripción?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#21-crear-una-prescripcion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Crear una prescripción
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-anadir-medicamentos-lineas-de-prescripcion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Añadir medicamentos (líneas de prescripción)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-estados-de-la-prescripcion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Estados de la prescripción
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-3-tratamientos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 3 — Tratamientos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 3 — Tratamientos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-un-tratamiento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es un tratamiento?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#31-crear-un-tratamiento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Crear un tratamiento
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-4-analgesia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 4 — Analgesia
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 4 — Analgesia">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-un-registro-de-analgesia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es un registro de analgesia?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#41-registrar-analgesia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Registrar analgesia
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-5-rescates-asistenciales" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 5 — Rescates asistenciales
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 5 — Rescates asistenciales">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-un-rescate-asistencial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es un rescate asistencial?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#51-registrar-un-rescate-asistencial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 Registrar un rescate asistencial
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-6-tests-y-pruebas-clinicas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 6 — Tests y pruebas clínicas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 6 — Tests y pruebas clínicas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-un-test-clinico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es un test clínico?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#61-registrar-un-test-clinico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 Registrar un test clínico
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-7-rescates-prn-monitoras" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 7 — Rescates PRN (monitoras)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 7 — Rescates PRN (monitoras)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-un-rescate-prn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es un rescate PRN?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#71-registrar-un-rescate-prn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1 Registrar un rescate PRN
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72-confirmar-el-registro-prn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2 Confirmar el registro PRN
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-8-seguimiento-medico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 8 — Seguimiento médico
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 8 — Seguimiento médico">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-un-seguimiento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es un seguimiento?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#81-crear-un-seguimiento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1 Crear un seguimiento
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-9-historia-clinica-basica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 9 — Historia clínica (básica)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 9 — Historia clínica (básica)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-la-historia-clinica-basica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es la historia clínica básica?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#91-anadir-una-entrada-al-historial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.1 Añadir una entrada al historial
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-10-hoja-de-emergencias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 10 — Hoja de Emergencias
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 10 — Hoja de Emergencias">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-la-hoja-de-emergencias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es la hoja de emergencias?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#contenido-de-la-hoja" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contenido de la hoja:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#imprimir-la-hoja-de-emergencias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Imprimir la hoja de emergencias:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flujo-tipico-completo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flujo típico completo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Flujo típico completo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#escenario-consulta-de-seguimiento-semanal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Escenario: Consulta de seguimiento semanal
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#casos-de-uso-frecuentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Casos de uso frecuentes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Casos de uso frecuentes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#el-residente-se-ha-caido-en-el-bano" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "El residente se ha caído en el baño"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#una-monitora-administra-un-ansiolitico-de-rescate-a-las-2am" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Una monitora administra un ansiolítico de rescate a las 2am"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quiero-ver-todas-las-prescripciones-activas-de-un-residente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Quiero ver todas las prescripciones activas de un residente"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#el-medico-quiere-saber-cuantos-rescates-ha-tenido-un-residente-este-mes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "El médico quiere saber cuántos rescates ha tenido un residente este mes"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hay-que-entregar-un-resumen-medico-al-hospital" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Hay que entregar un resumen médico al hospital"
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#errores-y-avisos-comunes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errores y avisos comunes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navegación" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Inicio
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../../01_cs_resident/guia/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Módulos
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="guia-de-usuario-cs_medical_care">Guía de Usuario — cs_medical_care<a class="headerlink" href="#guia-de-usuario-cs_medical_care" title="Permanent link">&para;</a></h1>
+<h2 id="atencion-medica">Atención Médica<a class="headerlink" href="#atencion-medica" title="Permanent link">&para;</a></h2>
+<p><strong>Módulo:</strong> <code>cs_medical_care</code> v1.1.0<br />
+<strong>Perfil:</strong> Médicos, enfermería, monitoras (PRN)<br />
+<strong>Menú principal:</strong> <code>Centro Sanitario &gt; Atención Médica</code></p>
+<hr />
+<h2 id="para-que-sirve">¿Para qué sirve?<a class="headerlink" href="#para-que-sirve" title="Permanent link">&para;</a></h2>
+<p>Centraliza toda la actividad clínica del residente en un único módulo:
+- Consultas médicas con diagnóstico y codificación CIE-10
+- Prescripciones farmacológicas (pauta de medicación)
+- Tratamientos (heridas, fisioterapia, rehabilitación...)
+- Analgesia y control del dolor
+- Rescates asistenciales (crisis, caídas, urgencias)
+- Rescates PRN farmacológicos (administración puntual por monitoras)
+- Tests y pruebas clínicas (laboratorio, imagen, ECG...)
+- Seguimientos planificados
+- Historia clínica de texto libre
+- <strong>Hoja de emergencias</strong> imprimible con toda la información crítica</p>
+<p>Todo queda vinculado a la ficha del residente y accesible desde contadores (smart buttons) en su ficha.</p>
+<hr />
+<h2 id="acceso-al-modulo">Acceso al módulo<a class="headerlink" href="#acceso-al-modulo" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>Menú superior → Centro Sanitario → Atención Médica
+</code></pre></div>
+<p>Submenús disponibles:
+| Submenú | Modelo | Perfil |
+|---------|--------|--------|
+| Consultas Médicas | <code>cs.medical.consultation</code> | Médico / Enfermero |
+| Prescripciones | <code>cs.prescription</code> | Médico |
+| Rescates | <code>cs.medical.rescue</code> | Médico / Enfermero / Cuidador |
+| Analgesia | <code>cs.medical.analgesia</code> | Médico / Enfermero |
+| Tratamientos | <code>cs.medical.treatment</code> | Médico / Enfermero / Fisioterapeuta |
+| Tests / pruebas | <code>cs.medical.clinic.test</code> | Médico / Enfermero |
+| Seguimiento | <code>cs.medical.followup</code> | Médico / Enfermero |
+| Historia clínica (básica) | <code>cs.medical.history</code> | Todos los sanitarios |
+| Rescates PRN (monitoras) | <code>cs.medical.prn.rescue</code> | Monitoras / Enfermería |</p>
+<hr />
+<h2 id="acceso-desde-la-ficha-del-residente">Acceso desde la ficha del residente<a class="headerlink" href="#acceso-desde-la-ficha-del-residente" title="Permanent link">&para;</a></h2>
+<p>Todos los registros médicos están también accesibles directamente desde <code>Centro Sanitario &gt; Residentes &gt; [residente]</code> mediante <strong>contadores en la cabecera</strong> (smart buttons):</p>
+<table>
+<thead>
+<tr>
+<th>Contador</th>
+<th>Qué abre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prescripciones activas / Total</td>
+<td>Lista de prescripciones del residente</td>
+</tr>
+<tr>
+<td>Consultas (N)</td>
+<td>Lista de consultas médicas</td>
+</tr>
+<tr>
+<td>Historial (N)</td>
+<td>Historia clínica básica</td>
+</tr>
+<tr>
+<td>Rescates (N)</td>
+<td>Rescates asistenciales</td>
+</tr>
+<tr>
+<td>Analgesia (N)</td>
+<td>Registros de analgesia</td>
+</tr>
+<tr>
+<td>Tests (N)</td>
+<td>Pruebas clínicas</td>
+</tr>
+<tr>
+<td>Tratamientos (N)</td>
+<td>Tratamientos activos y planificados</td>
+</tr>
+<tr>
+<td>Seguimientos pendientes (N)</td>
+<td>Revisiones pendientes</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Los contadores se actualizan en tiempo real. Un número en rojo indica elementos que requieren atención.</p>
+</blockquote>
+<hr />
+<h2 id="parte-1-consultas-medicas">Parte 1 — Consultas Médicas<a class="headerlink" href="#parte-1-consultas-medicas" title="Permanent link">&para;</a></h2>
+<h3 id="que-es-una-consulta-medica">¿Qué es una consulta médica?<a class="headerlink" href="#que-es-una-consulta-medica" title="Permanent link">&para;</a></h3>
+<p>Registro de cada visita o acto médico. Es el punto de entrada habitual — desde una consulta puedes generar prescripciones, tratamientos, tests y seguimientos vinculados.</p>
+<h3 id="11-crear-una-consulta-medica">1.1 Crear una consulta médica<a class="headerlink" href="#11-crear-una-consulta-medica" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Centro Sanitario &gt; Atención Médica &gt; Consultas Médicas &gt; Nuevo</code></p>
+<p><strong>Campos obligatorios:</strong>
+| Campo | Descripción |
+|-------|-------------|
+| Residente | Paciente atendido |
+| Profesional Médico | Médico o enfermero que realiza la consulta (filtrado por puesto) |
+| Fecha y Hora | Se pre-rellena con el momento actual |</p>
+<p><strong>Tipo de consulta:</strong>
+- <code>General</code> — consulta rutinaria
+- <code>Seguimiento</code> — revisión de problema anterior
+- <code>Urgencia</code> — atención urgente
+- <code>Especializada</code> — interconsulta o especialista externo</p>
+<p><strong>Campos clínicos:</strong>
+| Campo | Descripción |
+|-------|-------------|
+| Motivo de Consulta | Síntomas o razón de la visita |
+| Diagnóstico | Texto libre del diagnóstico |
+| Código CIE-10 | Código estandarizado (ej: <code>F10.2</code>) |
+| Diagnóstico CIE-10 | Nombre del diagnóstico CIE-10 |
+| Observaciones Clínicas | Notas adicionales |</p>
+<p><strong>Vincular un formulario de evaluación:</strong>
+Si el módulo <code>cs_patient_followup_forms</code> está activo, puedes seleccionar una <strong>Plantilla de Evaluación</strong>. Al seleccionarla, el sistema crea automáticamente una evaluación vinculada a la consulta que se puede rellenar y generar en PDF.</p>
+<h3 id="12-flujo-de-estados-de-una-consulta">1.2 Flujo de estados de una consulta<a class="headerlink" href="#12-flujo-de-estados-de-una-consulta" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code>[Programada] → [En Curso] → [Completada]
+                           ↘ [Cancelada]
+</code></pre></div>
+<ul>
+<li>Haz clic en <strong>"En curso"</strong> cuando empieces la consulta</li>
+<li>Haz clic en <strong>"Completada"</strong> al terminar — si hay evaluación vinculada, también la marca como completada</li>
+<li>Usa <strong>"Cancelar"</strong> si la consulta no se celebró</li>
+</ul>
+<p>[SCREENSHOT: Consulta médica con diagnóstico, CIE-10 y estado completada]</p>
+<hr />
+<h2 id="parte-2-prescripciones">Parte 2 — Prescripciones<a class="headerlink" href="#parte-2-prescripciones" title="Permanent link">&para;</a></h2>
+<h3 id="que-es-una-prescripcion">¿Qué es una prescripción?<a class="headerlink" href="#que-es-una-prescripcion" title="Permanent link">&para;</a></h3>
+<p>Documento de pauta farmacológica. Contiene uno o más medicamentos con dosis, frecuencia y vía de administración. Si tienes el módulo <code>cs_cima</code> instalado, los medicamentos pueden vincularse al catálogo oficial AEMPS.</p>
+<h3 id="21-crear-una-prescripcion">2.1 Crear una prescripción<a class="headerlink" href="#21-crear-una-prescripcion" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Centro Sanitario &gt; Atención Médica &gt; Prescripciones &gt; Nuevo</code></p>
+<p><strong>Campos obligatorios:</strong>
+| Campo | Descripción |
+|-------|-------------|
+| Residente | Paciente |
+| Médico Prescriptor | Solo acepta trabajadores con puesto "Médico" |
+| Fecha Prescripción | Fecha de inicio de la pauta |</p>
+<p><strong>Vincular a consulta:</strong> (opcional) selecciona la consulta que genera esta prescripción para tener trazabilidad completa.</p>
+<h3 id="22-anadir-medicamentos-lineas-de-prescripcion">2.2 Añadir medicamentos (líneas de prescripción)<a class="headerlink" href="#22-anadir-medicamentos-lineas-de-prescripcion" title="Permanent link">&para;</a></h3>
+<p>En el bloque <strong>"Medicamentos"</strong>, haz clic en <strong>"Añadir una línea"</strong> por cada fármaco:</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th style="text-align: center;">Obligatorio</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nombre del Medicamento</td>
+<td style="text-align: center;">✓</td>
+<td>Nombre del fármaco</td>
+</tr>
+<tr>
+<td>Dosis</td>
+<td style="text-align: center;">✓</td>
+<td>Ej: <code>500 mg</code>, <code>2 comprimidos</code>, <code>1 ampolla</code></td>
+</tr>
+<tr>
+<td>Frecuencia</td>
+<td style="text-align: center;">✓</td>
+<td>Cada 8h, una vez al día, según necesidad...</td>
+</tr>
+<tr>
+<td>Vía</td>
+<td style="text-align: center;">—</td>
+<td>Oral (defecto), IM, IV, SC, tópica, inhalada</td>
+</tr>
+<tr>
+<td>Duración (días)</td>
+<td style="text-align: center;">—</td>
+<td>Número de días del tratamiento</td>
+</tr>
+<tr>
+<td>Notas</td>
+<td style="text-align: center;">—</td>
+<td>Instrucciones específicas para esta línea</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Frecuencias disponibles:</strong>
+<code>Cada hora / 2h / 4h / 6h / 8h / 12h / Una vez al día / Dos veces / Tres veces / Cuatro veces / Según sea necesario</code></p>
+<h3 id="23-estados-de-la-prescripcion">2.3 Estados de la prescripción<a class="headerlink" href="#23-estados-de-la-prescripcion" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code>[Borrador] → [Activa] → [Pausada] → [Activa]
+                      ↘ [Finalizada]
+                      ↘ [Cancelada]
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Estado</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Borrador</code></td>
+<td>En preparación, no aplicada aún</td>
+</tr>
+<tr>
+<td><code>Activa</code></td>
+<td>Pauta en vigor — aparece en la hoja de emergencias</td>
+</tr>
+<tr>
+<td><code>Pausada</code></td>
+<td>Suspensión temporal (ej: ingreso hospitalario)</td>
+</tr>
+<tr>
+<td><code>Finalizada</code></td>
+<td>Ciclo de tratamiento completado</td>
+</tr>
+<tr>
+<td><code>Cancelada</code></td>
+<td>Prescripción anulada</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Solo las prescripciones en estado <strong>Activa</strong> aparecen en la <strong>Hoja de Emergencias</strong>.</p>
+</blockquote>
+<p><strong>Instrucciones especiales:</strong> campo libre al final para indicaciones globales de la prescripción (ej: "Tomar con comida", "No partir el comprimido").</p>
+<p>[SCREENSHOT: Prescripción con 3 líneas de medicamento, estado activa]</p>
+<hr />
+<h2 id="parte-3-tratamientos">Parte 3 — Tratamientos<a class="headerlink" href="#parte-3-tratamientos" title="Permanent link">&para;</a></h2>
+<h3 id="que-es-un-tratamiento">¿Qué es un tratamiento?<a class="headerlink" href="#que-es-un-tratamiento" title="Permanent link">&para;</a></h3>
+<p>Protocolo de actuación no ligado línea a línea a la medicación diaria. Útil para curas de heridas, planes de fisioterapia, pautas nutricionales, etc.</p>
+<h3 id="31-crear-un-tratamiento">3.1 Crear un tratamiento<a class="headerlink" href="#31-crear-un-tratamiento" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Centro Sanitario &gt; Atención Médica &gt; Tratamientos &gt; Nuevo</code></p>
+<p><strong>Campos obligatorios:</strong>
+| Campo | Descripción |
+|-------|-------------|
+| Residente | Paciente |
+| Título tratamiento | Nombre descriptivo (ej: <code>Cura úlcera presión talón derecho</code>) |
+| Tipo | Farmacológico / Heridas / Fisioterapia / Respiratorio / Nutrición / Otro |
+| Inicio | Fecha de inicio |</p>
+<p><strong>Ítems del tratamiento:</strong> añade las acciones concretas con descripción, dosis/cantidad, pauta/frecuencia y vía.</p>
+<p><strong>Estados:</strong> <code>Planificado → Activo → Completado / Suspendido</code></p>
+<hr />
+<h2 id="parte-4-analgesia">Parte 4 — Analgesia<a class="headerlink" href="#parte-4-analgesia" title="Permanent link">&para;</a></h2>
+<h3 id="que-es-un-registro-de-analgesia">¿Qué es un registro de analgesia?<a class="headerlink" href="#que-es-un-registro-de-analgesia" title="Permanent link">&para;</a></h3>
+<p>Documenta cada administración de medicación analgésica o medida de control del dolor, con escala EVA antes y después.</p>
+<h3 id="41-registrar-analgesia">4.1 Registrar analgesia<a class="headerlink" href="#41-registrar-analgesia" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Centro Sanitario &gt; Atención Médica &gt; Analgesia &gt; Nuevo</code></p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Residente</td>
+<td>Paciente</td>
+</tr>
+<tr>
+<td>Fecha y hora administración</td>
+<td>Momento exacto</td>
+</tr>
+<tr>
+<td>EVA antes (0–10)</td>
+<td>Escala de dolor antes de la intervención</td>
+</tr>
+<tr>
+<td>Medicación / medida</td>
+<td>Fármaco o medida no farmacológica</td>
+</tr>
+<tr>
+<td>Dosis</td>
+<td>Cantidad administrada</td>
+</tr>
+<tr>
+<td>Vía</td>
+<td>Oral, IM, IV, SC, tópica, inhalada, otra</td>
+</tr>
+<tr>
+<td>Profesional</td>
+<td>Médico o enfermero que administra</td>
+</tr>
+<tr>
+<td>EVA después (0–10)</td>
+<td>Dolor tras la intervención (rellena más tarde si es necesario)</td>
+</tr>
+<tr>
+<td>Observaciones</td>
+<td>Notas adicionales</td>
+</tr>
+</tbody>
+</table>
+<p>Puede vincularse a una <strong>consulta</strong> y/o a una <strong>prescripción</strong> para trazabilidad.</p>
+<blockquote>
+<p>Las escalas EVA deben ser valores entre 0 y 10. El sistema lo valida al guardar.</p>
+</blockquote>
+<hr />
+<h2 id="parte-5-rescates-asistenciales">Parte 5 — Rescates asistenciales<a class="headerlink" href="#parte-5-rescates-asistenciales" title="Permanent link">&para;</a></h2>
+<h3 id="que-es-un-rescate-asistencial">¿Qué es un rescate asistencial?<a class="headerlink" href="#que-es-un-rescate-asistencial" title="Permanent link">&para;</a></h3>
+<p>Registro de una intervención urgente ante una situación de riesgo físico o psíquico del residente (caída, convulsión, crisis de agitación, dolor torácico, etc.).</p>
+<blockquote>
+<p><strong>Distinción importante:</strong> El rescate asistencial es para <strong>intervenciones de emergencia</strong>. Para administración puntual de medicación "según necesidad" por monitoras, usa los <a href="#parte-7--rescates-prn-monitoras">Rescates PRN</a>.</p>
+</blockquote>
+<h3 id="51-registrar-un-rescate-asistencial">5.1 Registrar un rescate asistencial<a class="headerlink" href="#51-registrar-un-rescate-asistencial" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Centro Sanitario &gt; Atención Médica &gt; Rescates &gt; Nuevo</code></p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th style="text-align: center;">Obligatorio</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Residente</td>
+<td style="text-align: center;">✓</td>
+<td>Paciente</td>
+</tr>
+<tr>
+<td>Fecha y hora</td>
+<td style="text-align: center;">✓</td>
+<td>Momento de la intervención</td>
+</tr>
+<tr>
+<td>Tipo de situación</td>
+<td style="text-align: center;">✓</td>
+<td>Ver tabla abajo</td>
+</tr>
+<tr>
+<td>Lugar</td>
+<td style="text-align: center;">—</td>
+<td>Habitación, sala, jardín...</td>
+</tr>
+<tr>
+<td>Hallazgos / circunstancias</td>
+<td style="text-align: center;">—</td>
+<td>Qué pasó exactamente</td>
+</tr>
+<tr>
+<td>Actuación realizada</td>
+<td style="text-align: center;">—</td>
+<td>Protocolo aplicado, primeros auxilios...</td>
+</tr>
+<tr>
+<td>Desenlace</td>
+<td style="text-align: center;">—</td>
+<td>Resuelto en centro / Observación / Traslado a hospital / Otro</td>
+</tr>
+<tr>
+<td>Notas del desenlace</td>
+<td style="text-align: center;">—</td>
+<td>Detalles del desenlace</td>
+</tr>
+<tr>
+<td>Profesional que registra</td>
+<td style="text-align: center;">—</td>
+<td>Filtrado por puestos sanitarios/dirección</td>
+</tr>
+<tr>
+<td>Consulta relacionada</td>
+<td style="text-align: center;">—</td>
+<td>Consulta médica generada por este rescate</td>
+</tr>
+<tr>
+<td>Adjuntos</td>
+<td style="text-align: center;">—</td>
+<td>Informes, fotos clínicas autorizadas</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tipos de situación:</strong>
+| Código | Descripción |
+|--------|-------------|
+| <code>Caída</code> | Caída con o sin lesión |
+| <code>Convulsión / crisis</code> | Crisis epiléptica u otro tipo |
+| <code>Atragantamiento</code> | Obstrucción de vía aérea |
+| <code>Alteración de consciencia</code> | Síncope, confusión aguda... |
+| <code>Dolor torácico</code> | Posible evento cardíaco |
+| <code>Hemorragia relevante</code> | Sangrado que requiere atención |
+| <code>Agitación / comportamiento de riesgo</code> | Crisis conductual con riesgo |
+| <code>Otro</code> | Cualquier otra urgencia |</p>
+<p>[SCREENSHOT: Rescate asistencial de caída con hallazgos y desenlace rellenos]</p>
+<hr />
+<h2 id="parte-6-tests-y-pruebas-clinicas">Parte 6 — Tests y pruebas clínicas<a class="headerlink" href="#parte-6-tests-y-pruebas-clinicas" title="Permanent link">&para;</a></h2>
+<h3 id="que-es-un-test-clinico">¿Qué es un test clínico?<a class="headerlink" href="#que-es-un-test-clinico" title="Permanent link">&para;</a></h3>
+<p>Registro de una prueba diagnóstica (análisis de sangre, radiografía, ECG, prueba cognitiva...) con sus resultados.</p>
+<h3 id="61-registrar-un-test-clinico">6.1 Registrar un test clínico<a class="headerlink" href="#61-registrar-un-test-clinico" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Centro Sanitario &gt; Atención Médica &gt; Tests / pruebas &gt; Nuevo</code></p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Residente</td>
+<td>Paciente</td>
+</tr>
+<tr>
+<td>Fecha</td>
+<td>Fecha de la prueba o de recepción de resultados</td>
+</tr>
+<tr>
+<td>Tipo</td>
+<td>Laboratorio / Imagen / Funcional / Cognitivo / ECG / Otra</td>
+</tr>
+<tr>
+<td>Nombre / estudio</td>
+<td>Denominación (ej: <code>Hemograma completo</code>, <code>Radiografía tórax</code>)</td>
+</tr>
+<tr>
+<td>Resultado / conclusiones</td>
+<td>Texto libre con los resultados</td>
+</tr>
+<tr>
+<td>Solicitado por</td>
+<td>Médico o enfermero que pidió la prueba</td>
+</tr>
+<tr>
+<td>Informes adjuntos</td>
+<td>PDFs, imágenes del resultado</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="parte-7-rescates-prn-monitoras">Parte 7 — Rescates PRN (monitoras)<a class="headerlink" href="#parte-7-rescates-prn-monitoras" title="Permanent link">&para;</a></h2>
+<h3 id="que-es-un-rescate-prn">¿Qué es un rescate PRN?<a class="headerlink" href="#que-es-un-rescate-prn" title="Permanent link">&para;</a></h3>
+<p>Registro de la administración de medicación <strong>puntual por protocolo</strong> ("pro re nata" = según necesidad) realizada por una monitora o enfermera. Diferente del rescate asistencial: aquí no hay emergencia física, sino una medicación de rescate prevista en el plan terapéutico del paciente.</p>
+<p>Ejemplos: ansiolítico de rescate nocturno, antihistamínico por reacción leve, paracetamol puntual.</p>
+<blockquote>
+<p>Si el módulo <code>cs_cima</code> está instalado, el campo medicamento puede vincularse al catálogo oficial AEMPS (la extensión <code>cs_cima</code> añade este campo).</p>
+</blockquote>
+<h3 id="71-registrar-un-rescate-prn">7.1 Registrar un rescate PRN<a class="headerlink" href="#71-registrar-un-rescate-prn" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Centro Sanitario &gt; Atención Médica &gt; Rescates PRN (monitoras) &gt; Nuevo</code></p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th style="text-align: center;">Obligatorio</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Residente</td>
+<td style="text-align: center;">✓</td>
+<td>Paciente</td>
+</tr>
+<tr>
+<td>Fecha y hora</td>
+<td style="text-align: center;">✓</td>
+<td>Momento de la administración</td>
+</tr>
+<tr>
+<td>Medicamento</td>
+<td style="text-align: center;">✓</td>
+<td>Nombre del fármaco (texto libre)</td>
+</tr>
+<tr>
+<td>Dosis</td>
+<td style="text-align: center;">✓</td>
+<td>Cantidad administrada</td>
+</tr>
+<tr>
+<td>Vía de administración</td>
+<td style="text-align: center;">✓</td>
+<td>Oral (defecto), Sublingual, IM, IV, SC, Tópica, Inhalada, Otro</td>
+</tr>
+<tr>
+<td>Motivo PRN</td>
+<td style="text-align: center;">✓</td>
+<td>Por qué se administró (síntoma concreto)</td>
+</tr>
+<tr>
+<td>Administrado por</td>
+<td style="text-align: center;">—</td>
+<td>Monitora o profesional</td>
+</tr>
+<tr>
+<td>Efecto observado</td>
+<td style="text-align: center;">—</td>
+<td>Cómo respondió el paciente</td>
+</tr>
+</tbody>
+</table>
+<h3 id="72-confirmar-el-registro-prn">7.2 Confirmar el registro PRN<a class="headerlink" href="#72-confirmar-el-registro-prn" title="Permanent link">&para;</a></h3>
+<p>Los registros se crean en estado <strong>Borrador</strong>. Una vez revisados:
+1. Abre el registro
+2. Haz clic en <strong>"Confirmar"</strong>
+3. El estado cambia a <code>Registrado</code></p>
+<blockquote>
+<p>Los PRN en borrador son visibles para enfermería, que puede revisar y confirmar al final del turno.</p>
+</blockquote>
+<hr />
+<h2 id="parte-8-seguimiento-medico">Parte 8 — Seguimiento médico<a class="headerlink" href="#parte-8-seguimiento-medico" title="Permanent link">&para;</a></h2>
+<h3 id="que-es-un-seguimiento">¿Qué es un seguimiento?<a class="headerlink" href="#que-es-un-seguimiento" title="Permanent link">&para;</a></h3>
+<p>Recordatorio planificado de una revisión o control futuro. Permite que el médico programe "revisar tensión en 15 días" o "cita de seguimiento postalta".</p>
+<h3 id="81-crear-un-seguimiento">8.1 Crear un seguimiento<a class="headerlink" href="#81-crear-un-seguimiento" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Centro Sanitario &gt; Atención Médica &gt; Seguimiento &gt; Nuevo</code></p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Residente</td>
+<td>Paciente</td>
+</tr>
+<tr>
+<td>Motivo / tema</td>
+<td>Qué se va a revisar</td>
+</tr>
+<tr>
+<td>Próxima fecha revisión</td>
+<td>Cuándo</td>
+</tr>
+<tr>
+<td>Indicaciones</td>
+<td>Qué vigilar, qué preparar</td>
+</tr>
+<tr>
+<td>Coordinador</td>
+<td>Médico o enfermero responsable</td>
+</tr>
+<tr>
+<td>Consulta origen</td>
+<td>Consulta que genera este seguimiento</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Estados:</strong> <code>Pendiente → Realizado / Cancelado</code></p>
+<p>Al marcar como <strong>Realizado</strong>: rellena la "Fecha realización".</p>
+<blockquote>
+<p>El contador "Seguimientos pendientes" en la ficha del residente solo cuenta los que están en estado <code>Pendiente</code> — ideal para ver a quién hay que llamar esta semana.</p>
+</blockquote>
+<hr />
+<h2 id="parte-9-historia-clinica-basica">Parte 9 — Historia clínica (básica)<a class="headerlink" href="#parte-9-historia-clinica-basica" title="Permanent link">&para;</a></h2>
+<h3 id="que-es-la-historia-clinica-basica">¿Qué es la historia clínica básica?<a class="headerlink" href="#que-es-la-historia-clinica-basica" title="Permanent link">&para;</a></h3>
+<p>Registro de texto libre para cualquier evento clínico que no encaje en los formularios específicos. También permite registrar constantes vitales puntuales.</p>
+<h3 id="91-anadir-una-entrada-al-historial">9.1 Añadir una entrada al historial<a class="headerlink" href="#91-anadir-una-entrada-al-historial" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Centro Sanitario &gt; Atención Médica &gt; Historia clínica (básica) &gt; Nuevo</code></p>
+<p><strong>Tipo de registro:</strong>
+<code>Consulta Médica / Diagnóstico / Medicación / Procedimiento / Resultados Laboratorio / Nota de Enfermería / Otro</code></p>
+<p><strong>Constantes vitales (opcionales):</strong>
+| Campo | Descripción |
+|-------|-------------|
+| Temperatura (°C) | |
+| Presión Arterial (mmHg) | Texto libre (ej: <code>120/80</code>) |
+| Frecuencia Cardíaca (bpm) | |
+| Frecuencia Respiratoria (rpm) | |
+| Saturación O2 (%) | |
+| Peso (kg) | |
+| Altura (cm) | |</p>
+<p><strong>Marcar como confidencial:</strong> el campo "Información Confidencial" oculta el registro a usuarios sin permisos específicos.</p>
+<hr />
+<h2 id="parte-10-hoja-de-emergencias">Parte 10 — Hoja de Emergencias<a class="headerlink" href="#parte-10-hoja-de-emergencias" title="Permanent link">&para;</a></h2>
+<h3 id="que-es-la-hoja-de-emergencias">¿Qué es la hoja de emergencias?<a class="headerlink" href="#que-es-la-hoja-de-emergencias" title="Permanent link">&para;</a></h3>
+<p>Documento PDF imprimible con toda la información médica crítica del residente en una sola hoja. Diseñada para ser entregada a servicios de emergencias o en traslados hospitalarios.</p>
+<h3 id="contenido-de-la-hoja">Contenido de la hoja:<a class="headerlink" href="#contenido-de-la-hoja" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Datos personales del residente</li>
+<li>Alergias conocidas (obtenidas de la admisión o del PIAI)</li>
+<li>Prescripciones <strong>activas</strong> con dosis, frecuencia y vía</li>
+<li>Tratamientos activos y planificados</li>
+<li>Últimos 5 diagnósticos médicos con código CIE-10</li>
+<li>Últimos 5 rescates asistenciales</li>
+<li>Últimos 5 rescates PRN farmacológicos</li>
+<li>Evaluación psicológica más reciente</li>
+<li>Últimas 10 entradas de historia clínica</li>
+</ul>
+<h3 id="imprimir-la-hoja-de-emergencias">Imprimir la hoja de emergencias:<a class="headerlink" href="#imprimir-la-hoja-de-emergencias" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Ve a <code>Centro Sanitario &gt; Residentes</code> y abre la ficha del residente</li>
+<li>Busca el botón <strong>"Imprimir hoja de emergencias"</strong> (en la barra de acciones o smart buttons)</li>
+<li>Se genera un PDF descargable con toda la información crítica actualizada</li>
+</ol>
+<blockquote>
+<p>La hoja siempre refleja el estado actual del sistema — imprímela justo antes de un traslado para que sea la más reciente.</p>
+</blockquote>
+<hr />
+<h2 id="flujo-tipico-completo">Flujo típico completo<a class="headerlink" href="#flujo-tipico-completo" title="Permanent link">&para;</a></h2>
+<h3 id="escenario-consulta-de-seguimiento-semanal">Escenario: Consulta de seguimiento semanal<a class="headerlink" href="#escenario-consulta-de-seguimiento-semanal" title="Permanent link">&para;</a></h3>
+<ol>
+<li><code>Atención Médica &gt; Consultas Médicas &gt; Nuevo</code></li>
+<li>Residente + Médico + Tipo: "Seguimiento"</li>
+<li>Motivo: "Control tensión arterial. Refiere cefalea matutina."</li>
+<li>Diagnóstico: "HTA no controlada"</li>
+<li>CIE-10: <code>I10</code> / "Hipertensión esencial"</li>
+<li>
+<p>→ Marcar "En curso" → atender → "Completada"</p>
+</li>
+<li>
+<p>Desde la misma consulta, <strong>nueva prescripción:</strong></p>
+</li>
+<li><code>Atención Médica &gt; Prescripciones &gt; Nuevo</code></li>
+<li>Médico + Residente + vincular a consulta anterior</li>
+<li>Línea: Enalapril 10mg / Una vez al día / Oral</li>
+<li>
+<p>→ Activar prescripción</p>
+</li>
+<li>
+<p><strong>Crear seguimiento para dentro de 2 semanas:</strong></p>
+</li>
+<li><code>Atención Médica &gt; Seguimiento &gt; Nuevo</code></li>
+<li>Motivo: "Control TA tras ajuste de Enalapril"</li>
+<li>Fecha: 2 semanas desde hoy</li>
+<li>
+<p>Consulta origen: la consulta de hoy</p>
+</li>
+<li>
+<p><strong>Imprimir hoja de emergencias</strong> actualizada para el expediente físico del residente.</p>
+</li>
+</ol>
+<hr />
+<h2 id="casos-de-uso-frecuentes">Casos de uso frecuentes<a class="headerlink" href="#casos-de-uso-frecuentes" title="Permanent link">&para;</a></h2>
+<h3 id="el-residente-se-ha-caido-en-el-bano">"El residente se ha caído en el baño"<a class="headerlink" href="#el-residente-se-ha-caido-en-el-bano" title="Permanent link">&para;</a></h3>
+<ol>
+<li><code>Atención Médica &gt; Rescates &gt; Nuevo</code></li>
+<li>Tipo: <code>Caída</code> — Lugar: "Baño habitación 104"</li>
+<li>Hallazgos: descripción de la caída y lesiones observadas</li>
+<li>Actuación: protocolo aplicado</li>
+<li>Desenlace: <code>Resuelto en centro</code> o <code>Traslado a hospital</code></li>
+<li>Si precisa consulta médica: créala y vincúlala al rescate</li>
+</ol>
+<h3 id="una-monitora-administra-un-ansiolitico-de-rescate-a-las-2am">"Una monitora administra un ansiolítico de rescate a las 2am"<a class="headerlink" href="#una-monitora-administra-un-ansiolitico-de-rescate-a-las-2am" title="Permanent link">&para;</a></h3>
+<ol>
+<li><code>Atención Médica &gt; Rescates PRN (monitoras) &gt; Nuevo</code></li>
+<li>Residente + fecha/hora + Medicamento: "Lorazepam 1mg" + Dosis + Vía: Oral</li>
+<li>Motivo PRN: "Agitación nocturna intensa, no cede con medidas no farmacológicas"</li>
+<li>Efecto observado: rellenar al rato ("Se tranquilizó en 30 min")</li>
+<li>La mañana siguiente, enfermería lo revisa y → <strong>Confirmar</strong></li>
+</ol>
+<h3 id="quiero-ver-todas-las-prescripciones-activas-de-un-residente">"Quiero ver todas las prescripciones activas de un residente"<a class="headerlink" href="#quiero-ver-todas-las-prescripciones-activas-de-un-residente" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Abre la ficha del residente</li>
+<li>Haz clic en el contador <strong>"Prescripciones activas"</strong> en la cabecera</li>
+<li>Se filtra automáticamente por ese residente y estado activo</li>
+</ol>
+<h3 id="el-medico-quiere-saber-cuantos-rescates-ha-tenido-un-residente-este-mes">"El médico quiere saber cuántos rescates ha tenido un residente este mes"<a class="headerlink" href="#el-medico-quiere-saber-cuantos-rescates-ha-tenido-un-residente-este-mes" title="Permanent link">&para;</a></h3>
+<ol>
+<li><code>Atención Médica &gt; Rescates</code></li>
+<li>Busca por nombre de residente</li>
+<li>Filtra por fecha: "Desde: 01/05/2026"</li>
+<li>El contador inferior muestra el total</li>
+</ol>
+<h3 id="hay-que-entregar-un-resumen-medico-al-hospital">"Hay que entregar un resumen médico al hospital"<a class="headerlink" href="#hay-que-entregar-un-resumen-medico-al-hospital" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Abre la ficha del residente</li>
+<li>Haz clic en <strong>"Imprimir hoja de emergencias"</strong></li>
+<li>Descarga el PDF — contiene toda la información crítica actualizada</li>
+</ol>
+<hr />
+<h2 id="errores-y-avisos-comunes">Errores y avisos comunes<a class="headerlink" href="#errores-y-avisos-comunes" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Situación</th>
+<th>Causa</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No aparece el médico en "Profesional Médico"</td>
+<td>El trabajador no tiene puesto "Médico" o "Enfermero"</td>
+<td>Revisa la ficha del trabajador en <code>Centro Sanitario &gt; Trabajadores</code></td>
+</tr>
+<tr>
+<td>No aparece en "Médico Prescriptor"</td>
+<td>El trabajador no tiene puesto exactamente "Médico" (las prescripciones filtran solo médicos)</td>
+<td>El puesto debe ser "Médico" en la ficha del trabajador</td>
+</tr>
+<tr>
+<td>"Las escalas de dolor deben estar entre 0 y 10"</td>
+<td>Valor de EVA fuera de rango</td>
+<td>Introduce un número entre 0 y 10</td>
+</tr>
+<tr>
+<td>La hoja de emergencias no muestra alergias</td>
+<td>No se registraron en la admisión ni en el PIAI</td>
+<td>Añade las alergias en el campo "Alergias conocidas" de la ficha del residente (campo herencia de admisión)</td>
+</tr>
+<tr>
+<td>Prescripción no aparece en hoja de emergencias</td>
+<td>Estado no es "Activa"</td>
+<td>Asegúrate de activar la prescripción con el botón "Activa"</td>
+</tr>
+<tr>
+<td>El contador de seguimientos pendientes no baja</td>
+<td>El seguimiento no está marcado como "Realizado"</td>
+<td>Abre el seguimiento y cambia el estado a "Realizado"</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pie" >
+        
+          
+          <a href="../../03_cs_admission/guia/" class="md-footer__link md-footer__link--prev" aria-label="Anterior: 03 · Admisión">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                03 · Admisión
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../05_cs_cima/guia/" class="md-footer__link md-footer__link--next" aria-label="Siguiente: 05 · CIMA Medicamentos">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Siguiente
+              </span>
+              <div class="md-ellipsis">
+                05 · CIMA Medicamentos
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.highlight", "search.share", "search.suggest", "content.code.copy", "content.tabs.link", "toc.follow"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,1623 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Sistema de gestión para Centro Residencial Equilibrium — Odoo 19.0">
+      
+      
+        <meta name="author" content="Equilibrium">
+      
+      
+        <link rel="canonical" href="https://cositt.github.io/web_documentacion_centrosalud/01_cs_resident/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Guía de Usuario — cs_resident - Equilibrium · Documentación</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#guia-de-usuario-cs_resident" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Equilibrium · Documentación" class="md-header__button md-logo" aria-label="Equilibrium · Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Equilibrium · Documentación
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Guía de Usuario — cs_resident
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Cambiar a modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Cambiar a modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Compartir" aria-label="Compartir" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="guia/" class="md-tabs__link">
+          
+  
+  
+  Módulos
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Equilibrium · Documentación" class="md-nav__button md-logo" aria-label="Equilibrium · Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Equilibrium · Documentación
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Módulos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Módulos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 · Residentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_cs_purse_pocket/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 · Monedero
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03_cs_admission/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 · Admisión
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04_cs_medical_care/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 · Atención Médica
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05_cs_cima/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 · CIMA Medicamentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06_cs_psychology/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 · Psicología
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07_cs_monitoring/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 · Monitoreo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08_cs_patient_followup_forms/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 · Formularios
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09_cs_piai/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 · PIAI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10_cs_documents/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 · Documentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_cs_dni_ocr/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 · DNI OCR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_cs_residential_stock/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 · Inventario
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#residentes-residencias-habitaciones-y-trabajadores" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Residentes, Residencias, Habitaciones y Trabajadores
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#para-que-sirve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceso-al-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceso al módulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-1-residencias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 1 — Residencias
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 1 — Residencias">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-una-residencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es una residencia?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11-crear-una-residencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Crear una residencia
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-adjuntar-planos-y-documentacion-a-una-residencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Adjuntar planos y documentación a una residencia
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-anadir-habitaciones-desde-la-ficha-de-residencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Añadir habitaciones desde la ficha de residencia
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-2-habitaciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 2 — Habitaciones
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 2 — Habitaciones">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-una-habitacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es una habitación?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#21-crear-una-habitacion-independiente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Crear una habitación independiente
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-ver-que-residentes-estan-en-una-habitacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Ver qué residentes están en una habitación
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-filtrar-habitaciones-disponibles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Filtrar habitaciones disponibles
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-3-trabajadores" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 3 — Trabajadores
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 3 — Trabajadores">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-un-trabajador" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es un trabajador?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#31-crear-un-trabajador" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Crear un trabajador
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-asignar-residentes-a-un-trabajador" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Asignar residentes a un trabajador
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-filtrar-por-puesto-de-trabajo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Filtrar por puesto de trabajo
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-4-residentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 4 — Residentes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 4 — Residentes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es-un-residente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es un residente?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#41-crear-un-residente-nuevo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Crear un residente nuevo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4.1 Crear un residente nuevo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#opcion-a-vincular-a-contacto-existente-recomendado-si-ya-fue-paciente-antes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Opción A — Vincular a contacto existente (recomendado si ya fue paciente antes)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#opcion-b-residente-completamente-nuevo-primera-vez-en-el-sistema" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Opción B — Residente completamente nuevo (primera vez en el sistema)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-barra-de-estado-del-residente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Barra de estado del residente
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-datos-economicos-saldo-del-monedero" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 Datos económicos (saldo del monedero)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44-asignar-trabajadores-al-residente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4 Asignar trabajadores al residente
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#45-buscar-y-filtrar-residentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5 Buscar y filtrar residentes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#46-chatter-y-trazabilidad" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6 Chatter y trazabilidad
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flujo-tipico-completo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flujo típico completo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Flujo típico completo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#escenario-nuevo-residente-llega-al-centro" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Escenario: Nuevo residente llega al centro
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#casos-de-uso-frecuentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Casos de uso frecuentes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Casos de uso frecuentes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#el-residente-sale-de-permiso-unos-dias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "El residente sale de permiso unos días"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#el-residente-ha-sido-dado-de-alta-del-programa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "El residente ha sido dado de alta del programa"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#el-residente-cambia-de-habitacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "El residente cambia de habitación"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quiero-ver-todas-las-habitaciones-libres-de-una-residencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Quiero ver todas las habitaciones libres de una residencia"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#el-dni-aparece-como-duplicado-al-crear-un-residente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "El DNI aparece como duplicado al crear un residente"
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#errores-y-avisos-comunes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errores y avisos comunes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="guia-de-usuario-cs_resident">Guía de Usuario — cs_resident<a class="headerlink" href="#guia-de-usuario-cs_resident" title="Permanent link">&para;</a></h1>
+<h2 id="residentes-residencias-habitaciones-y-trabajadores">Residentes, Residencias, Habitaciones y Trabajadores<a class="headerlink" href="#residentes-residencias-habitaciones-y-trabajadores" title="Permanent link">&para;</a></h2>
+<p><strong>Módulo:</strong> <code>cs_resident</code> v1.0.5<br />
+<strong>Perfil:</strong> Todos los usuarios del sistema<br />
+<strong>Menú principal:</strong> <code>Centro Sanitario</code></p>
+<hr />
+<h2 id="para-que-sirve">¿Para qué sirve?<a class="headerlink" href="#para-que-sirve" title="Permanent link">&para;</a></h2>
+<p>Es el núcleo de todo el sistema. Aquí se registran y gestionan:
+- Los <strong>residentes</strong> (pacientes internados)
+- Las <strong>residencias</strong> (centros o unidades físicas)
+- Las <strong>habitaciones</strong> de cada residencia
+- Los <strong>trabajadores/profesionales</strong> del equipo</p>
+<p>Todos los demás módulos (atención médica, psicología, monitoreo…) giran alrededor de la ficha de residente creada aquí.</p>
+<hr />
+<h2 id="acceso-al-modulo">Acceso al módulo<a class="headerlink" href="#acceso-al-modulo" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>Menú superior → Centro Sanitario
+</code></pre></div>
+<p>Submenús disponibles:
+- <code>Centro Sanitario &gt; Residentes</code>
+- <code>Centro Sanitario &gt; Residencias</code>
+- <code>Centro Sanitario &gt; Habitaciones</code>
+- <code>Centro Sanitario &gt; Trabajadores</code></p>
+<blockquote>
+<p><strong>Nota:</strong> Si no ves el menú "Centro Sanitario" es porque el módulo no está instalado o tu usuario no tiene acceso. Contacta con el administrador.</p>
+</blockquote>
+<hr />
+<h2 id="parte-1-residencias">Parte 1 — Residencias<a class="headerlink" href="#parte-1-residencias" title="Permanent link">&para;</a></h2>
+<h3 id="que-es-una-residencia">¿Qué es una residencia?<a class="headerlink" href="#que-es-una-residencia" title="Permanent link">&para;</a></h3>
+<p>Una residencia es el centro o unidad física donde viven los pacientes. Puede haber más de una. Cada residencia tiene sus propias habitaciones.</p>
+<h3 id="11-crear-una-residencia">1.1 Crear una residencia<a class="headerlink" href="#11-crear-una-residencia" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Centro Sanitario &gt; Residencias &gt; Nuevo</code></p>
+<p><strong>Campos obligatorios:</strong>
+| Campo | Descripción |
+|-------|-------------|
+| Nombre de Residencia | Nombre completo del centro |
+| Código | Identificador único (ej: <code>EQ-01</code>). No puede repetirse. |</p>
+<p><strong>Campos opcionales:</strong>
+| Campo | Descripción |
+|-------|-------------|
+| Dirección, Ciudad, C.P., Provincia, País | Ubicación física |
+| Teléfono / Email | Contacto del centro |
+| Capacidad Total | Número máximo de plazas |
+| Notas | Observaciones internas |</p>
+<p><strong>Pasos:</strong>
+1. Haz clic en <strong>Nuevo</strong>
+2. Escribe el nombre (ej: <code>Equilibrium - Sede Principal</code>)
+3. Escribe un código único (ej: <code>EQ-01</code>)
+4. Rellena los datos de ubicación y contacto
+5. Indica la capacidad total de plazas
+6. Haz clic en <strong>Guardar</strong></p>
+<p><strong>Estados posibles:</strong>
+- <code>Activa</code> — en funcionamiento normal
+- <code>Inactiva</code> — temporalmente cerrada
+- <code>Mantenimiento</code> — en obras o reforma
+- <code>Cerrada</code> — cierre definitivo</p>
+<p>[SCREENSHOT: Vista form de residencia con datos de ejemplo rellenos]</p>
+<h3 id="12-adjuntar-planos-y-documentacion-a-una-residencia">1.2 Adjuntar planos y documentación a una residencia<a class="headerlink" href="#12-adjuntar-planos-y-documentacion-a-una-residencia" title="Permanent link">&para;</a></h3>
+<p>Una vez guardada la residencia, aparece el bloque <strong>"Planos y documentación"</strong>.</p>
+<p><strong>Pasos:</strong>
+1. Abre la ficha de la residencia
+2. Haz clic en <strong>"Abrir archivos y planos"</strong>
+3. En la ventana que se abre, haz clic en <strong>Nuevo</strong> o arrastra archivos
+4. Sube planos, normativas o cualquier documento relacionado
+5. Los archivos quedan vinculados permanentemente a esa residencia</p>
+<blockquote>
+<p>También puedes usar el <strong>chatter</strong> (panel derecho) → "Registrar una nota" → clip para adjuntar archivos de forma más rápida.</p>
+</blockquote>
+<p>El contador <strong>"Archivos vinculados: N"</strong> muestra cuántos documentos tiene esa residencia.</p>
+<h3 id="13-anadir-habitaciones-desde-la-ficha-de-residencia">1.3 Añadir habitaciones desde la ficha de residencia<a class="headerlink" href="#13-anadir-habitaciones-desde-la-ficha-de-residencia" title="Permanent link">&para;</a></h3>
+<p>En la pestaña <strong>"Habitaciones"</strong> dentro de la residencia puedes ver y crear habitaciones directamente.</p>
+<p><strong>Pasos:</strong>
+1. Abre la ficha de la residencia
+2. Baja hasta el bloque "Habitaciones"
+3. Haz clic en <strong>Añadir una línea</strong>
+4. Rellena: Número, Tipo, Planta, Capacidad y Estado
+5. Guarda</p>
+<hr />
+<h2 id="parte-2-habitaciones">Parte 2 — Habitaciones<a class="headerlink" href="#parte-2-habitaciones" title="Permanent link">&para;</a></h2>
+<h3 id="que-es-una-habitacion">¿Qué es una habitación?<a class="headerlink" href="#que-es-una-habitacion" title="Permanent link">&para;</a></h3>
+<p>Unidad de alojamiento dentro de una residencia. Se controla su capacidad y ocupación en tiempo real.</p>
+<h3 id="21-crear-una-habitacion-independiente">2.1 Crear una habitación independiente<a class="headerlink" href="#21-crear-una-habitacion-independiente" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Centro Sanitario &gt; Habitaciones &gt; Nuevo</code></p>
+<p><strong>Campos obligatorios:</strong>
+| Campo | Descripción |
+|-------|-------------|
+| Número de Habitación | Identificador (ej: <code>101</code>, <code>A-03</code>) |
+| Residencia | Residencia a la que pertenece |
+| Tipo | Individual / Doble / Triple |</p>
+<p><strong>Campos informativos (calculados automáticamente):</strong>
+| Campo | Descripción |
+|-------|-------------|
+| Capacidad | Número máximo de personas |
+| Ocupados | Residentes activos asignados (automático) |
+| Disponibles | Capacidad − Ocupados (automático) |</p>
+<p><strong>Estados posibles:</strong>
+- <code>Disponible</code> — libre, acepta residentes
+- <code>Ocupada</code> — completa
+- <code>Mantenimiento</code> — no disponible temporalmente
+- <code>Cerrada</code> — fuera de servicio</p>
+<blockquote>
+<p><strong>Atención:</strong> Los campos "Ocupados" y "Disponibles" se calculan solos. No se pueden editar manualmente.</p>
+</blockquote>
+<h3 id="22-ver-que-residentes-estan-en-una-habitacion">2.2 Ver qué residentes están en una habitación<a class="headerlink" href="#22-ver-que-residentes-estan-en-una-habitacion" title="Permanent link">&para;</a></h3>
+<p>Desde la ficha de la habitación, en el bloque <strong>"Residentes"</strong>, aparece la lista de residentes asignados con su nombre, DNI y estado.</p>
+<p>[SCREENSHOT: Ficha habitación mostrando bloque Residentes]</p>
+<h3 id="23-filtrar-habitaciones-disponibles">2.3 Filtrar habitaciones disponibles<a class="headerlink" href="#23-filtrar-habitaciones-disponibles" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Centro Sanitario &gt; Habitaciones</code></p>
+<p>En la barra de búsqueda, haz clic en el desplegable y selecciona el filtro <strong>"Disponibles"</strong>. El sistema mostrará solo las habitaciones con plazas libres.</p>
+<hr />
+<h2 id="parte-3-trabajadores">Parte 3 — Trabajadores<a class="headerlink" href="#parte-3-trabajadores" title="Permanent link">&para;</a></h2>
+<h3 id="que-es-un-trabajador">¿Qué es un trabajador?<a class="headerlink" href="#que-es-un-trabajador" title="Permanent link">&para;</a></h3>
+<p>Cualquier profesional del centro (médico, enfermero, psicólogo, monitor, cocinero, etc.) que debe ser asignado a residentes o residencias.</p>
+<blockquote>
+<p>Los trabajadores se vinculan a un <strong>contacto</strong> existente en Odoo (res.partner). Si el profesional ya tiene usuario en el sistema, el contacto ya existe.</p>
+</blockquote>
+<h3 id="31-crear-un-trabajador">3.1 Crear un trabajador<a class="headerlink" href="#31-crear-un-trabajador" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Centro Sanitario &gt; Trabajadores &gt; Nuevo</code></p>
+<p><strong>Pasos:</strong>
+1. Haz clic en <strong>Nuevo</strong>
+2. En el campo <strong>"Contacto del Trabajador"</strong>, busca y selecciona el contacto correspondiente
+   - Si no existe, puedes crearlo desde ese mismo campo (icono de creación rápida)
+   - Los campos Nombre, Teléfono y Email se rellenan solos desde el contacto
+3. Selecciona el <strong>Puesto de Trabajo</strong> en el desplegable:
+   - Psicólogo/a, Enfermero/a, Médico, Fisioterapeuta, Terapeuta, Cuidador/a, Cocinero/a, Limpiador/a, Administrativo/a, Director/a, Otro
+   - Si eliges "Otro", aparece un campo adicional para especificar
+4. Asigna las <strong>Residencias</strong> donde trabaja (campo etiquetas múltiples)
+5. Guarda</p>
+<blockquote>
+<p><strong>Truco:</strong> Si el contacto ya tiene categorías (etiquetas) que coincidan con un puesto (ej: "Psicólogo"), el sistema intentará autocompletar el campo Puesto de Trabajo.</p>
+</blockquote>
+<p><strong>Estados posibles:</strong>
+- <code>Activo</code> — en plantilla
+- <code>Inactivo</code> — suspensión temporal
+- <code>Baja</code> — ha dejado la empresa</p>
+<p>[SCREENSHOT: Ficha trabajador con puesto y residencias asignadas]</p>
+<h3 id="32-asignar-residentes-a-un-trabajador">3.2 Asignar residentes a un trabajador<a class="headerlink" href="#32-asignar-residentes-a-un-trabajador" title="Permanent link">&para;</a></h3>
+<p>Desde la ficha del trabajador, en el bloque <strong>"Residentes Asignados"</strong>, puedes ver y modificar qué residentes tiene asignados.</p>
+<blockquote>
+<p>También puedes asignar desde la ficha del residente (ver Parte 4).</p>
+</blockquote>
+<h3 id="33-filtrar-por-puesto-de-trabajo">3.3 Filtrar por puesto de trabajo<a class="headerlink" href="#33-filtrar-por-puesto-de-trabajo" title="Permanent link">&para;</a></h3>
+<p>En <code>Centro Sanitario &gt; Trabajadores</code>, usa los filtros rápidos:
+- <strong>Psicólogos</strong> — solo psicólogos
+- <strong>Enfermeros</strong> — solo enfermería
+- <strong>Médicos</strong> — solo médicos
+- <strong>Activos / Inactivos</strong> — por estado</p>
+<hr />
+<h2 id="parte-4-residentes">Parte 4 — Residentes<a class="headerlink" href="#parte-4-residentes" title="Permanent link">&para;</a></h2>
+<h3 id="que-es-un-residente">¿Qué es un residente?<a class="headerlink" href="#que-es-un-residente" title="Permanent link">&para;</a></h3>
+<p>La ficha central del sistema. Representa a un paciente que vive o ha vivido en el centro. Todo el historial clínico, económico y de seguimiento está vinculado a esta ficha.</p>
+<h3 id="41-crear-un-residente-nuevo">4.1 Crear un residente nuevo<a class="headerlink" href="#41-crear-un-residente-nuevo" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Centro Sanitario &gt; Residentes &gt; Nuevo</code></p>
+<p><strong>Dos formas de crear:</strong></p>
+<h4 id="opcion-a-vincular-a-contacto-existente-recomendado-si-ya-fue-paciente-antes">Opción A — Vincular a contacto existente (recomendado si ya fue paciente antes)<a class="headerlink" href="#opcion-a-vincular-a-contacto-existente-recomendado-si-ya-fue-paciente-antes" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Haz clic en <strong>Nuevo</strong></li>
+<li>En el campo <strong>"Contacto (Paciente)"</strong>, busca el contacto por nombre o DNI</li>
+<li>El sistema autocompleta: Nombre, Teléfono y DNI/NIF</li>
+<li>Completa los campos que falten (fecha de nacimiento, residencia, habitación)</li>
+<li>Guarda</li>
+</ol>
+<h4 id="opcion-b-residente-completamente-nuevo-primera-vez-en-el-sistema">Opción B — Residente completamente nuevo (primera vez en el sistema)<a class="headerlink" href="#opcion-b-residente-completamente-nuevo-primera-vez-en-el-sistema" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Haz clic en <strong>Nuevo</strong></li>
+<li>Deja vacío el campo "Contacto (Paciente)"</li>
+<li>Escribe el <strong>Nombre Completo</strong></li>
+<li>Escribe el <strong>DNI/NIF</strong></li>
+<li>Introduce la <strong>Fecha de Nacimiento</strong></li>
+<li>Al guardar, el sistema <strong>crea automáticamente un contacto</strong> con etiqueta "Paciente"</li>
+</ol>
+<p><strong>Campos obligatorios:</strong>
+| Campo | Descripción |
+|-------|-------------|
+| Nombre Completo | Nombre y apellidos |
+| DNI/NIF | Debe ser único en el sistema |
+| Fecha de Nacimiento | Para calcular la edad |</p>
+<p><strong>Campos de ubicación:</strong>
+| Campo | Descripción |
+|-------|-------------|
+| Residencia | Centro donde está ingresado |
+| Habitación | Se filtra automáticamente por residencia seleccionada |</p>
+<blockquote>
+<p>Al seleccionar la residencia, el campo Habitación muestra solo las habitaciones de esa residencia.</p>
+</blockquote>
+<p><strong>Campos opcionales:</strong>
+| Campo | Descripción |
+|-------|-------------|
+| Teléfono | Contacto directo del residente |
+| Peso (kg) | Dato clínico básico |
+| Altura (cm) | Dato clínico básico |
+| Trabajadores Asignados | Profesionales responsables |
+| Notas | Observaciones libres |</p>
+<p>[SCREENSHOT: Ficha residente con todos los campos rellenos]</p>
+<h3 id="42-barra-de-estado-del-residente">4.2 Barra de estado del residente<a class="headerlink" href="#42-barra-de-estado-del-residente" title="Permanent link">&para;</a></h3>
+<p>En la parte superior de la ficha hay una barra de estado con 4 posibles valores:</p>
+<div class="highlight"><pre><span></span><code>[Activo] → [Pausado] → [Alta] → [Baja]
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Estado</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Activo</strong></td>
+<td>Residente ingresado y activo en el centro</td>
+</tr>
+<tr>
+<td><strong>Pausado</strong></td>
+<td>Ausencia temporal (hospitalización, permiso)</td>
+</tr>
+<tr>
+<td><strong>Alta</strong></td>
+<td>Ha completado el programa y se ha ido</td>
+</tr>
+<tr>
+<td><strong>Baja</strong></td>
+<td>Ha abandonado el centro sin completar el programa</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Cambiar el estado no borra ningún dato. El historial se conserva íntegramente.</p>
+</blockquote>
+<h3 id="43-datos-economicos-saldo-del-monedero">4.3 Datos económicos (saldo del monedero)<a class="headerlink" href="#43-datos-economicos-saldo-del-monedero" title="Permanent link">&para;</a></h3>
+<p>Si el residente tiene un monedero activo (módulo <code>cs_purse_pocket</code>), aparece el bloque <strong>"Datos Económicos"</strong> con:
+- <strong>Saldo (€):</strong> saldo actual disponible (calculado en tiempo real)</p>
+<p>Si no tiene monedero, este bloque queda oculto.</p>
+<blockquote>
+<p>Para crear el monedero de un residente, ve a la guía <a href="../02_cs_purse_pocket/guia/">02 — Monedero y fondos de terceros</a>.</p>
+</blockquote>
+<h3 id="44-asignar-trabajadores-al-residente">4.4 Asignar trabajadores al residente<a class="headerlink" href="#44-asignar-trabajadores-al-residente" title="Permanent link">&para;</a></h3>
+<p>En el bloque <strong>"Trabajadores Asignados"</strong>:
+1. Haz clic dentro del campo de etiquetas
+2. Busca y selecciona el profesional
+3. Puedes asignar varios profesionales de distintos perfiles
+4. Guarda</p>
+<h3 id="45-buscar-y-filtrar-residentes">4.5 Buscar y filtrar residentes<a class="headerlink" href="#45-buscar-y-filtrar-residentes" title="Permanent link">&para;</a></h3>
+<p><strong>Ruta:</strong> <code>Centro Sanitario &gt; Residentes</code></p>
+<p>Búsqueda por texto: nombre o DNI</p>
+<p>Filtros rápidos disponibles:
+- <strong>Activos</strong> — solo residentes con estado "activo"
+- <strong>Pausados</strong> — residentes con ausencia temporal
+- <strong>Alta</strong> — residentes que han completado el programa
+- <strong>Baja</strong> — residentes que han abandonado</p>
+<p>[SCREENSHOT: Vista lista de residentes con filtros aplicados]</p>
+<h3 id="46-chatter-y-trazabilidad">4.6 Chatter y trazabilidad<a class="headerlink" href="#46-chatter-y-trazabilidad" title="Permanent link">&para;</a></h3>
+<p>Cada ficha de residente tiene un <strong>chatter</strong> (panel de mensajes inferior/lateral). Aquí aparece automáticamente:
+- Cambios de estado con fecha y usuario
+- Cambios en campos con tracking (residencia, habitación, DNI, trabajadores…)
+- Mensajes y notas internas que cualquier usuario puede añadir
+- Actividades programadas (recordatorios, tareas)</p>
+<p>Para añadir una nota interna:
+1. Haz clic en <strong>"Registrar una nota"</strong>
+2. Escribe el mensaje
+3. Opcionalmente adjunta un archivo (icono clip)
+4. Haz clic en <strong>"Añadir"</strong></p>
+<hr />
+<h2 id="flujo-tipico-completo">Flujo típico completo<a class="headerlink" href="#flujo-tipico-completo" title="Permanent link">&para;</a></h2>
+<h3 id="escenario-nuevo-residente-llega-al-centro">Escenario: Nuevo residente llega al centro<a class="headerlink" href="#escenario-nuevo-residente-llega-al-centro" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p><strong>Pre-admisión:</strong> Si tienes el módulo OCR DNI, escanea el DNI del paciente en <code>Contactos</code> para crear el contacto base. Ver <a href="../11_cs_dni_ocr/guia/">Guía 11 — OCR DNI</a>.</p>
+</li>
+<li>
+<p><strong>Crear residencia</strong> (si no existe): <code>Centro Sanitario &gt; Residencias &gt; Nuevo</code></p>
+</li>
+<li>
+<p><strong>Crear habitaciones</strong> de esa residencia (si no existen): desde la ficha de residencia o <code>Centro Sanitario &gt; Habitaciones &gt; Nuevo</code></p>
+</li>
+<li>
+<p><strong>Crear el residente:</strong> <code>Centro Sanitario &gt; Residentes &gt; Nuevo</code></p>
+</li>
+<li>Vincular al contacto creado por OCR (Opción A) o crear desde cero (Opción B)</li>
+<li>Asignar residencia y habitación</li>
+<li>
+<p>Asignar trabajadores responsables</p>
+</li>
+<li>
+<p><strong>Continuar con admisión completa:</strong> el proceso de ingreso guiado está en el módulo de admisión. Ver <a href="../03_cs_admission/guia/">Guía 3 — Admisión</a>.</p>
+</li>
+</ol>
+<hr />
+<h2 id="casos-de-uso-frecuentes">Casos de uso frecuentes<a class="headerlink" href="#casos-de-uso-frecuentes" title="Permanent link">&para;</a></h2>
+<h3 id="el-residente-sale-de-permiso-unos-dias">"El residente sale de permiso unos días"<a class="headerlink" href="#el-residente-sale-de-permiso-unos-dias" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Abre la ficha del residente</li>
+<li>Cambia el estado a <strong>Pausado</strong></li>
+<li>Añade una nota en el chatter: "Permiso familiar del 15 al 20 de junio"</li>
+<li>Cuando regrese, vuelve a cambiar a <strong>Activo</strong></li>
+</ol>
+<h3 id="el-residente-ha-sido-dado-de-alta-del-programa">"El residente ha sido dado de alta del programa"<a class="headerlink" href="#el-residente-ha-sido-dado-de-alta-del-programa" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Abre la ficha del residente</li>
+<li>Cambia el estado a <strong>Alta</strong></li>
+<li>El residente queda en el historial pero no aparece en los filtros de activos</li>
+</ol>
+<h3 id="el-residente-cambia-de-habitacion">"El residente cambia de habitación"<a class="headerlink" href="#el-residente-cambia-de-habitacion" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Abre la ficha del residente</li>
+<li>Modifica el campo <strong>Habitación</strong></li>
+<li>Guarda — el cambio queda registrado en el chatter automáticamente</li>
+</ol>
+<h3 id="quiero-ver-todas-las-habitaciones-libres-de-una-residencia">"Quiero ver todas las habitaciones libres de una residencia"<a class="headerlink" href="#quiero-ver-todas-las-habitaciones-libres-de-una-residencia" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Ve a <code>Centro Sanitario &gt; Habitaciones</code></li>
+<li>Usa el filtro <strong>"Disponibles"</strong></li>
+<li>Opcionalmente, busca por nombre de residencia para filtrar más</li>
+</ol>
+<h3 id="el-dni-aparece-como-duplicado-al-crear-un-residente">"El DNI aparece como duplicado al crear un residente"<a class="headerlink" href="#el-dni-aparece-como-duplicado-al-crear-un-residente" title="Permanent link">&para;</a></h3>
+<p>El sistema no permite dos residentes con el mismo DNI. Busca en la lista de residentes el DNI que da error — puede que el paciente ya esté registrado (incluso en estado Alta o Baja).</p>
+<hr />
+<h2 id="errores-y-avisos-comunes">Errores y avisos comunes<a class="headerlink" href="#errores-y-avisos-comunes" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Situación</th>
+<th>Causa</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"El DNI/NIF del residente debe ser único"</td>
+<td>Ese DNI ya existe en el sistema</td>
+<td>Busca el residente por DNI antes de crear uno nuevo</td>
+</tr>
+<tr>
+<td>"El código de residencia debe ser único"</td>
+<td>Ya existe una residencia con ese código</td>
+<td>Usa un código diferente (ej: <code>EQ-02</code>)</td>
+</tr>
+<tr>
+<td>Campo Habitación no muestra opciones</td>
+<td>No se ha seleccionado Residencia primero</td>
+<td>Selecciona la residencia antes de elegir habitación</td>
+</tr>
+<tr>
+<td>Bloque "Datos Económicos" no aparece</td>
+<td>El residente no tiene monedero creado</td>
+<td>Crea el monedero desde el módulo <code>cs_purse_pocket</code></td>
+</tr>
+<tr>
+<td>El botón "Abrir archivos y planos" no aparece</td>
+<td>La residencia no está guardada todavía</td>
+<td>Guarda primero la ficha de residencia</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.highlight", "search.share", "search.suggest", "content.code.copy", "content.tabs.link", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

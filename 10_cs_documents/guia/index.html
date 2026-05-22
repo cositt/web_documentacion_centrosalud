@@ -1,0 +1,1604 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Sistema de gestión para Centro Residencial Equilibrium — Odoo 19.0">
+      
+      
+        <meta name="author" content="Equilibrium">
+      
+      
+        <link rel="canonical" href="https://cositt.github.io/web_documentacion_centrosalud/10_cs_documents/guia/">
+      
+      
+        <link rel="prev" href="../../09_cs_piai/guia/">
+      
+      
+        <link rel="next" href="../../11_cs_dni_ocr/guia/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>10 · Documentos - Equilibrium · Documentación</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#guia-de-usuario-cs_documents-gestion-de-documentos-clinicos-y-administrativos" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../.." title="Equilibrium · Documentación" class="md-header__button md-logo" aria-label="Equilibrium · Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Equilibrium · Documentación
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              10 · Documentos
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Cambiar a modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Cambiar a modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Compartir" aria-label="Compartir" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../01_cs_resident/guia/" class="md-tabs__link">
+          
+  
+  
+  Módulos
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Equilibrium · Documentación" class="md-nav__button md-logo" aria-label="Equilibrium · Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Equilibrium · Documentación
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Módulos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Módulos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01_cs_resident/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 · Residentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02_cs_purse_pocket/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 · Monedero
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03_cs_admission/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 · Admisión
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04_cs_medical_care/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 · Atención Médica
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05_cs_cima/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 · CIMA Medicamentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06_cs_psychology/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 · Psicología
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07_cs_monitoring/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 · Monitoreo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../08_cs_patient_followup_forms/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 · Formularios
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../09_cs_piai/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 · PIAI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 · Documentos
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 · Documentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#para-que-sirve-este-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve este módulo?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceso-al-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceso al módulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-1-lista-de-documentos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 1 — Lista de documentos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 1 — Lista de documentos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#filtros-rapidos-disponibles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Filtros rápidos disponibles
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-2-tipos-de-documento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 2 — Tipos de documento
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-3-estados-de-un-documento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 3 — Estados de un documento
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-4-crear-un-documento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 4 — Crear un documento
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-5-adjuntar-archivos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 5 — Adjuntar archivos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flujo-completo-con-ejemplo-real" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flujo completo con ejemplo real
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#casos-de-uso-frecuentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Casos de uso frecuentes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Casos de uso frecuentes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#documentacion-judicial-tutelas-incapacitaciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Documentación judicial (tutelas, incapacitaciones)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#autorizacion-temporal-de-salida" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Autorización temporal de salida
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#buscar-todos-los-documentos-pendientes-del-centro" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Buscar todos los documentos pendientes del centro
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#renovar-un-dni-caducado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Renovar un DNI caducado
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#errores-y-avisos-comunes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errores y avisos comunes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../11_cs_dni_ocr/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 · DNI OCR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../12_cs_residential_stock/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 · Inventario
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#para-que-sirve-este-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve este módulo?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceso-al-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceso al módulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-1-lista-de-documentos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 1 — Lista de documentos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 1 — Lista de documentos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#filtros-rapidos-disponibles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Filtros rápidos disponibles
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-2-tipos-de-documento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 2 — Tipos de documento
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-3-estados-de-un-documento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 3 — Estados de un documento
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-4-crear-un-documento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 4 — Crear un documento
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-5-adjuntar-archivos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 5 — Adjuntar archivos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flujo-completo-con-ejemplo-real" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flujo completo con ejemplo real
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#casos-de-uso-frecuentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Casos de uso frecuentes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Casos de uso frecuentes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#documentacion-judicial-tutelas-incapacitaciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Documentación judicial (tutelas, incapacitaciones)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#autorizacion-temporal-de-salida" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Autorización temporal de salida
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#buscar-todos-los-documentos-pendientes-del-centro" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Buscar todos los documentos pendientes del centro
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#renovar-un-dni-caducado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Renovar un DNI caducado
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#errores-y-avisos-comunes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errores y avisos comunes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navegación" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Inicio
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../../01_cs_resident/guia/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Módulos
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="guia-de-usuario-cs_documents-gestion-de-documentos-clinicos-y-administrativos">Guía de usuario — cs_documents: Gestión de documentos clínicos y administrativos<a class="headerlink" href="#guia-de-usuario-cs_documents-gestion-de-documentos-clinicos-y-administrativos" title="Permanent link">&para;</a></h1>
+<h2 id="para-que-sirve-este-modulo">¿Para qué sirve este módulo?<a class="headerlink" href="#para-que-sirve-este-modulo" title="Permanent link">&para;</a></h2>
+<p><code>cs_documents</code> proporciona un repositorio centralizado de documentos por residente: contratos de ingreso, consentimientos informados, informes médicos, DNI, autorizaciones, informes de alta y documentación judicial. Cada documento tiene tipo, estado (pendiente → firmado), fechas y archivos adjuntos. El módulo permite saber de un vistazo qué documentación falta para cada residente y dónde está guardada.</p>
+<hr />
+<h2 id="acceso-al-modulo">Acceso al módulo<a class="headerlink" href="#acceso-al-modulo" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>Menú principal → <strong>Documentos</strong> → <strong>Todos los documentos</strong></p>
+</blockquote>
+<p>También se accede desde la ficha del residente (pestaña <strong>Documentos</strong> o smart button, según configuración del módulo cs_resident).</p>
+<hr />
+<h2 id="parte-1-lista-de-documentos">Parte 1 — Lista de documentos<a class="headerlink" href="#parte-1-lista-de-documentos" title="Permanent link">&para;</a></h2>
+<p>La lista muestra todos los documentos con código de color:</p>
+<table>
+<thead>
+<tr>
+<th>Color</th>
+<th>Estado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Amarillo</td>
+<td>Pendiente (falta por recibir o firmar)</td>
+</tr>
+<tr>
+<td>Verde</td>
+<td>Firmado</td>
+</tr>
+<tr>
+<td>Gris</td>
+<td>Caducado</td>
+</tr>
+</tbody>
+</table>
+<h3 id="filtros-rapidos-disponibles">Filtros rápidos disponibles<a class="headerlink" href="#filtros-rapidos-disponibles" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Filtro</th>
+<th>Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Pendientes</strong></td>
+<td>Solo documentos con estado <code>Pendiente</code></td>
+</tr>
+<tr>
+<td><strong>Firmados</strong></td>
+<td>Solo documentos ya firmados</td>
+</tr>
+<tr>
+<td><strong>Agrupar: residente</strong></td>
+<td>Agrupa todos los documentos por residente</td>
+</tr>
+<tr>
+<td><strong>Agrupar: tipo</strong></td>
+<td>Agrupa por tipo de documento</td>
+</tr>
+<tr>
+<td><strong>Agrupar: estado</strong></td>
+<td>Agrupa por estado</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>[SCREENSHOT: lista de documentos con filas coloreadas y filtros aplicados]</p>
+</blockquote>
+<hr />
+<h2 id="parte-2-tipos-de-documento">Parte 2 — Tipos de documento<a class="headerlink" href="#parte-2-tipos-de-documento" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Uso habitual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Contrato de ingreso</strong></td>
+<td>Acuerdo firmado al inicio del internamiento</td>
+</tr>
+<tr>
+<td><strong>Consentimiento informado</strong></td>
+<td>Autorización del residente o tutor para tratamientos</td>
+</tr>
+<tr>
+<td><strong>Informe médico</strong></td>
+<td>Informes externos (hospitalarios, especialistas)</td>
+</tr>
+<tr>
+<td><strong>DNI / Pasaporte</strong></td>
+<td>Copia del documento de identidad</td>
+</tr>
+<tr>
+<td><strong>Autorización</strong></td>
+<td>Permisos específicos (salidas, visitas, procedimientos)</td>
+</tr>
+<tr>
+<td><strong>Informe de alta</strong></td>
+<td>Documentación de salida / alta médica</td>
+</tr>
+<tr>
+<td><strong>Documentación judicial</strong></td>
+<td>Tutelas, incapacitaciones, medidas cautelares</td>
+</tr>
+<tr>
+<td><strong>Otro</strong></td>
+<td>Cualquier documento que no encaje en las categorías anteriores</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="parte-3-estados-de-un-documento">Parte 3 — Estados de un documento<a class="headerlink" href="#parte-3-estados-de-un-documento" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>Pendiente ──► Recibido ──► Firmado
+    │
+    └──► Caducado  (cuando vence la fecha de caducidad)
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Estado</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Pendiente</strong></td>
+<td>Documento pedido o esperado, aún no recibido</td>
+</tr>
+<tr>
+<td><strong>Recibido</strong></td>
+<td>Documento en poder del centro, pendiente de firma o verificación</td>
+</tr>
+<tr>
+<td><strong>Firmado</strong></td>
+<td>Documento completado y firmado por todas las partes</td>
+</tr>
+<tr>
+<td><strong>Caducado</strong></td>
+<td>Documento que ha superado su fecha de caducidad</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="parte-4-crear-un-documento">Parte 4 — Crear un documento<a class="headerlink" href="#parte-4-crear-un-documento" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Ir a <strong>Documentos</strong> → <strong>Todos los documentos</strong> → botón <strong>Nuevo</strong>.</li>
+<li>Rellenar los campos:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Obligatorio</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Residente</strong></td>
+<td>Sí</td>
+<td>El residente al que pertenece el documento</td>
+</tr>
+<tr>
+<td><strong>Tipo de documento</strong></td>
+<td>Sí</td>
+<td>Seleccionar de la lista de tipos</td>
+</tr>
+<tr>
+<td><strong>Estado</strong></td>
+<td>Sí</td>
+<td>Por defecto <code>Pendiente</code></td>
+</tr>
+<tr>
+<td><strong>Fecha</strong></td>
+<td>No</td>
+<td>Fecha del documento (por defecto hoy)</td>
+</tr>
+<tr>
+<td><strong>Fecha de caducidad</strong></td>
+<td>No</td>
+<td>Si el documento caduca (p. ej. DNI, autorizaciones temporales)</td>
+</tr>
+<tr>
+<td><strong>Archivos adjuntos</strong></td>
+<td>No</td>
+<td>Subir uno o varios ficheros (PDF, imagen, Word...)</td>
+</tr>
+<tr>
+<td><strong>Observaciones</strong></td>
+<td>No</td>
+<td>Notas internas sobre el documento</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>La <strong>Referencia</strong> se calcula automáticamente con el formato <code>[Tipo] — [Nombre residente]</code>.<br />
+   Se puede editar manualmente si se necesita un nombre diferente.</li>
+<li>Pulsar <strong>Guardar</strong>.</li>
+</ol>
+<blockquote>
+<p>[SCREENSHOT: formulario de nuevo documento con campos rellenos]</p>
+</blockquote>
+<hr />
+<h2 id="parte-5-adjuntar-archivos">Parte 5 — Adjuntar archivos<a class="headerlink" href="#parte-5-adjuntar-archivos" title="Permanent link">&para;</a></h2>
+<p>Un documento puede tener <strong>varios archivos</strong> adjuntos (p. ej. anverso y reverso de un DNI, varias páginas de un contrato).</p>
+<ul>
+<li>En el formulario, sección <strong>Archivos adjuntos</strong>: arrastrar ficheros o pulsar el botón de subida.</li>
+<li>Formatos admitidos: cualquiera (PDF, JPG, PNG, DOCX, etc.).</li>
+<li>Los adjuntos quedan vinculados al registro y son accesibles desde el chatter del documento o desde la vista de adjuntos de Odoo.</li>
+</ul>
+<hr />
+<h2 id="flujo-completo-con-ejemplo-real">Flujo completo con ejemplo real<a class="headerlink" href="#flujo-completo-con-ejemplo-real" title="Permanent link">&para;</a></h2>
+<p><strong>Contexto:</strong> Nuevo ingreso de Pedro Martín. Hay que registrar el contrato de ingreso y el DNI.</p>
+<ol>
+<li><strong>Contrato de ingreso:</strong></li>
+<li><strong>Nuevo</strong> → Residente: <code>Pedro Martín</code> → Tipo: <code>Contrato de ingreso</code> → Estado: <code>Pendiente</code>.</li>
+<li>Guardar. (El contrato está pendiente de que la familia lo firme.)</li>
+<li>
+<p>Cuando llega firmado: cambiar estado a <code>Firmado</code>, adjuntar el PDF escaneado.</p>
+</li>
+<li>
+<p><strong>DNI:</strong></p>
+</li>
+<li><strong>Nuevo</strong> → Residente: <code>Pedro Martín</code> → Tipo: <code>DNI / Pasaporte</code> → Estado: <code>Recibido</code>.</li>
+<li>Adjuntar foto anverso y reverso.</li>
+<li>Fecha de caducidad: la que indica el DNI.</li>
+<li>
+<p>Guardar.</p>
+</li>
+<li>
+<p>Ir a la lista y filtrar por residente <code>Pedro Martín</code> → ver de un vistazo qué documentos faltan (amarillo = pendiente).</p>
+</li>
+</ol>
+<hr />
+<h2 id="casos-de-uso-frecuentes">Casos de uso frecuentes<a class="headerlink" href="#casos-de-uso-frecuentes" title="Permanent link">&para;</a></h2>
+<h3 id="documentacion-judicial-tutelas-incapacitaciones">Documentación judicial (tutelas, incapacitaciones)<a class="headerlink" href="#documentacion-judicial-tutelas-incapacitaciones" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Tipo: <code>Documentación judicial</code>.</li>
+<li>Adjuntar la resolución judicial en PDF.</li>
+<li>Estado: <code>Recibido</code> al tenerla, <code>Firmado</code> cuando esté verificada por dirección.</li>
+<li>Sin fecha de caducidad (las tutelas no caducan salvo revisión judicial).</li>
+</ul>
+<h3 id="autorizacion-temporal-de-salida">Autorización temporal de salida<a class="headerlink" href="#autorizacion-temporal-de-salida" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Tipo: <code>Autorización</code>.</li>
+<li>Fecha de caducidad: fecha de fin del permiso.</li>
+<li>Cuando vence, cambiar estado a <code>Caducado</code> o crear una nueva autorización si se renueva.</li>
+</ul>
+<h3 id="buscar-todos-los-documentos-pendientes-del-centro">Buscar todos los documentos pendientes del centro<a class="headerlink" href="#buscar-todos-los-documentos-pendientes-del-centro" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Filtro <strong>Pendientes</strong> → vista de todos los documentos amarillos.</li>
+<li>Agrupar por <strong>Agrupar: residente</strong> para ver qué le falta a cada uno.</li>
+</ul>
+<h3 id="renovar-un-dni-caducado">Renovar un DNI caducado<a class="headerlink" href="#renovar-un-dni-caducado" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Abrir el documento existente → cambiar estado a <code>Caducado</code>.</li>
+<li>Crear nuevo documento tipo <code>DNI / Pasaporte</code> con la nueva fecha de caducidad y el fichero actualizado.</li>
+</ul>
+<hr />
+<h2 id="errores-y-avisos-comunes">Errores y avisos comunes<a class="headerlink" href="#errores-y-avisos-comunes" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Situación</th>
+<th>Causa</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No aparece el menú <strong>Documentos</strong></td>
+<td>El módulo no está instalado o el usuario no tiene permiso</td>
+<td>Pedir al administrador que verifique la instalación y los permisos de grupo</td>
+</tr>
+<tr>
+<td>La referencia aparece como <code>Nuevo documento</code></td>
+<td>No se ha seleccionado residente y tipo todavía</td>
+<td>Rellenar ambos campos; la referencia se calcula al guardar</td>
+</tr>
+<tr>
+<td>No se puede adjuntar un fichero grande</td>
+<td>Límite de tamaño de adjunto de Odoo (por defecto 25 MB)</td>
+<td>Comprimir el fichero o pedir al administrador que suba el límite en la configuración de sistema</td>
+</tr>
+<tr>
+<td>El documento no aparece en la ficha del residente</td>
+<td>El módulo cs_resident no muestra el smart button de documentos</td>
+<td>Acceder desde el menú <strong>Documentos</strong> filtrando por residente</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pie" >
+        
+          
+          <a href="../../09_cs_piai/guia/" class="md-footer__link md-footer__link--prev" aria-label="Anterior: 09 · PIAI">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                09 · PIAI
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../11_cs_dni_ocr/guia/" class="md-footer__link md-footer__link--next" aria-label="Siguiente: 11 · DNI OCR">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Siguiente
+              </span>
+              <div class="md-ellipsis">
+                11 · DNI OCR
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.highlight", "search.share", "search.suggest", "content.code.copy", "content.tabs.link", "toc.follow"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

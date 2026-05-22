@@ -1,0 +1,1642 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Sistema de gestión para Centro Residencial Equilibrium — Odoo 19.0">
+      
+      
+        <meta name="author" content="Equilibrium">
+      
+      
+        <link rel="canonical" href="https://cositt.github.io/web_documentacion_centrosalud/11_cs_dni_ocr/guia/">
+      
+      
+        <link rel="prev" href="../../10_cs_documents/guia/">
+      
+      
+        <link rel="next" href="../../12_cs_residential_stock/guia/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>11 · DNI OCR - Equilibrium · Documentación</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#guia-de-usuario-cs_dni_ocr-ocr-de-dninie" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../.." title="Equilibrium · Documentación" class="md-header__button md-logo" aria-label="Equilibrium · Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Equilibrium · Documentación
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              11 · DNI OCR
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Cambiar a modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Cambiar a modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Compartir" aria-label="Compartir" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../01_cs_resident/guia/" class="md-tabs__link">
+          
+  
+  
+  Módulos
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Equilibrium · Documentación" class="md-nav__button md-logo" aria-label="Equilibrium · Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Equilibrium · Documentación
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Módulos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Módulos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01_cs_resident/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 · Residentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02_cs_purse_pocket/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 · Monedero
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03_cs_admission/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 · Admisión
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04_cs_medical_care/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 · Atención Médica
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05_cs_cima/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 · CIMA Medicamentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06_cs_psychology/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 · Psicología
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07_cs_monitoring/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 · Monitoreo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../08_cs_patient_followup_forms/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 · Formularios
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../09_cs_piai/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 · PIAI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../10_cs_documents/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 · Documentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 · DNI OCR
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 · DNI OCR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#para-que-sirve-este-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve este módulo?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceso-al-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceso al módulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-1-pestana-dni-ocr-en-el-contacto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 1 — Pestaña DNI OCR en el contacto
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 1 — Pestaña DNI OCR en el contacto">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#campos-de-la-tabla-de-capturas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Campos de la tabla de capturas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-2-estados-de-una-captura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 2 — Estados de una captura
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-3-flujo-de-importacion-desde-whatsapp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 3 — Flujo de importación desde WhatsApp
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 3 — Flujo de importación desde WhatsApp">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#paso-a-paso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paso a paso
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-4-subida-directa-de-imagen-sin-whatsapp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 4 — Subida directa de imagen (sin WhatsApp)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-5-que-hace-el-ocr-automaticamente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 5 — Qué hace el OCR automáticamente
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-6-resolucion-manual-estado-revision" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 6 — Resolución manual (estado Revisión)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flujo-completo-con-ejemplo-real" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flujo completo con ejemplo real
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#casos-de-uso-frecuentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Casos de uso frecuentes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Casos de uso frecuentes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#foto-enviada-por-whatsapp-pero-no-aparece-en-el-wizard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Foto enviada por WhatsApp pero no aparece en el wizard
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dni-de-nie-extranjero" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DNI de NIE (extranjero)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#el-nifvat-ya-tenia-un-valor-diferente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        El NIF/VAT ya tenía un valor diferente
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#varias-capturas-para-el-mismo-contacto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Varias capturas para el mismo contacto
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#el-contacto-ya-tiene-nifvat-correcto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        El contacto ya tiene NIF/VAT correcto
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#errores-y-avisos-comunes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errores y avisos comunes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../12_cs_residential_stock/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 · Inventario
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#para-que-sirve-este-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve este módulo?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceso-al-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceso al módulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-1-pestana-dni-ocr-en-el-contacto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 1 — Pestaña DNI OCR en el contacto
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 1 — Pestaña DNI OCR en el contacto">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#campos-de-la-tabla-de-capturas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Campos de la tabla de capturas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-2-estados-de-una-captura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 2 — Estados de una captura
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-3-flujo-de-importacion-desde-whatsapp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 3 — Flujo de importación desde WhatsApp
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 3 — Flujo de importación desde WhatsApp">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#paso-a-paso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paso a paso
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-4-subida-directa-de-imagen-sin-whatsapp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 4 — Subida directa de imagen (sin WhatsApp)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-5-que-hace-el-ocr-automaticamente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 5 — Qué hace el OCR automáticamente
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-6-resolucion-manual-estado-revision" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 6 — Resolución manual (estado Revisión)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flujo-completo-con-ejemplo-real" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flujo completo con ejemplo real
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#casos-de-uso-frecuentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Casos de uso frecuentes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Casos de uso frecuentes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#foto-enviada-por-whatsapp-pero-no-aparece-en-el-wizard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Foto enviada por WhatsApp pero no aparece en el wizard
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dni-de-nie-extranjero" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DNI de NIE (extranjero)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#el-nifvat-ya-tenia-un-valor-diferente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        El NIF/VAT ya tenía un valor diferente
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#varias-capturas-para-el-mismo-contacto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Varias capturas para el mismo contacto
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#el-contacto-ya-tiene-nifvat-correcto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        El contacto ya tiene NIF/VAT correcto
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#errores-y-avisos-comunes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errores y avisos comunes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navegación" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Inicio
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../../01_cs_resident/guia/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Módulos
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="guia-de-usuario-cs_dni_ocr-ocr-de-dninie">Guía de usuario — cs_dni_ocr: OCR de DNI/NIE<a class="headerlink" href="#guia-de-usuario-cs_dni_ocr-ocr-de-dninie" title="Permanent link">&para;</a></h1>
+<h2 id="para-que-sirve-este-modulo">¿Para qué sirve este módulo?<a class="headerlink" href="#para-que-sirve-este-modulo" title="Permanent link">&para;</a></h2>
+<p><code>cs_dni_ocr</code> permite fotografiar el DNI o NIE de un futuro residente (anverso y reverso) y extraer automáticamente su número identificativo, nombre completo y dirección mediante OCR (reconocimiento óptico de caracteres). El resultado se graba directamente en la ficha del contacto de Odoo, eliminando la transcripción manual y los errores asociados.</p>
+<p>Flujo típico: el familiar o trabajador envía fotos del DNI por WhatsApp → el sistema las importa, ejecuta OCR y rellena el campo NIF/VAT del contacto.</p>
+<hr />
+<h2 id="acceso-al-modulo">Acceso al módulo<a class="headerlink" href="#acceso-al-modulo" title="Permanent link">&para;</a></h2>
+<p>El módulo no tiene menú propio. Toda la funcionalidad se accede desde la ficha de un <strong>Contacto</strong>:</p>
+<blockquote>
+<p>Contactos → (abre un contacto) → pestaña <strong>DNI OCR</strong></p>
+</blockquote>
+<hr />
+<h2 id="parte-1-pestana-dni-ocr-en-el-contacto">Parte 1 — Pestaña DNI OCR en el contacto<a class="headerlink" href="#parte-1-pestana-dni-ocr-en-el-contacto" title="Permanent link">&para;</a></h2>
+<p>Cuando se instala el módulo, todos los contactos de Odoo ganan una nueva pestaña <strong>DNI OCR</strong> con:</p>
+<table>
+<thead>
+<tr>
+<th>Elemento</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>DNI/NIE extraído</strong></td>
+<td>Último número identificativo reconocido (solo lectura)</td>
+</tr>
+<tr>
+<td><strong>Nueva captura desde WhatsApp (anverso)</strong></td>
+<td>Botón para crear captura e importar anverso desde adjuntos de WhatsApp del contacto</td>
+</tr>
+<tr>
+<td><strong>Nueva captura desde WhatsApp (reverso)</strong></td>
+<td>Igual para el reverso</td>
+</tr>
+<tr>
+<td><strong>Tabla de capturas</strong></td>
+<td>Lista de todas las capturas OCR vinculadas al contacto</td>
+</tr>
+</tbody>
+</table>
+<h3 id="campos-de-la-tabla-de-capturas">Campos de la tabla de capturas<a class="headerlink" href="#campos-de-la-tabla-de-capturas" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Referencia</td>
+<td>Nombre de la captura (editable)</td>
+</tr>
+<tr>
+<td>DNI anverso</td>
+<td>Imagen del anverso (subida o importada de WhatsApp)</td>
+</tr>
+<tr>
+<td>DNI reverso</td>
+<td>Imagen del reverso</td>
+</tr>
+<tr>
+<td>DNI/NIE</td>
+<td>Número extraído o escrito manualmente</td>
+</tr>
+<tr>
+<td>Estado</td>
+<td><code>Borrador</code> → <code>Procesado</code> / <code>Revisión</code> / <code>Error</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="parte-2-estados-de-una-captura">Parte 2 — Estados de una captura<a class="headerlink" href="#parte-2-estados-de-una-captura" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>Borrador ──► [Procesar OCR] ──► Procesado  (DNI/NIE detectado automáticamente)
+                           └──► Revisión   (OCR terminó pero no encontró DNI válido)
+                                    │
+                                    ▼
+                              [Confirmar DNI] ──► Procesado
+                              (revisión manual)
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Estado</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Borrador</strong></td>
+<td>Imágenes subidas, aún no procesadas</td>
+</tr>
+<tr>
+<td><strong>Procesado</strong></td>
+<td>OCR completado, DNI/NIE aplicado al contacto</td>
+</tr>
+<tr>
+<td><strong>Revisión</strong></td>
+<td>OCR terminó sin DNI válido — requiere corrección manual</td>
+</tr>
+<tr>
+<td><strong>Error</strong></td>
+<td>Fallo técnico en el proceso (p. ej. tesseract no instalado)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="parte-3-flujo-de-importacion-desde-whatsapp">Parte 3 — Flujo de importación desde WhatsApp<a class="headerlink" href="#parte-3-flujo-de-importacion-desde-whatsapp" title="Permanent link">&para;</a></h2>
+<p>El caso más habitual en Equilibrium: el familiar envía fotos del DNI por WhatsApp, que llegan como adjuntos en el chat del contacto.</p>
+<h3 id="paso-a-paso">Paso a paso<a class="headerlink" href="#paso-a-paso" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Abrir la ficha del contacto (Contactos → buscar por nombre).</li>
+<li>Ir a la pestaña <strong>DNI OCR</strong>.</li>
+<li>Pulsar <strong>Nueva captura desde WhatsApp (anverso)</strong>.</li>
+<li>Se abre el wizard <strong>Seleccionar imagen de WhatsApp</strong>:</li>
+<li>El campo <strong>Aplicar a</strong> viene preseleccionado (<code>Anverso</code>).</li>
+<li>La lista <strong>Imagen de WhatsApp</strong> muestra los adjuntos de imagen vinculados al contacto (ordenados por fecha, más recientes primero). Incluye imágenes recibidas por WhatsApp en el chat del contacto.</li>
+<li>Seleccionar la imagen del anverso del DNI → pulsar <strong>Aplicar</strong>.</li>
+<li>Repetir con <strong>Nueva captura desde WhatsApp (reverso)</strong> o usar el botón <strong>Subir desde WhatsApp (reverso)</strong> dentro de la fila de la captura recién creada.</li>
+<li>Con anverso y reverso cargados, pulsar <strong>Procesar OCR</strong> en la fila de la captura.</li>
+<li>El sistema ejecuta tesseract-ocr en el servidor y en segundos actualiza el estado.</li>
+</ol>
+<blockquote>
+<p>[SCREENSHOT: wizard de selección de imagen WhatsApp mostrando lista de adjuntos del contacto]</p>
+</blockquote>
+<hr />
+<h2 id="parte-4-subida-directa-de-imagen-sin-whatsapp">Parte 4 — Subida directa de imagen (sin WhatsApp)<a class="headerlink" href="#parte-4-subida-directa-de-imagen-sin-whatsapp" title="Permanent link">&para;</a></h2>
+<p>Si las fotos no llegaron por WhatsApp sino por email o USB:</p>
+<ol>
+<li>En la tabla de capturas, hacer clic en el icono de descarga del campo <strong>DNI anverso</strong> y subir el fichero JPG/PNG.</li>
+<li>Repetir para <strong>DNI reverso</strong>.</li>
+<li>Pulsar <strong>Procesar OCR</strong>.</li>
+</ol>
+<hr />
+<h2 id="parte-5-que-hace-el-ocr-automaticamente">Parte 5 — Qué hace el OCR automáticamente<a class="headerlink" href="#parte-5-que-hace-el-ocr-automaticamente" title="Permanent link">&para;</a></h2>
+<p>Al pulsar <strong>Procesar OCR</strong> el sistema:</p>
+<ol>
+<li>Ejecuta <code>tesseract-ocr</code> (idioma <code>spa+eng</code>) sobre anverso y reverso.</li>
+<li>Extrae el texto bruto de cada cara.</li>
+<li>Detecta el número DNI/NIE con validación del dígito de control.</li>
+<li>Extrae nombre completo (bloques APELLIDOS + NOMBRE del DNI), dirección y país si aparecen en el reverso.</li>
+<li>Guarda adjuntos de evidencia vinculados a la captura.</li>
+<li><strong>Si DNI/NIE detectado:</strong></li>
+<li>Estado → <strong>Procesado</strong></li>
+<li>Rellena el campo <code>DNI/NIE extraído</code> en el contacto.</li>
+<li>Si el campo NIF/VAT del contacto estaba <strong>vacío</strong>, lo rellena automáticamente.</li>
+<li>Si el nombre, dirección o ciudad del contacto estaban <strong>vacíos</strong>, los rellena con los datos OCR. <em>(Nunca pisa datos ya existentes.)</em></li>
+<li>Añade mensaje en el chatter del contacto confirmando el reconocimiento.</li>
+<li><strong>Si no detectado:</strong></li>
+<li>Estado → <strong>Revisión</strong></li>
+<li>Añade mensaje en el chatter explicando el motivo.</li>
+</ol>
+<hr />
+<h2 id="parte-6-resolucion-manual-estado-revision">Parte 6 — Resolución manual (estado Revisión)<a class="headerlink" href="#parte-6-resolucion-manual-estado-revision" title="Permanent link">&para;</a></h2>
+<p>Cuando el OCR no puede leer el DNI (foto borrosa, reflejos, DNI deteriorado):</p>
+<ol>
+<li>Pulsar <strong>Ver resultado</strong> en la fila de la captura — se abre la ficha completa con el texto OCR extraído en pestañas.</li>
+<li>Revisar el texto del anverso y reverso para localizar el número.</li>
+<li>Escribir el número correcto en el campo <strong>DNI/NIE</strong> de la fila (formato: <code>12345678A</code> para DNI, <code>X1234567A</code> para NIE).</li>
+<li>Pulsar <strong>Confirmar DNI</strong>.</li>
+<li>El sistema valida el dígito de control.</li>
+<li>Si es correcto: estado → <strong>Procesado</strong>, aplica al contacto.</li>
+<li>Si es incorrecto: muestra error con instrucciones de formato.</li>
+</ol>
+<blockquote>
+<p>[SCREENSHOT: fila en estado Revisión con campo DNI/NIE editable y botón Confirmar DNI]</p>
+</blockquote>
+<hr />
+<h2 id="flujo-completo-con-ejemplo-real">Flujo completo con ejemplo real<a class="headerlink" href="#flujo-completo-con-ejemplo-real" title="Permanent link">&para;</a></h2>
+<p><strong>Contexto:</strong> Ingresa María García López. Su hija envía fotos del DNI por WhatsApp.</p>
+<ol>
+<li>Ir a <strong>Contactos</strong> → abrir o crear contacto "María García López".</li>
+<li>En el chat del contacto, las fotos de WhatsApp ya aparecen como adjuntos.</li>
+<li>Pestaña <strong>DNI OCR</strong> → <strong>Nueva captura desde WhatsApp (anverso)</strong>.</li>
+<li>Wizard: seleccionar la imagen del anverso → <strong>Aplicar</strong>.</li>
+<li>En la tabla: botón <strong>Subir desde WhatsApp (reverso)</strong> → seleccionar reverso → <strong>Aplicar</strong>.</li>
+<li>Pulsar <strong>Procesar OCR</strong>.</li>
+<li>Resultado en 3–5 segundos:</li>
+<li>Estado: <strong>Procesado</strong></li>
+<li>DNI/NIE: <code>12345678Z</code></li>
+<li>Campo NIF/VAT del contacto: <code>12345678Z</code> (si estaba vacío)</li>
+<li>Campo DNI/NIE extraído: <code>12345678Z</code></li>
+<li>En la pestaña principal del contacto, NIF/VAT ya aparece relleno. La admisión puede continuar.</li>
+</ol>
+<hr />
+<h2 id="casos-de-uso-frecuentes">Casos de uso frecuentes<a class="headerlink" href="#casos-de-uso-frecuentes" title="Permanent link">&para;</a></h2>
+<h3 id="foto-enviada-por-whatsapp-pero-no-aparece-en-el-wizard">Foto enviada por WhatsApp pero no aparece en el wizard<a class="headerlink" href="#foto-enviada-por-whatsapp-pero-no-aparece-en-el-wizard" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Verificar que la imagen está vinculada al contacto correcto (no a otro).</li>
+<li>El wizard muestra máximo 200 adjuntos recientes. Si hay muchos, buscar por nombre de fichero.</li>
+<li>Alternativa: descargar la imagen del móvil y subirla directamente en el campo <strong>DNI anverso</strong>.</li>
+</ul>
+<h3 id="dni-de-nie-extranjero">DNI de NIE (extranjero)<a class="headerlink" href="#dni-de-nie-extranjero" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Funciona igual. El sistema detecta formato <code>X/Y/Z + 7 dígitos + letra</code> y valida el dígito de control NIE.</li>
+</ul>
+<h3 id="el-nifvat-ya-tenia-un-valor-diferente">El NIF/VAT ya tenía un valor diferente<a class="headerlink" href="#el-nifvat-ya-tenia-un-valor-diferente" title="Permanent link">&para;</a></h3>
+<ul>
+<li>El sistema <strong>no lo sobreescribe</strong>. Solo rellena NIF/VAT si estaba vacío.</li>
+<li>El número detectado sí queda guardado en <strong>DNI/NIE extraído</strong> para referencia.</li>
+<li>Si necesitas actualizar el NIF/VAT, edítalo manualmente en la pestaña principal del contacto.</li>
+</ul>
+<h3 id="varias-capturas-para-el-mismo-contacto">Varias capturas para el mismo contacto<a class="headerlink" href="#varias-capturas-para-el-mismo-contacto" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Se puede acumular múltiples capturas (p. ej. renovación de DNI, segunda lectura con mejor foto).</li>
+<li>Cada captura es independiente. El campo <strong>DNI/NIE extraído</strong> del contacto refleja el último número aplicado.</li>
+</ul>
+<h3 id="el-contacto-ya-tiene-nifvat-correcto">El contacto ya tiene NIF/VAT correcto<a class="headerlink" href="#el-contacto-ya-tiene-nifvat-correcto" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Crear la captura sirve igualmente para guardar evidencia documental (las imágenes quedan como adjuntos en el registro de captura).</li>
+</ul>
+<hr />
+<h2 id="errores-y-avisos-comunes">Errores y avisos comunes<a class="headerlink" href="#errores-y-avisos-comunes" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Mensaje / Situación</th>
+<th>Causa</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>No se encontró tesseract en el servidor</code></td>
+<td>tesseract-ocr no está instalado en el servidor Odoo</td>
+<td>Pedir al administrador que instale <code>tesseract-ocr</code> y <code>tesseract-ocr-spa</code></td>
+</tr>
+<tr>
+<td>Estado → Revisión sin error</td>
+<td>Foto con reflejos, borrosa o DNI muy deteriorado</td>
+<td>Usar foto con más luz, sin flash directo; o escribir el número manualmente y pulsar Confirmar DNI</td>
+</tr>
+<tr>
+<td><code>Indique un DNI/NIE válido</code> al confirmar</td>
+<td>El número escrito no supera la validación del dígito de control</td>
+<td>Verificar el número letra a letra; el formato exacto es <code>8 dígitos + letra</code> (DNI) o <code>X/Y/Z + 7 dígitos + letra</code> (NIE)</td>
+</tr>
+<tr>
+<td><code>El adjunto seleccionado no contiene binario accesible</code></td>
+<td>El adjunto de WhatsApp no tiene datos binarios accesibles (enlace externo sin descarga local)</td>
+<td>Descargar la imagen en el móvil, guardarla como archivo y subirla directamente</td>
+</tr>
+<tr>
+<td>NIF/VAT no se actualiza aunque OCR funciona</td>
+<td>El contacto ya tenía NIF/VAT con valor</td>
+<td>Comportamiento correcto (no se pisa). Actualizar manualmente si hace falta</td>
+</tr>
+<tr>
+<td><code>OCR detectó X pero no se pudo guardar también en NIF/VAT</code></td>
+<td>Módulo de validación VAT rechaza el formato</td>
+<td>El número queda en DNI/NIE extraído. Editar NIF/VAT manualmente en la pestaña principal</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pie" >
+        
+          
+          <a href="../../10_cs_documents/guia/" class="md-footer__link md-footer__link--prev" aria-label="Anterior: 10 · Documentos">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                10 · Documentos
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../12_cs_residential_stock/guia/" class="md-footer__link md-footer__link--next" aria-label="Siguiente: 12 · Inventario">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Siguiente
+              </span>
+              <div class="md-ellipsis">
+                12 · Inventario
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.highlight", "search.share", "search.suggest", "content.code.copy", "content.tabs.link", "toc.follow"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

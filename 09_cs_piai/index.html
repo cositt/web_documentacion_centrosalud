@@ -1,0 +1,1846 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Sistema de gestión para Centro Residencial Equilibrium — Odoo 19.0">
+      
+      
+        <meta name="author" content="Equilibrium">
+      
+      
+        <link rel="canonical" href="https://cositt.github.io/web_documentacion_centrosalud/09_cs_piai/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Guía de usuario — cs_piai: Plan Individualizado de Atención Integral - Equilibrium · Documentación</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#guia-de-usuario-cs_piai-plan-individualizado-de-atencion-integral" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Equilibrium · Documentación" class="md-header__button md-logo" aria-label="Equilibrium · Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Equilibrium · Documentación
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Guía de usuario — cs_piai: Plan Individualizado de Atención Integral
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Cambiar a modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Cambiar a modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Compartir" aria-label="Compartir" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../01_cs_resident/guia/" class="md-tabs__link">
+          
+  
+  
+  Módulos
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Equilibrium · Documentación" class="md-nav__button md-logo" aria-label="Equilibrium · Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Equilibrium · Documentación
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Módulos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Módulos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01_cs_resident/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 · Residentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_cs_purse_pocket/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 · Monedero
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03_cs_admission/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 · Admisión
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04_cs_medical_care/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 · Atención Médica
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05_cs_cima/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 · CIMA Medicamentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06_cs_psychology/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 · Psicología
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07_cs_monitoring/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 · Monitoreo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08_cs_patient_followup_forms/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 · Formularios
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 · PIAI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10_cs_documents/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 · Documentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_cs_dni_ocr/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 · DNI OCR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_cs_residential_stock/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 · Inventario
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#para-que-sirve-este-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve este módulo?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceso-al-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceso al módulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-1-ciclo-de-vida-del-piai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 1 — Ciclo de vida del PIAI
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-2-crear-un-piai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 2 — Crear un PIAI
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 2 — Crear un PIAI">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#creacion-automatica-desde-admision" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creación automática desde admisión
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#creacion-manual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creación manual
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fases-terapeuticas-disponibles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fases terapéuticas disponibles
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-3-valoraciones-iniciales" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 3 — Valoraciones Iniciales
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-4-diagnostico-formulacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 4 — Diagnóstico / Formulación
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-5-objetivos-terapeuticos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 5 — Objetivos Terapéuticos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-6-intervenciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 6 — Intervenciones
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-7-riesgos-y-alertas-clinicas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 7 — Riesgos y Alertas Clínicas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parte 7 — Riesgos y Alertas Clínicas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#alertas-automaticas-del-sistema-cron-diario" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Alertas automáticas del sistema (cron diario)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-8-plan-familiar-y-restricciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 8 — Plan Familiar y Restricciones
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-9-revisiones-del-piai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 9 — Revisiones del PIAI
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-10-notas-de-evolucion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 10 — Notas de Evolución
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-11-plan-de-prevencion-de-recaidas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 11 — Plan de Prevención de Recaídas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-12-plan-de-alta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 12 — Plan de Alta
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-13-firmas-y-validaciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 13 — Firmas y Validaciones
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-14-registros-integrados-de-otros-modulos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 14 — Registros integrados de otros módulos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parte-15-informes-pdf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parte 15 — Informes PDF
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flujo-completo-con-ejemplo-real" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flujo completo con ejemplo real
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vista-de-monitoras-menu-residentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vista de Monitoras (menú Residentes)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#errores-y-avisos-comunes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errores y avisos comunes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="guia-de-usuario-cs_piai-plan-individualizado-de-atencion-integral">Guía de usuario — cs_piai: Plan Individualizado de Atención Integral<a class="headerlink" href="#guia-de-usuario-cs_piai-plan-individualizado-de-atencion-integral" title="Permanent link">&para;</a></h1>
+<h2 id="para-que-sirve-este-modulo">¿Para qué sirve este módulo?<a class="headerlink" href="#para-que-sirve-este-modulo" title="Permanent link">&para;</a></h2>
+<p>El <strong>PIAI</strong> (Plan Individualizado de Atención Integral) es el documento clínico central del proceso terapéutico de cada residente. Agrupa en un único expediente:</p>
+<ul>
+<li>La <strong>valoración inicial</strong> multidisciplinar por áreas (psicológica, sanitaria, social, familiar, etc.)</li>
+<li>El <strong>diagnóstico y formulación</strong> del caso</li>
+<li>Los <strong>objetivos terapéuticos</strong> por área con indicadores de seguimiento</li>
+<li>Las <strong>intervenciones</strong> planificadas (tipo, frecuencia, responsable)</li>
+<li>Los <strong>riesgos y alertas clínicas</strong> (autolítico, fuga, recaída…)</li>
+<li>El <strong>plan familiar y de restricciones</strong></li>
+<li>Las <strong>revisiones periódicas</strong> (ordinarias y extraordinarias)</li>
+<li>Las <strong>notas de evolución</strong> cotidianas</li>
+<li>El <strong>plan de prevención de recaídas</strong></li>
+<li>El <strong>plan de alta y continuidad</strong></li>
+<li>Las <strong>firmas y validaciones</strong> del equipo</li>
+</ul>
+<p>Además, el PIAI integra automáticamente registros de otros módulos del sistema: consultas médicas, prescripciones, rescates asistenciales, sesiones de psicología y llamadas familiares del residente.</p>
+<hr />
+<h2 id="acceso-al-modulo">Acceso al módulo<a class="headerlink" href="#acceso-al-modulo" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>Menú principal → <strong>PIAI</strong></p>
+</blockquote>
+<p>Submenús según el perfil del usuario:</p>
+<table>
+<thead>
+<tr>
+<th>Submenú</th>
+<th>Visible para</th>
+<th>Contenido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Todos los PIAIs</strong></td>
+<td>Dirección, Psicología, Social, Médico, Admisión</td>
+<td>Lista completa de PIAIs del centro</td>
+</tr>
+<tr>
+<td><strong>Residentes</strong></td>
+<td>Monitoras</td>
+<td>Vista simplificada con información de restricciones por residente</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="parte-1-ciclo-de-vida-del-piai">Parte 1 — Ciclo de vida del PIAI<a class="headerlink" href="#parte-1-ciclo-de-vida-del-piai" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>Borrador ──► Pendiente de Validación ──► Activo
+               (equipo completa el plan)       │
+                                               ▼
+                                          En Revisión
+                                               │
+                              ┌────────────────┤
+                              ▼                │
+                       Cerrado — Alta          │
+                       Terapéutica             │
+                       Alta Voluntaria    ◄────┘
+                       Derivado
+                       Expulsión
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Estado</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Borrador</strong></td>
+<td>PIAI creado, en proceso de elaboración</td>
+</tr>
+<tr>
+<td><strong>Pendiente de Validación</strong></td>
+<td>Plan completo, esperando revisión y firma del equipo</td>
+</tr>
+<tr>
+<td><strong>Activo</strong></td>
+<td>PIAI vigente — el residente está en tratamiento activo</td>
+</tr>
+<tr>
+<td><strong>En Revisión</strong></td>
+<td>Proceso de revisión periódica o extraordinaria en curso</td>
+</tr>
+<tr>
+<td><strong>Cerrado — Alta Terapéutica</strong></td>
+<td>Residente ha completado el programa satisfactoriamente</td>
+</tr>
+<tr>
+<td><strong>Cerrado — Alta Voluntaria</strong></td>
+<td>Residente abandona por decisión propia</td>
+</tr>
+<tr>
+<td><strong>Cerrado — Derivado</strong></td>
+<td>Residente trasladado a otro recurso</td>
+</tr>
+<tr>
+<td><strong>Cerrado — Expulsión</strong></td>
+<td>Alta disciplinaria</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Restricción crítica:</strong> Solo puede haber <strong>un PIAI activo</strong> por residente. Para activar un nuevo PIAI hay que cerrar el anterior.</p>
+</blockquote>
+<hr />
+<h2 id="parte-2-crear-un-piai">Parte 2 — Crear un PIAI<a class="headerlink" href="#parte-2-crear-un-piai" title="Permanent link">&para;</a></h2>
+<h3 id="creacion-automatica-desde-admision">Creación automática desde admisión<a class="headerlink" href="#creacion-automatica-desde-admision" title="Permanent link">&para;</a></h3>
+<p>El PIAI se crea automáticamente al completar el proceso de admisión (cs_admission). En ese momento queda en estado <strong>Borrador</strong> con el residente vinculado.</p>
+<h3 id="creacion-manual">Creación manual<a class="headerlink" href="#creacion-manual" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>PIAI</strong> → <strong>Todos los PIAIs</strong> → <strong>Nuevo</strong>.</li>
+<li>Campos de cabecera:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Obligatorio</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Residente</strong></td>
+<td>Sí</td>
+<td>El residente al que pertenece el plan</td>
+</tr>
+<tr>
+<td><strong>Fase Terapéutica</strong></td>
+<td>Sí</td>
+<td>Fase actual del proceso (ver tabla abajo)</td>
+</tr>
+<tr>
+<td><strong>Profesional Referente</strong></td>
+<td>Sí (para activar)</td>
+<td>Trabajador responsable del seguimiento del PIAI</td>
+</tr>
+<tr>
+<td><strong>Fecha de Elaboración</strong></td>
+<td>Sí</td>
+<td>Fecha de inicio de la elaboración del plan</td>
+</tr>
+<tr>
+<td><strong>Fecha Próxima Revisión</strong></td>
+<td>Sí (para activar)</td>
+<td>Cuándo se hará la primera revisión ordinaria</td>
+</tr>
+<tr>
+<td><strong>Observaciones Generales</strong></td>
+<td>No</td>
+<td>Texto libre de contexto general</td>
+</tr>
+<tr>
+<td><strong>Consentimiento LOPD firmado</strong></td>
+<td>No</td>
+<td>Marca si el residente ha firmado el consentimiento de protección de datos</td>
+</tr>
+</tbody>
+</table>
+<h3 id="fases-terapeuticas-disponibles">Fases terapéuticas disponibles<a class="headerlink" href="#fases-terapeuticas-disponibles" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Fase</th>
+<th>Momento típico</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Acogida / Admisión</td>
+<td>Primeros días del internamiento</td>
+</tr>
+<tr>
+<td>Evaluación</td>
+<td>Período inicial de valoración</td>
+</tr>
+<tr>
+<td>Desintoxicación</td>
+<td>Proceso de desintoxicación activa</td>
+</tr>
+<tr>
+<td>Deshabituación</td>
+<td>Trabajo de deshabituación y craving</td>
+</tr>
+<tr>
+<td>Rehabilitación</td>
+<td>Fase central del proceso terapéutico</td>
+</tr>
+<tr>
+<td>Reinserción Social</td>
+<td>Preparación para la vida en comunidad</td>
+</tr>
+<tr>
+<td>Preparación al Alta</td>
+<td>Últimas semanas antes del alta</td>
+</tr>
+<tr>
+<td>Seguimiento Post-Alta</td>
+<td>Seguimiento externo tras el alta</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="parte-3-valoraciones-iniciales">Parte 3 — Valoraciones Iniciales<a class="headerlink" href="#parte-3-valoraciones-iniciales" title="Permanent link">&para;</a></h2>
+<p>Las valoraciones iniciales son la radiografía de partida del residente al ingresar: qué necesidades tiene en cada área, qué riesgos presenta y cuál es la prioridad de intervención.</p>
+<p><strong>Acceso:</strong> En el PIAI, pestaña <strong>Valoraciones Iniciales</strong> → añadir una fila por área valorada.</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Área</strong></td>
+<td>Área de valoración (ver lista abajo)</td>
+</tr>
+<tr>
+<td><strong>Fecha de Valoración</strong></td>
+<td>Fecha en que se realizó la valoración</td>
+</tr>
+<tr>
+<td><strong>Profesional Valorador</strong></td>
+<td>Quién realizó la valoración</td>
+</tr>
+<tr>
+<td><strong>Prioridad</strong></td>
+<td>Baja / Media / Alta / Crítica</td>
+</tr>
+<tr>
+<td><strong>Riesgos Detectados</strong></td>
+<td>Riesgos identificados en esta área</td>
+</tr>
+<tr>
+<td><strong>Necesidades Detectadas</strong></td>
+<td>Necesidades específicas a abordar</td>
+</tr>
+</tbody>
+</table>
+<p>Según el <strong>Área</strong> seleccionada, aparecen campos adicionales específicos:</p>
+<table>
+<thead>
+<tr>
+<th>Área</th>
+<th>Campos adicionales destacados</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Psicológica</strong></td>
+<td>Sustancia principal, edad inicio, motivación al cambio, craving, riesgo autolítico/heteroagresivo, impulsividad</td>
+</tr>
+<tr>
+<td><strong>Sanitaria/Médica</strong></td>
+<td>Antecedentes médicos, patologías activas, alergias, medicación al ingreso, signos de abstinencia</td>
+</tr>
+<tr>
+<td><strong>Psiquiátrica</strong></td>
+<td>Diagnóstico psiquiátrico previo, patología dual, estabilidad psiquiátrica</td>
+</tr>
+<tr>
+<td><strong>Social</strong></td>
+<td>Situación familiar, red de apoyo, situación económica, habitacional y laboral</td>
+</tr>
+<tr>
+<td><strong>Familiar</strong></td>
+<td>Personas implicadas, dinámica familiar, autorización de información, contacto de emergencia</td>
+</tr>
+<tr>
+<td><strong>Educativa</strong></td>
+<td>Nivel educativo, habilidades sociales, autonomía personal</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Recomendación:</strong> Completar al menos las áreas Psicológica, Sanitaria y Social al inicio. Las demás áreas pueden completarse en los primeros días del internamiento.</p>
+</blockquote>
+<hr />
+<h2 id="parte-4-diagnostico-formulacion">Parte 4 — Diagnóstico / Formulación<a class="headerlink" href="#parte-4-diagnostico-formulacion" title="Permanent link">&para;</a></h2>
+<p>Pestaña <strong>Diagnóstico / Formulación</strong>: descripción narrativa del caso con los diagnósticos clínicos (CIE-10 si aplica) y la formulación psicológica del problema.</p>
+<hr />
+<h2 id="parte-5-objetivos-terapeuticos">Parte 5 — Objetivos Terapéuticos<a class="headerlink" href="#parte-5-objetivos-terapeuticos" title="Permanent link">&para;</a></h2>
+<p>Los objetivos son los resultados concretos que se quieren conseguir con el residente en cada área.</p>
+<p><strong>Acceso:</strong> En el PIAI, pestaña <strong>Objetivos</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Objetivo</strong></td>
+<td>Descripción del objetivo (redactado en positivo y observable)</td>
+</tr>
+<tr>
+<td><strong>Área</strong></td>
+<td>A qué área terapéutica pertenece</td>
+</tr>
+<tr>
+<td><strong>Estado</strong></td>
+<td>No iniciado → En progreso → Conseguido / Parcialmente / No conseguido / Suspendido / Reformulado</td>
+</tr>
+<tr>
+<td><strong>Responsable</strong></td>
+<td>Profesional que lidera este objetivo</td>
+</tr>
+<tr>
+<td><strong>Indicador de Seguimiento</strong></td>
+<td>Cómo se medirá si el objetivo se ha conseguido</td>
+</tr>
+<tr>
+<td><strong>Fecha de Inicio / Prevista / Real</strong></td>
+<td>Seguimiento temporal del objetivo</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Áreas disponibles para objetivos:</strong> Adicciones, Psicológica, Psiquiátrica, Médica/Sanitaria, Social, Educativa, Familiar, Laboral, Ocio y Tiempo Libre, Convivencial, Judicial/Legal, Actividad física, Prevención de recaídas, Alta / Reinserción, Espiritual/Cultural, Otro.</p>
+<blockquote>
+<p>Para <strong>activar</strong> el PIAI se requiere al menos un objetivo en estado no suspendido.</p>
+</blockquote>
+<hr />
+<h2 id="parte-6-intervenciones">Parte 6 — Intervenciones<a class="headerlink" href="#parte-6-intervenciones" title="Permanent link">&para;</a></h2>
+<p>Las intervenciones son las acciones terapéuticas planificadas para conseguir los objetivos.</p>
+<p><strong>Acceso:</strong> En el PIAI, pestaña <strong>Intervenciones</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Área</strong></td>
+<td>Área de la intervención</td>
+</tr>
+<tr>
+<td><strong>Tipo de Intervención</strong></td>
+<td>(ver lista abajo)</td>
+</tr>
+<tr>
+<td><strong>Objetivos Asociados</strong></td>
+<td>Qué objetivos persigue esta intervención</td>
+</tr>
+<tr>
+<td><strong>Descripción</strong></td>
+<td>Detalle de cómo se implementará</td>
+</tr>
+<tr>
+<td><strong>Frecuencia</strong></td>
+<td>Diaria / Semanal / Quincenal / Mensual / Según necesidad</td>
+</tr>
+<tr>
+<td><strong>Responsable</strong></td>
+<td>Profesional que la ejecuta</td>
+</tr>
+<tr>
+<td><strong>Fechas</strong></td>
+<td>Inicio y fin planificados</td>
+</tr>
+<tr>
+<td><strong>Estado</strong></td>
+<td>Activa / Suspendida / Finalizada</td>
+</tr>
+</tbody>
+</table>
+<p>Tipos de intervención disponibles (selección): Psicoterapia Individual, Psicoterapia Grupal, Entrevista Motivacional, Prevención de Recaídas, Terapia Cognitivo-Conductual, Terapia Familiar, Habilidades Sociales, Terapia Ocupacional, Trabajo Social, Cuidados de Enfermería, Seguimiento Psiquiátrico, Seguimiento Médico, Psicoeducación, Control Toxicológico, Actividad Deportiva, Talleres, Asamblea, Derivación a Recurso Externo, Mindfulness, entre otros.</p>
+<hr />
+<h2 id="parte-7-riesgos-y-alertas-clinicas">Parte 7 — Riesgos y Alertas Clínicas<a class="headerlink" href="#parte-7-riesgos-y-alertas-clinicas" title="Permanent link">&para;</a></h2>
+<p>Los riesgos identifican situaciones que requieren vigilancia especial y tienen protocolo de actuación definido.</p>
+<p><strong>Acceso:</strong> En el PIAI, pestaña <strong>Riesgos y Alertas</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tipo de Riesgo</strong></td>
+<td>Autolítico/Suicida, Heteroagresivo, Fuga/Abandono, Recaída, Intoxicación Aguda, Abstinencia, Médico/Físico, Psiquiátrico, Judicial, Familiar, Convivencial, Otro</td>
+</tr>
+<tr>
+<td><strong>Nivel de Riesgo</strong></td>
+<td>Bajo / Moderado / Alto / Crítico</td>
+</tr>
+<tr>
+<td><strong>Descripción del Riesgo</strong></td>
+<td>Qué factores concretos generan este riesgo</td>
+</tr>
+<tr>
+<td><strong>Medidas Preventivas</strong></td>
+<td>Acciones para prevenir que se materialice</td>
+</tr>
+<tr>
+<td><strong>Plan de Actuación</strong></td>
+<td>Qué hacer si el riesgo se materializa</td>
+</tr>
+<tr>
+<td><strong>Responsable</strong></td>
+<td>Quien monitoriza este riesgo</td>
+</tr>
+<tr>
+<td><strong>Fechas</strong></td>
+<td>Identificación, revisión prevista, última revisión</td>
+</tr>
+<tr>
+<td><strong>Estado</strong></td>
+<td>Activo / Resuelto / En seguimiento</td>
+</tr>
+</tbody>
+</table>
+<h3 id="alertas-automaticas-del-sistema-cron-diario">Alertas automáticas del sistema (cron diario)<a class="headerlink" href="#alertas-automaticas-del-sistema-cron-diario" title="Permanent link">&para;</a></h3>
+<p>El sistema genera actividades automáticas (tareas en el chatter) cuando:</p>
+<table>
+<thead>
+<tr>
+<th>Situación</th>
+<th>Alerta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Riesgo <strong>Crítico</strong> sin revisión en <strong>48 horas</strong></td>
+<td>Actividad urgente en el PIAI</td>
+</tr>
+<tr>
+<td>Riesgo <strong>Alto</strong> sin revisión en <strong>7 días</strong></td>
+<td>Actividad de aviso</td>
+</tr>
+<tr>
+<td>PIAI en <strong>Borrador</strong> más de <strong>7 días</strong></td>
+<td>Recordatorio de completar</td>
+</tr>
+<tr>
+<td><strong>Revisión periódica vencida</strong></td>
+<td>Actividad en el PIAI</td>
+</tr>
+<tr>
+<td><strong>Objetivo vencido</strong> (fecha prevista pasada, en progreso)</td>
+<td>Actividad de aviso</td>
+</tr>
+<tr>
+<td>PIAI <strong>Activo</strong> sin <strong>firma de validación inicial</strong></td>
+<td>Actividad para completar firma</td>
+</tr>
+<tr>
+<td>Revisión próxima en <strong>30 días</strong> sin plan de alta</td>
+<td>Recordatorio de elaborar plan de alta</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="parte-8-plan-familiar-y-restricciones">Parte 8 — Plan Familiar y Restricciones<a class="headerlink" href="#parte-8-plan-familiar-y-restricciones" title="Permanent link">&para;</a></h2>
+<p>El plan familiar registra la implicación de la familia en el tratamiento y las restricciones acordadas.</p>
+<p><strong>Acceso:</strong> En el PIAI, pestaña <strong>Plan Familiar y Social</strong>.</p>
+<p>Incluye: restricciones de llamadas, visitas, salidas, objetos y medicación. Estas restricciones son visibles para las monitoras en su vista simplificada del PIAI.</p>
+<hr />
+<h2 id="parte-9-revisiones-del-piai">Parte 9 — Revisiones del PIAI<a class="headerlink" href="#parte-9-revisiones-del-piai" title="Permanent link">&para;</a></h2>
+<p>Las revisiones son reuniones periódicas del equipo para evaluar la evolución del plan.</p>
+<p><strong>Acceso:</strong> Botón <strong>Nueva Revisión</strong> en el PIAI, o pestaña <strong>Revisiones</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Fecha de Revisión</strong></td>
+<td>Cuándo se realizó la revisión</td>
+</tr>
+<tr>
+<td><strong>Tipo de Revisión</strong></td>
+<td>Ordinaria (mensual) / Extraordinaria</td>
+</tr>
+<tr>
+<td><strong>Motivo</strong></td>
+<td>Si es extraordinaria, por qué se convocó</td>
+</tr>
+<tr>
+<td><strong>Participantes</strong></td>
+<td>Trabajadores del equipo presentes</td>
+</tr>
+<tr>
+<td><strong>Evolución Global</strong></td>
+<td>Muy favorable / Favorable / Estable / Irregular / Desfavorable</td>
+</tr>
+<tr>
+<td><strong>Cambios Realizados</strong></td>
+<td>Modificaciones al PIAI acordadas en la revisión</td>
+</tr>
+<tr>
+<td><strong>Acuerdos</strong></td>
+<td>Decisiones adoptadas</td>
+</tr>
+<tr>
+<td><strong>Participa el Residente</strong></td>
+<td>Sí/No</td>
+</tr>
+<tr>
+<td><strong>Información Trasladada al Residente</strong></td>
+<td>Sí/No</td>
+</tr>
+<tr>
+<td><strong>Próxima Revisión Prevista</strong></td>
+<td>Fecha de la siguiente revisión</td>
+</tr>
+<tr>
+<td><strong>Validado por / Fecha</strong></td>
+<td>Firma y fecha de validación</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>El cron mensual genera automáticamente una actividad de recordatorio para PIAI activos sin revisión en los últimos 30 días.</p>
+</blockquote>
+<hr />
+<h2 id="parte-10-notas-de-evolucion">Parte 10 — Notas de Evolución<a class="headerlink" href="#parte-10-notas-de-evolucion" title="Permanent link">&para;</a></h2>
+<p>Las notas de evolución son el diario clínico del residente durante su estancia.</p>
+<p><strong>Acceso:</strong> Botón <strong>Nueva Nota de Evolución</strong> en el PIAI, o pestaña <strong>Notas de Evolución</strong>.</p>
+<p>Registro rápido de observaciones cotidianas por cualquier miembro del equipo: incidencias, avances, retrocesos, observaciones de conducta.</p>
+<hr />
+<h2 id="parte-11-plan-de-prevencion-de-recaidas">Parte 11 — Plan de Prevención de Recaídas<a class="headerlink" href="#parte-11-plan-de-prevencion-de-recaidas" title="Permanent link">&para;</a></h2>
+<p><strong>Acceso:</strong> Pestaña <strong>Prevención de Recaídas</strong>.</p>
+<p>Recoge los factores de riesgo personales, señales de alarma, situaciones de alto riesgo identificadas y estrategias de afrontamiento para prevenir una recaída una vez salga del centro.</p>
+<hr />
+<h2 id="parte-12-plan-de-alta">Parte 12 — Plan de Alta<a class="headerlink" href="#parte-12-plan-de-alta" title="Permanent link">&para;</a></h2>
+<p>El plan de alta se crea cuando el residente se aproxima al final de su estancia. Solo puede haber un plan de alta por PIAI.</p>
+<p><strong>Acceso:</strong> Campo <strong>Plan de Alta</strong> en la cabecera del PIAI → crear desde ahí.</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tipo de Alta</strong></td>
+<td>Alta Terapéutica / Voluntaria / Disciplinaria / Derivación / Traslado / Abandono / Expulsión / Exitus</td>
+</tr>
+<tr>
+<td><strong>Fecha Prevista de Alta</strong></td>
+<td>Cuándo se prevé el alta</td>
+</tr>
+<tr>
+<td><strong>Objetivos Conseguidos / Pendientes</strong></td>
+<td>Resumen del logro del plan</td>
+</tr>
+<tr>
+<td><strong>Recurso de Derivación</strong></td>
+<td>Si se deriva a otro centro, nombre y contacto</td>
+</tr>
+<tr>
+<td><strong>Plan de Tratamiento de Continuidad</strong></td>
+<td>Qué seguimiento clínico tendrá tras el alta</td>
+</tr>
+<tr>
+<td><strong>Plan de Seguimiento Post-Alta</strong></td>
+<td>Citas programadas, contactos de seguimiento</td>
+</tr>
+<tr>
+<td><strong>Recomendaciones</strong></td>
+<td>Indicaciones al residente y familia</td>
+</tr>
+<tr>
+<td><strong>Medicación al Alta</strong></td>
+<td>Fármacos que continúa al salir</td>
+</tr>
+<tr>
+<td><strong>Familia Informada / Residente Firma</strong></td>
+<td>Confirmación documental</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="parte-13-firmas-y-validaciones">Parte 13 — Firmas y Validaciones<a class="headerlink" href="#parte-13-firmas-y-validaciones" title="Permanent link">&para;</a></h2>
+<p><strong>Acceso:</strong> Pestaña <strong>Firmas y Validaciones</strong>.</p>
+<p>Registro de las firmas del equipo y del residente en los hitos del PIAI: validación inicial, revisiones, alta. Incluye: tipo de firma, profesional firmante, fecha, estado de validación.</p>
+<hr />
+<h2 id="parte-14-registros-integrados-de-otros-modulos">Parte 14 — Registros integrados de otros módulos<a class="headerlink" href="#parte-14-registros-integrados-de-otros-modulos" title="Permanent link">&para;</a></h2>
+<p>El PIAI muestra automáticamente (sin necesidad de introducir datos) los registros clínicos del residente procedentes de otros módulos, accesibles mediante smart buttons en la cabecera:</p>
+<table>
+<thead>
+<tr>
+<th>Smart button</th>
+<th>Módulo origen</th>
+<th>Contenido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Consultas Médicas</strong></td>
+<td>cs_medical_care</td>
+<td>Todas las consultas del residente</td>
+</tr>
+<tr>
+<td><strong>Prescripciones</strong></td>
+<td>cs_medical_care</td>
+<td>Medicación prescrita</td>
+</tr>
+<tr>
+<td><strong>Rescates</strong></td>
+<td>cs_medical_care</td>
+<td>Intervenciones de rescate asistencial</td>
+</tr>
+<tr>
+<td><strong>Sesiones Psicología</strong></td>
+<td>cs_psychology</td>
+<td>Sesiones del psicólogo</td>
+</tr>
+<tr>
+<td><strong>Llamadas Familiares</strong></td>
+<td>cs_psychology</td>
+<td>Llamadas registradas con familiares</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="parte-15-informes-pdf">Parte 15 — Informes PDF<a class="headerlink" href="#parte-15-informes-pdf" title="Permanent link">&para;</a></h2>
+<p>Pulsar <strong>Imprimir PIAI</strong> (wizard de impresión) para generar informes:</p>
+<table>
+<thead>
+<tr>
+<th>Informe</th>
+<th>Contenido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Informe Completo</strong></td>
+<td>Todo el PIAI: valoraciones, objetivos, intervenciones, riesgos, plan familiar, revisiones, plan de alta</td>
+</tr>
+<tr>
+<td><strong>Resumen Ejecutivo</strong></td>
+<td>Versión condensada para reuniones de equipo</td>
+</tr>
+<tr>
+<td><strong>Informe de Alta</strong></td>
+<td>Sección de alta + medicación + plan de continuidad</td>
+</tr>
+<tr>
+<td><strong>Informe Mensual</strong></td>
+<td>Evolución del mes + revisión + notas</td>
+</tr>
+<tr>
+<td><strong>Informe de Auditoría</strong></td>
+<td>Registro de cambios de estado para auditoría interna</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="flujo-completo-con-ejemplo-real">Flujo completo con ejemplo real<a class="headerlink" href="#flujo-completo-con-ejemplo-real" title="Permanent link">&para;</a></h2>
+<p><strong>Contexto:</strong> Ingresa Carlos Ruiz, 34 años, consumo de cocaína y alcohol, patología dual. Admisión el 21/05/2026.</p>
+<p><strong>Día 1 — Admisión:</strong>
+- El módulo cs_admission crea automáticamente el PIAI en estado <strong>Borrador</strong>.
+- Referente asignado: psicóloga María Sánchez.</p>
+<p><strong>Días 1-3 — Valoraciones iniciales:</strong>
+- Psicóloga añade valoración Área Psicológica: sustancia principal <code>Cocaína + Alcohol</code>, motivación al cambio <code>Contemplación</code>, craving <code>Alto</code>, riesgo autolítico <code>Bajo</code>.
+- Médico añade valoración Área Sanitaria: antecedentes <code>HTA</code>, signos abstinencia <code>Leves</code>, medicación al ingreso.
+- Trabajadora social añade valoración Área Social: situación familiar <code>vive solo</code>, sin red de apoyo laboral.</p>
+<p><strong>Día 3 — Completar el plan:</strong>
+1. Añadir <strong>Objetivos</strong>: "Abstinencia de cocaína en 30 días" (Área Adicciones, responsable psicóloga), "Estabilidad psiquiátrica" (Área Psiquiátrica, responsable psiquiatra).
+2. Añadir <strong>Intervenciones</strong>: Psicoterapia Individual (semanal, psicóloga), Seguimiento Psiquiátrico (quincenal, psiquiatra), Trabajo Social (mensual, trabajadora social).
+3. Añadir <strong>Riesgos</strong>: Tipo <code>Recaída</code>, Nivel <code>Alto</code>. Medidas preventivas: control toxicológico 2x/semana.
+4. Plan Familiar: restricciones de visitas (solo familiares aprobados por dirección).
+5. Fecha próxima revisión: <code>21/06/2026</code>.</p>
+<p><strong>Día 4 — Activar:</strong>
+- Pulsar <strong>Pendiente de Validación</strong> → equipo revisa → pulsar <strong>Activar</strong>.
+- El sistema valida: ✓ fecha elaboración, ✓ referente, ✓ fase terapéutica, ✓ valoración inicial, ✓ objetivos activos, ✓ intervenciones, ✓ próxima revisión.
+- Estado → <strong>Activo</strong>.</p>
+<p><strong>21/06/2026 — Primera revisión ordinaria:</strong>
+- Botón <strong>Nueva Revisión</strong>. Tipo <code>Ordinaria</code>. Participantes: psicóloga, médico, monitora coordinadora.
+- Evolución Global: <code>Favorable</code>. Carlos ha reducido craving. Cambio en objetivo: fecha prevista aplazada 2 semanas.
+- Próxima revisión: 21/07/2026.</p>
+<hr />
+<h2 id="vista-de-monitoras-menu-residentes">Vista de Monitoras (menú Residentes)<a class="headerlink" href="#vista-de-monitoras-menu-residentes" title="Permanent link">&para;</a></h2>
+<p>Las monitoras tienen acceso a una vista simplificada que muestra, por cada residente con PIAI activo:
+- Nombre, foto, residencia y habitación
+- <strong>Restricciones vigentes</strong>: llamadas, visitas, salidas, objetos, medicación
+- Fase terapéutica actual
+- Riesgos activos (nivel y tipo)</p>
+<p>No tienen acceso a la historia clínica completa ni a los objetivos/intervenciones.</p>
+<hr />
+<h2 id="errores-y-avisos-comunes">Errores y avisos comunes<a class="headerlink" href="#errores-y-avisos-comunes" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Mensaje / Situación</th>
+<th>Causa</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>El residente X ya tiene un PIAI activo</code></td>
+<td>Se intenta activar un segundo PIAI</td>
+<td>Cerrar el PIAI activo actual antes de activar el nuevo</td>
+</tr>
+<tr>
+<td><code>Falta el profesional referente</code> al activar</td>
+<td>El campo Profesional Referente está vacío</td>
+<td>Asignar un profesional en la cabecera del PIAI</td>
+</tr>
+<tr>
+<td><code>Debe existir al menos una valoración inicial</code></td>
+<td>No hay ninguna fila en la pestaña Valoraciones</td>
+<td>Añadir al menos una valoración por cualquier área</td>
+</tr>
+<tr>
+<td><code>Debe existir al menos un objetivo activo</code></td>
+<td>No hay objetivos o todos están suspendidos</td>
+<td>Añadir al menos un objetivo en estado no suspendido</td>
+</tr>
+<tr>
+<td><code>Debe existir al menos una intervención</code></td>
+<td>Pestaña Intervenciones vacía</td>
+<td>Añadir al menos una intervención</td>
+</tr>
+<tr>
+<td><code>Falta la fecha de próxima revisión</code></td>
+<td>El campo de próxima revisión está vacío</td>
+<td>Introducir una fecha de revisión</td>
+</tr>
+<tr>
+<td>Actividad de alerta <code>Riesgo crítico sin revisión</code></td>
+<td>El cron detecta un riesgo crítico sin revisar en 48h</td>
+<td>Actualizar el campo <code>Última Revisión</code> en la línea del riesgo</td>
+</tr>
+<tr>
+<td>El PIAI no aparece en el menú de la monitora</td>
+<td>El PIAI no está en estado <code>Activo</code></td>
+<td>Activar el PIAI o verificar que la monitora tiene el rol correcto</td>
+</tr>
+<tr>
+<td>Registros integrados (consultas, sesiones) no aparecen</td>
+<td>El residente no tiene registros en esos módulos aún</td>
+<td>Normal — se irán mostrando a medida que se creen desde cs_medical_care y cs_psychology</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.highlight", "search.share", "search.suggest", "content.code.copy", "content.tabs.link", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

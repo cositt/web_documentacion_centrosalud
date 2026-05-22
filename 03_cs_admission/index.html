@@ -1,0 +1,1753 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Sistema de gestión para Centro Residencial Equilibrium — Odoo 19.0">
+      
+      
+        <meta name="author" content="Equilibrium">
+      
+      
+        <link rel="canonical" href="https://cositt.github.io/web_documentacion_centrosalud/03_cs_admission/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Guía de Usuario — cs_admission - Equilibrium · Documentación</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#guia-de-usuario-cs_admission" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Equilibrium · Documentación" class="md-header__button md-logo" aria-label="Equilibrium · Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Equilibrium · Documentación
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Guía de Usuario — cs_admission
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Cambiar a modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Cambiar a modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Compartir" aria-label="Compartir" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../01_cs_resident/guia/" class="md-tabs__link">
+          
+  
+  
+  Módulos
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Equilibrium · Documentación" class="md-nav__button md-logo" aria-label="Equilibrium · Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Equilibrium · Documentación
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Módulos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Módulos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01_cs_resident/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 · Residentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_cs_purse_pocket/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 · Monedero
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 · Admisión
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04_cs_medical_care/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 · Atención Médica
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05_cs_cima/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 · CIMA Medicamentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06_cs_psychology/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 · Psicología
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07_cs_monitoring/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 · Monitoreo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08_cs_patient_followup_forms/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 · Formularios
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09_cs_piai/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 · PIAI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10_cs_documents/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 · Documentos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_cs_dni_ocr/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 · DNI OCR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_cs_residential_stock/guia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 · Inventario
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#proceso-de-admision-guiado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proceso de Admisión Guiado
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#para-que-sirve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Para qué sirve?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceso-al-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceso al módulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#los-7-pasos-del-proceso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Los 7 pasos del proceso
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#iniciar-una-nueva-admision" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Iniciar una nueva admisión
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#paso-1-identificacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paso 1 — Identificación
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Paso 1 — Identificación">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#campos-del-paciente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Campos del paciente:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#campos-del-tutorfamiliar-responsable" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Campos del tutor/familiar responsable:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#notas-de-identificacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Notas de identificación:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#al-pulsar-siguiente-paso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Al pulsar "Siguiente paso →":
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#paso-2-ubicacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paso 2 — Ubicación
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Paso 2 — Ubicación">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#al-pulsar-siguiente-paso_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Al pulsar "Siguiente paso →":
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#paso-3-medico-opcional" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paso 3 — Médico (opcional)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Paso 3 — Médico (opcional)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#crear-una-nueva-consulta-de-ingreso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Crear una nueva consulta de ingreso:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#paso-4-psicologia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paso 4 — Psicología
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#paso-5-enfermeria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paso 5 — Enfermería
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Paso 5 — Enfermería">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#condicion-al-ingreso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Condición al ingreso:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tests-al-ingreso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tests al ingreso:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#notas-de-enfermeria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Notas de enfermería:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#paso-6-documentacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paso 6 — Documentación
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Paso 6 — Documentación">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#checklist-de-documentos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Checklist de documentos:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#adjuntar-documentos-digitales" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adjuntar documentos digitales:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#paso-7-economia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paso 7 — Economía
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Paso 7 — Economía">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#crear-el-monedero" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Crear el monedero:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#completar-la-admision" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Completar la admisión
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Completar la admisión">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#vista-de-cierre-paso-8-cierre" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vista de cierre (Paso 8 — Cierre):
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#accesos-rapidos-smart-buttons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Accesos rápidos (smart buttons)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flujo-tipico-completo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flujo típico completo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Flujo típico completo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#escenario-paciente-nuevo-llega-al-centro" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Escenario: Paciente nuevo llega al centro
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#casos-de-uso-frecuentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Casos de uso frecuentes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Casos de uso frecuentes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#el-paciente-ya-estuvo-en-el-centro-antes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "El paciente ya estuvo en el centro antes"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#necesito-corregir-el-dni-tras-completar-el-paso-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Necesito corregir el DNI tras completar el Paso 1"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#el-medico-no-estaba-disponible-en-el-momento-del-ingreso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "El médico no estaba disponible en el momento del ingreso"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quiero-ver-todas-las-admisiones-en-curso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Quiero ver todas las admisiones en curso"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#el-piai-no-se-creo-al-cerrar-la-admision" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "El PIAI no se creó al cerrar la admisión"
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#errores-y-avisos-comunes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errores y avisos comunes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="guia-de-usuario-cs_admission">Guía de Usuario — cs_admission<a class="headerlink" href="#guia-de-usuario-cs_admission" title="Permanent link">&para;</a></h1>
+<h2 id="proceso-de-admision-guiado">Proceso de Admisión Guiado<a class="headerlink" href="#proceso-de-admision-guiado" title="Permanent link">&para;</a></h2>
+<p><strong>Módulo:</strong> <code>cs_admission</code> v1.0.0<br />
+<strong>Perfil:</strong> Recepción, dirección, coordinación clínica<br />
+<strong>Menú principal:</strong> <code>Centro Sanitario &gt; Admisiones</code></p>
+<hr />
+<h2 id="para-que-sirve">¿Para qué sirve?<a class="headerlink" href="#para-que-sirve" title="Permanent link">&para;</a></h2>
+<p>Guía paso a paso el ingreso de un nuevo residente al centro. En lugar de tener que crear manualmente el residente, la consulta médica, la evaluación psicológica y el monedero en módulos separados, el proceso de admisión los coordina todos en un único flujo ordenado de <strong>7 pasos</strong>.</p>
+<p>Al completar la admisión, el sistema automáticamente:
+- Crea el residente y su contacto
+- Le asigna residencia y habitación
+- Vincula la consulta médica y evaluación psicológica de ingreso
+- Crea el monedero del paciente
+- Genera un borrador de PIAI (si el módulo <code>cs_piai</code> está instalado)</p>
+<hr />
+<h2 id="acceso-al-modulo">Acceso al módulo<a class="headerlink" href="#acceso-al-modulo" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>Menú superior → Centro Sanitario → Admisiones
+</code></pre></div>
+<blockquote>
+<p>La vista lista muestra por defecto solo las admisiones <strong>en curso</strong> (filtro "En curso" activo). Para ver las cerradas, elimina el filtro o usa el filtro "Cerradas".</p>
+</blockquote>
+<hr />
+<h2 id="los-7-pasos-del-proceso">Los 7 pasos del proceso<a class="headerlink" href="#los-7-pasos-del-proceso" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>[1 · Identificación] → [2 · Ubicación] → [3 · Médico] → [4 · Psicología]
+                    → [5 · Enfermería] → [6 · Documentación] → [7 · Economía] → ✓ Cerrado
+</code></pre></div>
+<p>Cada paso tiene sus campos. Los campos de un paso pasado quedan <strong>bloqueados</strong> (solo lectura) una vez avanzas — asegúrate de revisar antes de pulsar "Siguiente paso".</p>
+<p>Puedes <strong>retroceder pasos</strong> (botón "← Paso anterior") en cualquier momento, excepto si la admisión ya está cerrada.</p>
+<hr />
+<h2 id="iniciar-una-nueva-admision">Iniciar una nueva admisión<a class="headerlink" href="#iniciar-una-nueva-admision" title="Permanent link">&para;</a></h2>
+<p><strong>Ruta:</strong> <code>Centro Sanitario &gt; Admisiones &gt; Nuevo</code></p>
+<ol>
+<li>Haz clic en <strong>Nuevo</strong></li>
+<li>Se crea automáticamente con referencia <code>ADM/XXXX/NNNNN</code> y estado <code>Identificación</code></li>
+<li>La fecha de ingreso se pre-rellena con hoy (editable)</li>
+<li>Empieza a rellenar el <strong>Paso 1 — Identificación</strong></li>
+</ol>
+<hr />
+<h2 id="paso-1-identificacion">Paso 1 — Identificación<a class="headerlink" href="#paso-1-identificacion" title="Permanent link">&para;</a></h2>
+<p><strong>Objetivo:</strong> Recoger los datos básicos del paciente y su tutor/familiar responsable.</p>
+<h3 id="campos-del-paciente">Campos del paciente:<a class="headerlink" href="#campos-del-paciente" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th style="text-align: center;">Obligatorio</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nombre completo</td>
+<td style="text-align: center;">✓</td>
+<td>Nombre y apellidos</td>
+</tr>
+<tr>
+<td>DNI / NIF</td>
+<td style="text-align: center;">✓</td>
+<td>Debe ser único en el sistema</td>
+</tr>
+<tr>
+<td>Fecha de nacimiento</td>
+<td style="text-align: center;">—</td>
+<td>Para calcular la edad</td>
+</tr>
+<tr>
+<td>Teléfono</td>
+<td style="text-align: center;">—</td>
+<td>Contacto directo del paciente</td>
+</tr>
+<tr>
+<td>Email</td>
+<td style="text-align: center;">—</td>
+<td>Email del paciente</td>
+</tr>
+</tbody>
+</table>
+<h3 id="campos-del-tutorfamiliar-responsable">Campos del tutor/familiar responsable:<a class="headerlink" href="#campos-del-tutorfamiliar-responsable" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tutor legal / Familiar responsable</td>
+<td>Nombre del tutor o familiar</td>
+</tr>
+<tr>
+<td>Teléfono tutor</td>
+<td>Contacto del tutor</td>
+</tr>
+<tr>
+<td>Email tutor</td>
+<td>Email del tutor</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>El tutor se crea automáticamente como <strong>sub-contacto</strong> del paciente en Odoo, lo que permite vincularlo como familiar pagador en el monedero.</p>
+</blockquote>
+<h3 id="notas-de-identificacion">Notas de identificación:<a class="headerlink" href="#notas-de-identificacion" title="Permanent link">&para;</a></h3>
+<p>Campo libre para anotar cualquier observación del proceso de llegada.</p>
+<h3 id="al-pulsar-siguiente-paso">Al pulsar "Siguiente paso →":<a class="headerlink" href="#al-pulsar-siguiente-paso" title="Permanent link">&para;</a></h3>
+<ul>
+<li>El sistema valida que <strong>Nombre completo</strong> y <strong>DNI</strong> estén rellenos</li>
+<li>Crea automáticamente:</li>
+<li>Un contacto (<code>res.partner</code>) con etiqueta "Paciente"</li>
+<li>Un residente (<code>cs.resident</code>) vinculado al contacto</li>
+<li>El sub-contacto del tutor/familiar (si se rellenó)</li>
+<li>Aparece un aviso verde: "Residente creado: [Nombre]"</li>
+<li>Avanza al paso 2</li>
+</ul>
+<blockquote>
+<p>Una vez creado el residente, los campos de identificación quedan bloqueados. Para corregir datos del residente, usa el botón de acceso rápido (icono de persona) en la cabecera o ve directamente a <code>Centro Sanitario &gt; Residentes</code>.</p>
+</blockquote>
+<p>[SCREENSHOT: Paso 1 con datos rellenos y aviso azul antes de avanzar]</p>
+<hr />
+<h2 id="paso-2-ubicacion">Paso 2 — Ubicación<a class="headerlink" href="#paso-2-ubicacion" title="Permanent link">&para;</a></h2>
+<p><strong>Objetivo:</strong> Asignar al residente una residencia y habitación.</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Residencia</td>
+<td>Centro o unidad donde se ubica</td>
+</tr>
+<tr>
+<td>Habitación</td>
+<td>Solo muestra habitaciones disponibles de la residencia seleccionada</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>El filtro de habitaciones muestra <strong>solo las que tienen estado "Disponible"</strong>. Si no aparece ninguna, es porque todas están ocupadas o en mantenimiento — revisa <code>Centro Sanitario &gt; Habitaciones</code>.</p>
+</blockquote>
+<h3 id="al-pulsar-siguiente-paso_1">Al pulsar "Siguiente paso →":<a class="headerlink" href="#al-pulsar-siguiente-paso_1" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Valida que se haya seleccionado una residencia (obligatorio)</li>
+<li>Escribe la residencia y habitación en la ficha del residente automáticamente</li>
+<li>Avanza al paso 3</li>
+</ul>
+<hr />
+<h2 id="paso-3-medico-opcional">Paso 3 — Médico (opcional)<a class="headerlink" href="#paso-3-medico-opcional" title="Permanent link">&para;</a></h2>
+<p><strong>Objetivo:</strong> Registrar la consulta médica de ingreso.</p>
+<p>Este paso es <strong>opcional</strong> — puedes avanzar sin crear la consulta.</p>
+<h3 id="crear-una-nueva-consulta-de-ingreso">Crear una nueva consulta de ingreso:<a class="headerlink" href="#crear-una-nueva-consulta-de-ingreso" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Haz clic en el botón <strong>"Nueva consulta de ingreso"</strong></li>
+<li>Se abre un formulario de consulta médica pre-relleno con el residente</li>
+<li>Rellena la consulta (diagnóstico, observaciones, tratamiento inicial...)</li>
+<li>Guarda la consulta</li>
+<li>Vuelve a la admisión — el campo "Consulta médica de ingreso" queda vinculado</li>
+</ol>
+<blockquote>
+<p>Para consultar la consulta de ingreso desde cualquier pantalla, usa el botón de acceso rápido con icono de estetoscopio en la cabecera de la admisión.</p>
+</blockquote>
+<hr />
+<h2 id="paso-4-psicologia">Paso 4 — Psicología<a class="headerlink" href="#paso-4-psicologia" title="Permanent link">&para;</a></h2>
+<p><strong>Objetivo:</strong> Crear la evaluación psicológica inicial del residente.</p>
+<ol>
+<li>Haz clic en <strong>"Crear evaluación psicológica inicial"</strong></li>
+<li>Se crea una evaluación inicial (<code>cs.initial.assessment</code>) vinculada al residente</li>
+<li>Se abre el formulario de evaluación en ventana nueva</li>
+<li>Rellena los campos clínicos psicológicos (historia, antecedentes, objetivos iniciales...)</li>
+<li>Guarda la evaluación</li>
+<li>Vuelve a la admisión — el campo queda vinculado</li>
+</ol>
+<p>Si ya existe una evaluación inicial para ese residente, el botón cambia a <strong>"Abrir evaluación"</strong>.</p>
+<blockquote>
+<p>El botón de acceso rápido (icono de corazón/pulso) en la cabecera abre la evaluación directamente.</p>
+</blockquote>
+<hr />
+<h2 id="paso-5-enfermeria">Paso 5 — Enfermería<a class="headerlink" href="#paso-5-enfermeria" title="Permanent link">&para;</a></h2>
+<p><strong>Objetivo:</strong> Registrar el estado clínico del paciente al ingreso.</p>
+<h3 id="condicion-al-ingreso">Condición al ingreso:<a class="headerlink" href="#condicion-al-ingreso" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alergias conocidas</td>
+<td>Lista de alergias o "Ninguna conocida"</td>
+</tr>
+<tr>
+<td>Medicación actual al ingreso</td>
+<td>Fármacos que toma en este momento</td>
+</tr>
+</tbody>
+</table>
+<h3 id="tests-al-ingreso">Tests al ingreso:<a class="headerlink" href="#tests-al-ingreso" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Test alcohol realizado</td>
+<td>Marca si se realizó test de alcoholemia</td>
+</tr>
+<tr>
+<td>Resultado alcohol</td>
+<td>Valor o resultado del test (aparece al marcar el checkbox)</td>
+</tr>
+<tr>
+<td>Test multidrogas realizado</td>
+<td>Marca si se realizó test de drogas</td>
+</tr>
+<tr>
+<td>Resultado multidrogas</td>
+<td>Valor o resultado (aparece al marcar el checkbox)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="notas-de-enfermeria">Notas de enfermería:<a class="headerlink" href="#notas-de-enfermeria" title="Permanent link">&para;</a></h3>
+<p>Campo libre para constantes vitales, estado general, observaciones clínicas al ingreso.</p>
+<blockquote>
+<p>Los datos de enfermería se transfieren automáticamente a la ficha del residente al cerrar la admisión.</p>
+</blockquote>
+<hr />
+<h2 id="paso-6-documentacion">Paso 6 — Documentación<a class="headerlink" href="#paso-6-documentacion" title="Permanent link">&para;</a></h2>
+<p><strong>Objetivo:</strong> Verificar que la documentación reglamentaria está en orden y adjuntar archivos.</p>
+<h3 id="checklist-de-documentos">Checklist de documentos:<a class="headerlink" href="#checklist-de-documentos" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Documento</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DNI / pasaporte entregado</td>
+<td>El paciente ha entregado su documento de identidad</td>
+</tr>
+<tr>
+<td>Contrato de ingreso firmado</td>
+<td>El contrato de estancia está firmado</td>
+</tr>
+<tr>
+<td>Informe médico previo entregado</td>
+<td>Se ha entregado informe médico previo</td>
+</tr>
+<tr>
+<td>Consentimiento informado firmado</td>
+<td>El paciente o tutor ha firmado el consentimiento</td>
+</tr>
+</tbody>
+</table>
+<p>Marca cada casilla cuando el documento esté en mano.</p>
+<h3 id="adjuntar-documentos-digitales">Adjuntar documentos digitales:<a class="headerlink" href="#adjuntar-documentos-digitales" title="Permanent link">&para;</a></h3>
+<p>En el bloque "Archivos adjuntos" puedes subir los documentos escaneados:
+1. Haz clic en el área de adjuntos o arrastra el archivo
+2. Los documentos quedan vinculados a esta admisión
+3. Puedes subir tantos archivos como necesites (PDF, JPG, PNG, etc.)</p>
+<blockquote>
+<p>Si no tienes los documentos digitalizados en el momento del ingreso, puedes avanzar y adjuntarlos más adelante. La admisión no bloquea el avance por documentación faltante.</p>
+</blockquote>
+<hr />
+<h2 id="paso-7-economia">Paso 7 — Economía<a class="headerlink" href="#paso-7-economia" title="Permanent link">&para;</a></h2>
+<p><strong>Objetivo:</strong> Crear o vincular el monedero del paciente para gestionar sus gastos personales.</p>
+<h3 id="crear-el-monedero">Crear el monedero:<a class="headerlink" href="#crear-el-monedero" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Haz clic en <strong>"Crear monedero"</strong></li>
+<li>Se crea automáticamente una cuenta monedero (<code>patient.wallet.account</code>) para el paciente</li>
+<li>Se abre el formulario del monedero en ventana nueva</li>
+<li>Configura:</li>
+<li><strong>Umbral alerta saldo bajo</strong> (por defecto 50 €)</li>
+<li><strong>Activar alerta saldo bajo</strong> (activo por defecto)</li>
+<li><strong>Extracto semanal automático</strong> (activo por defecto)</li>
+<li>Guarda el monedero</li>
+<li>Vuelve a la admisión — el campo queda vinculado</li>
+</ol>
+<p>Si ya existe un monedero para ese paciente (ingreso previo), el sistema lo detecta y lo vincula automáticamente. El botón cambia a <strong>"Abrir monedero"</strong>.</p>
+<blockquote>
+<p>Para la configuración completa del monedero (categorías, vínculos familiares, recargas), consulta la <a href="../02_cs_purse_pocket/guia/">Guía 2 — Monedero</a>.</p>
+</blockquote>
+<hr />
+<h2 id="completar-la-admision">Completar la admisión<a class="headerlink" href="#completar-la-admision" title="Permanent link">&para;</a></h2>
+<p>Una vez en el paso 7 (Economía), aparece el botón <strong>"✓ Completar Admisión"</strong> (verde).</p>
+<p>Al pulsar:
+1. El estado cambia a <strong>Cerrado</strong>
+2. Se registra la fecha de cierre
+3. Los datos de enfermería se escriben en la ficha del residente
+4. Se añade un mensaje en el chatter: "Admisión completada. Residente activado en el sistema."
+5. Si el módulo <code>cs_piai</code> está instalado: se crea automáticamente un <strong>PIAI en borrador</strong> con fase terapéutica "Acogida" — siempre que no exista ya un PIAI activo para ese residente</p>
+<h3 id="vista-de-cierre-paso-8-cierre">Vista de cierre (Paso 8 — Cierre):<a class="headerlink" href="#vista-de-cierre-paso-8-cierre" title="Permanent link">&para;</a></h3>
+<p>Muestra un resumen completo de la admisión:
+- Residente, residencia, habitación, fecha de cierre
+- Consulta médica vinculada (si se creó)
+- Evaluación psicológica vinculada (si se creó)
+- Monedero vinculado (si se creó)</p>
+<hr />
+<h2 id="accesos-rapidos-smart-buttons">Accesos rápidos (smart buttons)<a class="headerlink" href="#accesos-rapidos-smart-buttons" title="Permanent link">&para;</a></h2>
+<p>En la cabecera del formulario de admisión aparecen botones de acceso directo a los registros creados durante el proceso:</p>
+<table>
+<thead>
+<tr>
+<th>Botón</th>
+<th>Icono</th>
+<th>Se muestra cuando...</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Residente</td>
+<td>👤 persona</td>
+<td>El residente ya fue creado (paso 1 completado)</td>
+</tr>
+<tr>
+<td>Consulta Médica</td>
+<td>🩺 estetoscopio</td>
+<td>Se vinculó una consulta médica</td>
+</tr>
+<tr>
+<td>Evaluación Psic.</td>
+<td>❤️ pulso</td>
+<td>Se creó la evaluación psicológica</td>
+</tr>
+<tr>
+<td>Monedero</td>
+<td>💳 tarjeta</td>
+<td>Se creó o vinculó el monedero</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="flujo-tipico-completo">Flujo típico completo<a class="headerlink" href="#flujo-tipico-completo" title="Permanent link">&para;</a></h2>
+<h3 id="escenario-paciente-nuevo-llega-al-centro">Escenario: Paciente nuevo llega al centro<a class="headerlink" href="#escenario-paciente-nuevo-llega-al-centro" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p><code>Centro Sanitario &gt; Admisiones &gt; Nuevo</code></p>
+</li>
+<li>
+<p><strong>Paso 1 — Identificación:</strong></p>
+</li>
+<li>Nombre: "Juan García López"</li>
+<li>DNI: "12345678A"</li>
+<li>Fecha nacimiento: 15/03/1985</li>
+<li>Teléfono: "666 111 222"</li>
+<li>Tutor: "María López" (madre) — teléfono y email</li>
+<li>
+<p>→ Siguiente paso (se crea residente y contactos)</p>
+</li>
+<li>
+<p><strong>Paso 2 — Ubicación:</strong></p>
+</li>
+<li>Residencia: "Equilibrium - Sede Principal"</li>
+<li>Habitación: "104" (individual, disponible)</li>
+<li>
+<p>→ Siguiente paso (se asigna al residente)</p>
+</li>
+<li>
+<p><strong>Paso 3 — Médico:</strong></p>
+</li>
+<li>Clic "Nueva consulta de ingreso" → rellena y guarda</li>
+<li>
+<p>→ Siguiente paso</p>
+</li>
+<li>
+<p><strong>Paso 4 — Psicología:</strong></p>
+</li>
+<li>Clic "Crear evaluación psicológica inicial" → rellena y guarda</li>
+<li>
+<p>→ Siguiente paso</p>
+</li>
+<li>
+<p><strong>Paso 5 — Enfermería:</strong></p>
+</li>
+<li>Alergias: "Penicilina"</li>
+<li>Medicación: "Diazepam 5mg / 24h"</li>
+<li>Test alcohol: marcado — Resultado: "0.8 g/L"</li>
+<li>Test drogas: marcado — Resultado: "Positivo cannabis"</li>
+<li>
+<p>→ Siguiente paso</p>
+</li>
+<li>
+<p><strong>Paso 6 — Documentación:</strong></p>
+</li>
+<li>Marcar: DNI entregado ✓, Contrato firmado ✓, Consentimiento firmado ✓</li>
+<li>Adjuntar: escáner del DNI, PDF del contrato</li>
+<li>
+<p>→ Siguiente paso</p>
+</li>
+<li>
+<p><strong>Paso 7 — Economía:</strong></p>
+</li>
+<li>Clic "Crear monedero" → configura umbral 30 €, extracto semanal activo, guarda</li>
+<li>
+<p>Clic <strong>"✓ Completar Admisión"</strong></p>
+</li>
+<li>
+<p><strong>Resultado:</strong></p>
+</li>
+<li>Residente activo en el sistema</li>
+<li>PIAI borrador creado automáticamente con fase "Acogida"</li>
+<li>La madre (María López) queda como sub-contacto del paciente</li>
+<li>Todo el equipo puede ver el residente en <code>Centro Sanitario &gt; Residentes</code></li>
+</ol>
+<hr />
+<h2 id="casos-de-uso-frecuentes">Casos de uso frecuentes<a class="headerlink" href="#casos-de-uso-frecuentes" title="Permanent link">&para;</a></h2>
+<h3 id="el-paciente-ya-estuvo-en-el-centro-antes">"El paciente ya estuvo en el centro antes"<a class="headerlink" href="#el-paciente-ya-estuvo-en-el-centro-antes" title="Permanent link">&para;</a></h3>
+<p>Si existe un residente con el mismo DNI, el sistema lo detectará al crear e impedirá duplicados. En ese caso:
+1. No uses el wizard de admisión para crear — el residente ya existe
+2. Ve a <code>Centro Sanitario &gt; Residentes</code>, abre la ficha del residente
+3. Cambia su estado a "Activo" y asigna nueva residencia/habitación
+4. O bien, crea la admisión y en el Paso 1 verás el error de DNI duplicado — cancela y actualiza directamente la ficha</p>
+<h3 id="necesito-corregir-el-dni-tras-completar-el-paso-1">"Necesito corregir el DNI tras completar el Paso 1"<a class="headerlink" href="#necesito-corregir-el-dni-tras-completar-el-paso-1" title="Permanent link">&para;</a></h3>
+<p>Una vez avanzado el paso de identificación, los campos quedan bloqueados. Para corregir:
+1. Usa el smart button de "Residente" en la cabecera
+2. Edita directamente la ficha del residente (DNI, nombre, fecha nacimiento...)</p>
+<h3 id="el-medico-no-estaba-disponible-en-el-momento-del-ingreso">"El médico no estaba disponible en el momento del ingreso"<a class="headerlink" href="#el-medico-no-estaba-disponible-en-el-momento-del-ingreso" title="Permanent link">&para;</a></h3>
+<p>El paso médico es opcional. Avanza sin crear la consulta. Cuando el médico esté disponible:
+1. Abre la admisión desde <code>Centro Sanitario &gt; Admisiones</code>
+2. Si la admisión ya está cerrada, ve directamente a <code>Atención Médica &gt; Consultas Médicas &gt; Nueva</code></p>
+<h3 id="quiero-ver-todas-las-admisiones-en-curso">"Quiero ver todas las admisiones en curso"<a class="headerlink" href="#quiero-ver-todas-las-admisiones-en-curso" title="Permanent link">&para;</a></h3>
+<p>El filtro por defecto ya muestra solo las que no están cerradas. Si las ves todas:
+1. Usa el filtro <strong>"En curso"</strong> de la barra de búsqueda
+2. O agrupa por <strong>"Paso"</strong> para ver cuántas hay en cada etapa</p>
+<h3 id="el-piai-no-se-creo-al-cerrar-la-admision">"El PIAI no se creó al cerrar la admisión"<a class="headerlink" href="#el-piai-no-se-creo-al-cerrar-la-admision" title="Permanent link">&para;</a></h3>
+<p>Puede ocurrir si:
+- El módulo <code>cs_piai</code> no está instalado — instálalo desde Ajustes &gt; Aplicaciones
+- Ya existía un PIAI activo para ese residente — el sistema evita duplicados</p>
+<hr />
+<h2 id="errores-y-avisos-comunes">Errores y avisos comunes<a class="headerlink" href="#errores-y-avisos-comunes" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Situación</th>
+<th>Causa</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"Nombre completo y DNI son obligatorios"</td>
+<td>Falta uno de los dos en el Paso 1</td>
+<td>Rellena ambos campos antes de avanzar</td>
+</tr>
+<tr>
+<td>"Debe seleccionar una residencia antes de continuar"</td>
+<td>Paso 2 sin residencia</td>
+<td>Selecciona residencia (habitación es opcional)</td>
+</tr>
+<tr>
+<td>"Cree primero el residente completando el paso de Identificación"</td>
+<td>Intentas crear consulta/evaluación/monedero antes de completar el Paso 1</td>
+<td>Vuelve al Paso 1 y avanza</td>
+</tr>
+<tr>
+<td>"No se puede reabrir una admisión ya cerrada"</td>
+<td>Intentas retroceder desde el estado "Cerrado"</td>
+<td>La admisión cerrada es definitiva — actúa directamente sobre los registros vinculados</td>
+</tr>
+<tr>
+<td>"Solo se puede completar la admisión desde el paso Economía"</td>
+<td>Usas el botón "Completar" desde un paso diferente</td>
+<td>Avanza hasta el Paso 7 (Economía)</td>
+</tr>
+<tr>
+<td>No aparecen habitaciones disponibles</td>
+<td>Todas las habitaciones están ocupadas o en mantenimiento</td>
+<td>Ve a <code>Centro Sanitario &gt; Habitaciones</code> y verifica disponibilidad</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.top", "navigation.footer", "search.highlight", "search.share", "search.suggest", "content.code.copy", "content.tabs.link", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
